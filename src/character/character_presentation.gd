@@ -58,6 +58,7 @@ func rebuild() -> void:
 		_configure_loops()
 		_install_arm_clearance()
 	face.configure(model)
+	face.rest_smile = definition.rest_smile if definition != null else 0.0
 	for candidate: String in STATES:
 		if animator == null or not animator.has_animation(_clip(candidate)):
 			missing_states.append(candidate)

@@ -1,7 +1,7 @@
 extends SceneTree
 ## Offline source inventory. Case tags are suggestions, not implemented gameplay.
 const MANIFEST: String = "res://assets/animations/school_life_clips.json"
-const ACTIVE: Dictionary[String, String] = {"Stumble Backwards": "BumpBack", "Picking Up": "Pickup", "Carrying": "CarryBooks", "Look Around": "LookAround", "Shoulder Rubbing": "RubShoulder", "Acknowledging": "Acknowledge", "Dismissing Gesture": "Dismiss", "Kneeling Down": "KneelDown", "Reaching Out": "ReachOut", "Tripping (1)": "FallForward", "Standing Up": "GetUp", "Looking Behind": "LookBehind", "Shaking Head No": "ShakeHead"}
+const ACTIVE: Dictionary[String, String] = {"Stumble Backwards": "BumpBack", "Picking Up": "Pickup", "Carrying": "CarryBooks", "Look Around": "LookAround", "Shoulder Rubbing": "RubShoulder", "Acknowledging": "Acknowledge", "Dismissing Gesture": "Dismiss", "Kneeling Down": "KneelDown", "Reaching Out": "ReachOut", "Tripping (1)": "FallForward", "Standing Up": "GetUp", "Looking Behind": "LookBehind", "Shaking Head No": "ShakeHead", "Situp To Idle": "SeatedGetUp"}
 
 func _initialize() -> void:
 	call_deferred("_run")
@@ -79,6 +79,7 @@ func _run() -> void:
 		if ACTIVE.has(base):
 			entry["status"] = "active_scene03"
 			entry["baked_clip"] = "authored/" + ACTIVE[base]
+			if base == "Stumble Backwards": entry["additional_baked_clips"] = ["authored/FallSeated"]
 		if selected.is_empty():
 			entry["status"] = "needs_take_review"
 		else:

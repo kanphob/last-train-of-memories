@@ -90,7 +90,7 @@ func _run() -> void:
 	_check(_value(female, "smile") > .4, "greeting_maps_to_soft_smile")
 	view._show_line(10)
 	await create_timer(.5).timeout
-	_check(_value(female, "concern") > .4 and _value(female, "smile") < .01, "mysterious_line_crossfades_to_concern")
+	_check(_value(female, "concern") > .4 and _value(female, "smile") < .075, "mysterious_line_softens_smile_and_crossfades_to_concern")
 	view._show_line(3)
 	await create_timer(.5).timeout
 	_check(_value(female, "mouth") < .002 and _value(male, "mouth") < .002, "narration_keeps_both_mouths_still")

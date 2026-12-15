@@ -2,7 +2,7 @@
 
 124 supplied FBX files, including the two additional briefcase clips. Every original is preserved under `source/school_life/` and SHA256-verified. All native motion takes loaded with finite poses at 31 sample times. Case descriptions are suggestions; they do not implement those gameplay systems.
 
-13 sources are active in Scene 03; the other 111 remain archived. `school_life_clips.json` contains hashes, byte sizes, takes/durations, bone counts, root ranges and status. Full source timing/travel remains intact; runtime excerpts are separately baked. Rebuild with `tools/catalog_animation_batch.gd` after native import.
+14 sources are active in Scene 03; the other 110 remain archived. `school_life_clips.json` contains hashes, byte sizes, takes/durations, bone counts, root ranges and status. Full source timing/travel remains intact; runtime excerpts are separately baked. Rebuild with `tools/catalog_animation_batch.gd` after native import.
 
 ## Action
 
@@ -83,7 +83,7 @@
 
 | Source | Motion length | Status | Intended case |
 | --- | --- | --- | --- |
-| [Situp To Idle.fbx](<source/school_life/Situp To Idle.fbx>) | 4.400 s | archived_native_imported | Future exercise/club activity; match floor height and entry/exit poses |
+| [Situp To Idle.fbx](<source/school_life/Situp To Idle.fbx>) | 4.400 s | active_scene03 | Future exercise/club activity; match floor height and entry/exit poses |
 | [Arm Stretching.fbx](<source/school_life/Arm Stretching.fbx>) | 8.867 s | archived_native_imported | Future exercise/club activity; match floor height and entry/exit poses |
 | [Push Up.fbx](<source/school_life/Push Up.fbx>) | 1.533 s | archived_native_imported | Future exercise/club activity; match floor height and entry/exit poses |
 | [Air Squat.fbx](<source/school_life/Air Squat.fbx>) | 1.867 s | archived_native_imported | Future exercise/club activity; match floor height and entry/exit poses |

@@ -25,7 +25,7 @@ func _run() -> void:
 		independent = independent and str(skeleton.get_bone_name(bone)).begins_with("Student_")
 	var build: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://assets/characters/custom_student/build_report.json"))
 	_check(independent and skeleton.get_bone_count() == int(build["bones"]), "new_armature_has_no_donor_vrm_bones")
-	_check(view.definition.authored_animations.get_animation_list().size() == 29, "twenty_five_original_motions_plus_four_recovery_clips")
+	_check(view.definition.authored_animations.get_animation_list().size() == 31, "twenty_five_original_motions_plus_six_recovery_clips")
 	var vertices: int = 0
 	var invalid: int = 0
 	var makeup_materials: Array[ShaderMaterial] = []
@@ -123,7 +123,7 @@ func _run() -> void:
 			for bone in range(skeleton.get_bone_count()):
 				var pose := skeleton.get_bone_global_pose(bone)
 				finite = finite and pose.is_finite() and pose.origin.length() < 3.0
-	_check(finite, "all_twenty_nine_clips_bounded_finite_poses")
+	_check(finite, "all_thirty_one_clips_bounded_finite_poses")
 	view.set_state("walk")
 	if DisplayServer.get_name() != "headless":
 		_setup_render(stage)

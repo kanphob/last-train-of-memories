@@ -11,7 +11,7 @@ def verify():
     length = struct.unpack_from('<I', data, 12)[0]
     document = json.loads(data[20:20+length])
     mesh = next(m for m in document['meshes'] if m.get('extras', {}).get('targetNames') == ['Talk', 'Smile', 'Curious', 'Concern'])
-    limits = {'Talk': .0061, 'Smile': .0023, 'Curious': .0021, 'Concern': .0019}
+    limits = {'Talk': .0061, 'Smile': .0042, 'Curious': .0021, 'Concern': .0019}
     measured = {}
     for index, name in enumerate(mesh['extras']['targetNames']):
         extent = 0.0

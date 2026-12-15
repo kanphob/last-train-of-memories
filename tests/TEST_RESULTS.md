@@ -1,5 +1,15 @@
 # Phase 1 test results
 
+## Supported heroine fall and friendlier face — 2026-12-16
+
+The heroine now falls too: FallSeated uses the backward-stumble take from 0.45–1.50 s, stopping in a supported seated landing before its backward roll. SeatedGetUp uses the matching seated-to-standing excerpt from 0.45–2.90 s. Offline bounded, iterative leg placement narrows the low seated knees while retaining bone lengths and foot orientation; sampled maximum lateral knee spacing is **12.53 cm** on the original heroine and **12.85 cm** on the custom heroine. Each library now has **31 clips**, preserving the original 25 and the four earlier recovery clips. Root travel stops at each actor's landing cue, and the heroine rises 13.5–15.95 s before reactions/dialogue. Native elevated views of the landing and recovery were inspected.
+
+The custom heroine's resting smile weight is **0.5**, with **0.775** during greetings. Her independent Smile target now lifts lip corners and cheeks (maximum component offset about **4.01 mm**); concern/mysterious lines soften the smile. Mouth motion remains independent, with a closed mouth at rest. The default resting value for other definitions remains zero. Native fixed-pose A/B images confirm an actual rendered face change. Makeup textures, portrait sprites and the body/rig rest proportions are unchanged.
+
+Verified: heroine fall **22 rendered / 18 headless**, smile **10 rendered / 7 headless**, complete revised Scene 03 **58**, current-speaker facial performance **18 rendered / 16 headless**, current rig/skin/all-31-clip poses **33 headless**, and both original avatars' motion/path/quaternion regressions **248** checks passed. This pass changes local presentation and offline clips; multi-client tests were not rerun (the previous pass's ENet results remain below). The final smile targets were rebuilt and rechecked after increasing their clarity; all final listed suites have zero test/script failures.
+
+Local single-thread Web export verified at **98,950,772 bytes PCK (94.37 MiB)** plus **32,012,415 bytes WASM**. No push/deployment was performed. The new guarded **19-file** art/runtime checkpoint is available through `tools/restore_student_fit.ps1 -Version HeroineFall -VerifyOnly`; reimport/restart and re-export Web after restoring. New tests/tools/docs are retained. Limits remain automatic cloth weights, approximate hand/ground contact and no runtime full-body IK/ragdoll. The separate VN portrait is still a static sprite.
+
 ## Local Scene 03 recovery, speech, choices and smaller pearl — 2026-12-16
 
 The added blouse front/lining is removed; original garment positions and existing body proportions are retained. Runtime material inspection confirms no StudentBlouseLining surface. Short spoken lines now keep the current 3D speaker performing for a readable beat (2.2 s minimum budget, capped at 8 s); skipping, narration and expiry close the mouth. Talk morph has a maximum 5.997 mm component offset, played below 0.58 weight, with one smoothing pass. This is procedural 3D mouth motion without voice/phoneme matching; VN portrait sprites remain static.

@@ -2,7 +2,7 @@
 
 ## Current art and conversation polish — 2026-12-16
 
-Latest Scene 03 pass adds a real forward fall, seven-second get-up, female stumble/kneel/reverse-rise, look-behind and head-shake reactions. The original 25 clips remain and four new one-shots bring each library to 29. The 30 + 30 second acting phases remain. Scene 03 questions finish their speaking beat, widen the camera, then hold 0.7 seconds before enabling choices; early choices are rejected, with no automatic answer. Staged animations and routes now share the bounded clock.
+Latest Scene 03 pass now makes both characters fall: the protagonist trips forward, while the heroine falls backward into a supported seated pose with close knees. She holds the landing, then uses a matching seated-to-standing excerpt. Six appended one-shots bring each library to 31 clips while retaining the original 25. The 30 + 30 second acting phases, timed choices and smaller drop-only pearl remain. The custom heroine now has a configurable friendly resting smile, lifted lip corners/cheeks and brighter greetings, with softer concern expressions.
 
 Latest local follow-up removes the added blouse front/lining, gives short lines a readable minimum speaking beat, and makes the custom lip target clearer. Scene 03 no longer attaches the pearl to the heroine: it appears only at the drop cue, at 30% of its former physical size, and retains the original pickup/reward sequence. No push is scheduled for this polish pass.
 

@@ -28,7 +28,7 @@ func _run() -> void:
 		var library := definition.authored_animations
 		var fall := library.get_animation("FallForward")
 		var rise := library.get_animation("GetUp")
-		_check(library.get_animation_list().size() == 29, str(definition.identity_id)+"_retains_old_clips_and_adds_four")
+		_check(library.get_animation_list().size() == 31, str(definition.identity_id)+"_retains_old_clips_and_adds_six")
 		_check(is_equal_approx(fall.length, 1.4) and is_equal_approx(rise.length, 7.0) and fall.loop_mode == Animation.LOOP_NONE and rise.loop_mode == Animation.LOOP_NONE, "fall_and_getup_keep_natural_source_excerpt_durations")
 		_check(_hip_y(fall, 0) > .5 and _hip_y(fall, fall.length) < .35 and _hip_y(fall, 0)-_hip_y(fall, fall.length) > .4, "fall_actually_lowers_hips_to_ground")
 		_check(_hip_y(rise, 0) < .35 and _hip_y(rise, rise.length) > .7, "recovery_actually_rises_from_floor")

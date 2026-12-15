@@ -13,6 +13,8 @@ extends Resource
 	"jump_run": "Jump", "crouch_idle": "Idle", "crouch_walk": "Walk", "talk": "Idle"
 }
 @export var animation_player_path: NodePath
+## Optional friendly resting expression for models with a supported smile target.
+@export_range(0.0, 0.6, 0.01) var rest_smile: float = 0.0
 ## Optional baked skeletal clips, loaded without instantiating source FBX scenes.
 @export var authored_animations: AnimationLibrary
 ## Local scripted actions, separate from replicated locomotion state strings.

@@ -50,7 +50,10 @@
 			"mixamo_com": 3.33333333333333
 		},
 		"tracks": 52,
-		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use",
+		"additional_baked_clips": [
+			"authored/FallSeated"
+		]
 	},
 	{
 		"bones": 65,
@@ -177,13 +180,14 @@
 		],
 		"motion_take": "mixamo_com",
 		"sha256": "0f38d2b18cc94fd204f88da300abbad625de8c126eb6f2625b6f53450710bcc7",
-		"status": "archived_native_imported",
+		"status": "active_scene03",
 		"takes": {
 			"Take 001": 3.33333333333333,
 			"mixamo_com": 4.4
 		},
 		"tracks": 53,
-		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses",
+		"baked_clip": "authored/SeatedGetUp"
 	},
 	{
 		"bones": 65,

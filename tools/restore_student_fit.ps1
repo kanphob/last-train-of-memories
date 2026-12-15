@@ -1,7 +1,8 @@
-param([switch]$VerifyOnly, [ValidateSet('BeforeFit','DialogueCleanup')][string]$Version = 'BeforeFit')
+param([switch]$VerifyOnly, [ValidateSet('BeforeFit','DialogueCleanup','HeroineFall')][string]$Version = 'BeforeFit')
 $ErrorActionPreference = 'Stop'
 $projectPath = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
-$backupRoot = Join-Path $projectPath $(if ($Version -eq 'DialogueCleanup') { '.rollback/student_dialogue_cleanup_20261216' } else { '.rollback/fringe_fit_20261216' })
+$checkpoints = @{BeforeFit='.rollback/fringe_fit_20261216'; DialogueCleanup='.rollback/student_dialogue_cleanup_20261216'; HeroineFall='.rollback/heroine_fall_20261216'}
+$backupRoot = Join-Path $projectPath $checkpoints[$Version]
 $before = @(Get-Content -LiteralPath (Join-Path $backupRoot 'manifest.json') -Raw | ConvertFrom-Json)
 $after = @(Get-Content -LiteralPath (Join-Path $backupRoot 'after.json') -Raw | ConvertFrom-Json)
 $allowed = @(
@@ -29,6 +30,21 @@ if ($Version -eq 'DialogueCleanup') {
         'assets/animations/male_walks.res', 'assets/animations/female_walks.res',
         'assets/characters/custom_student/heroine_animations.res', 'src/story/scene03_pacing.gd',
         'src/dialogue/dialogue_conversation.gd', 'assets/dialogue/scene03_accident.tres'
+    )
+}
+if ($Version -eq 'HeroineFall') {
+    $allowed = @(
+        'tools/bake_scene03_recovery.gd', 'src/story/scene03_sequence.gd', 'src/story/scene03_pacing.gd',
+        'assets/characters/male_student.tres', 'assets/characters/female_student.tres',
+        'assets/characters/custom_student/heroine_definition.tres',
+        'assets/animations/male_walks.res', 'assets/animations/female_walks.res',
+        'assets/characters/custom_student/heroine_animations.res',
+        'tools/student_face_shapes.py', 'tools/verify_student_faces.py',
+        'src/character/character_definition.gd', 'src/character/character_presentation.gd',
+        'src/character/character_face.gd', 'assets/characters/custom_student/heroine_skinned.glb',
+        'assets/characters/custom_student/heroine_runtime.tscn',
+        'assets/characters/custom_student/dcc/heroine_editable.blend',
+        'assets/characters/custom_student/build_report.json', 'assets/characters/custom_student/material_profile.json'
     )
 }
 if ($before.Count -ne $allowed.Count) { throw 'Unexpected fit backup scope' }

@@ -108,3 +108,9 @@ Package metadata declares Nanako textures/groom **CC BY-NC-SA**, and imported wa
 Latest local checkpoint: `./tools/restore_student_fit.ps1 -Version DialogueCleanup -VerifyOnly` verifies the 23 scoped art/runtime files saved before this pass; omit `-VerifyOnly` to restore. It includes the prior garment, facial driver, stage, dialogue settings, definitions and animation libraries. The older BeforeFit checkpoint remains separate. New tests/tools/docs are retained and may describe newer behavior after a rollback.
 
 After restoring native source/runtime files, reimport and restart Godot. Re-export the Web build separately if testing the rollback through the local browser server.
+
+## Friendly face and seated fall follow-up
+
+The custom definition sets `rest_smile = 0.5` for a gentle closed-mouth resting smile; greeting weight reaches 0.775. The independent Smile target now raises lip corners and cheeks (maximum component displacement about 4.01 mm). Concern/mysterious expressions soften the smile; mouth movement remains a separate current-speaker channel. No portrait sprite or makeup texture is replaced.
+
+The 31-clip bank includes FallSeated (1.05 s) and SeatedGetUp (2.45 s), with offline bounded leg placement. The heroine lands seated with close knees, braces with her arms and stands at her recovery cue. New local rollback: `./tools/restore_student_fit.ps1 -Version HeroineFall -VerifyOnly`; omit `-VerifyOnly` to restore the 19 scoped pre-pass art/runtime files. Reimport/restart and re-export Web afterward. New tests/tools/docs remain.

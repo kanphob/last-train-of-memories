@@ -127,14 +127,13 @@ func _intro(delta: float) -> void:
 		_once(&"impact", PACING.impact_time, func() -> void:
 			impacted = true
 			_action(male, &"fall_forward")
-			_action(female, &"bump_back")
+			_action(female, &"fall_seated")
 			_scatter()
 			subtitle_changed.emit("หนังสือและเอกสารหลุดจากมือ กระจายไปทั่วพื้น")
 		)
 		beat = &"contact"
-		_once(&"female_checks_fall", PACING.female_kneel_time, func() -> void: _action(female, &"kneel_down"))
-		male.position = mark("MaleContact").lerp(mark("MaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, 9.5)))
-		female.position = mark("FemaleContact").lerp(mark("FemaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, 9.5)))
+		male.position = mark("MaleContact").lerp(mark("MaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, PACING.male_landing_time)))
+		female.position = mark("FemaleContact").lerp(mark("FemaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, PACING.female_landing_time)))
 		_update_scatter(age - PACING.impact_time)
 		_pair_shot(&"contact", 46, 5.6, .6)
 	elif age < PACING.reactions_time:
@@ -142,7 +141,7 @@ func _intro(delta: float) -> void:
 			_action(male, &"get_up")
 			subtitle_changed.emit("คุณยันพื้น ค่อย ๆ ลุกขึ้น… เธอยังมองคุณอย่างไม่วางใจ")
 		)
-		_once(&"female_rise", PACING.female_rise_time, func() -> void: _action(female, &"kneel_down", -1.0, true))
+		_once(&"female_rise", PACING.female_rise_time, func() -> void: _action(female, &"seated_get_up"))
 		beat = &"recovery"
 		_pair_shot(&"recovery", 44, 5.7, lerpf(.6, 1.0, _part(age, PACING.recovery_time, PACING.reactions_time)))
 	elif age < PACING.apology_time:

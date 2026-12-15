@@ -1,10 +1,13 @@
 extends "res://tools/bake_walk_animations.gd"
+const SeatedPose = preload("res://tools/seated_fall_pose.gd")
 ## Append staged recovery clips; retain all existing locomotion/talking tracks.
 const RECOVERY: Dictionary[String, Dictionary] = {
 	"FallForward": {"source": "Tripping (1)", "window": Vector2(.70, 2.10)},
 	"GetUp": {"source": "Standing Up", "window": Vector2(2.50, 9.50)},
 	"LookBehind": {"source": "Looking Behind", "window": Vector2(0, 4.03)},
-	"ShakeHead": {"source": "Shaking Head No", "window": Vector2(0, 1.80)}
+	"ShakeHead": {"source": "Shaking Head No", "window": Vector2(0, 1.80)},
+	"FallSeated": {"source": "Stumble Backwards", "window": Vector2(.45, 1.50)},
+	"SeatedGetUp": {"source": "Situp To Idle", "window": Vector2(.45, 2.90)}
 }
 
 func _run() -> void:
@@ -25,6 +28,8 @@ func _run() -> void:
 			var baked := _bake(target, skeleton, mapping, source_skeleton, player, player.get_animation("mixamo_com"), clip)
 			var window: Vector2 = RECOVERY[clip]["window"]
 			var animation := _excerpt(baked, window)
+			if clip in ["FallSeated", "SeatedGetUp"]:
+				_seated_pose(animation, skeleton, mapping)
 			animation.set_meta("source_file", path)
 			animation.set_meta("source_take", "mixamo_com")
 			animation.set_meta("source_window", window)
@@ -54,3 +59,25 @@ func _excerpt(source: Animation, window: Vector2) -> Animation:
 				assert(type == Animation.TYPE_POSITION_3D)
 				result.track_insert_key(output, time, source.position_track_interpolate(track, window.x+time))
 	return result
+
+func _seated_pose(animation: Animation, skeleton: Skeleton3D, mapping: Dictionary) -> void:
+	for frame in range(animation.track_get_key_count(0)):
+		for track in range(animation.get_track_count()):
+			var bone := skeleton.find_bone(animation.track_get_path(track).get_subname(0))
+			var value: Variant = animation.track_get_key_value(track, frame)
+			if animation.track_get_type(track) == Animation.TYPE_ROTATION_3D:
+				skeleton.set_bone_pose_rotation(bone, value)
+			else:
+				skeleton.set_bone_pose_position(bone, value)
+		skeleton.force_update_all_bone_transforms()
+		# Small iterative corrections converge on the same narrow leg envelope
+		# without stretching bones; one swing alone can leave a wide knee pose.
+		for iteration in range(3): SeatedPose.apply(skeleton, mapping)
+		for track in range(animation.get_track_count()):
+			var bone := skeleton.find_bone(animation.track_get_path(track).get_subname(0))
+			if animation.track_get_type(track) == Animation.TYPE_ROTATION_3D:
+				animation.track_set_key_value(track, frame, skeleton.get_bone_pose_rotation(bone))
+			else:
+				animation.track_set_key_value(track, frame, skeleton.get_bone_pose_position(bone))
+	for bone in range(skeleton.get_bone_count()): skeleton.reset_bone_pose(bone)
+	animation.set_meta("seated_leg_placement", true)

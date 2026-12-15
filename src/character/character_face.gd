@@ -5,10 +5,12 @@ var bindings: Array[Dictionary] = []
 var expression: String = "neutral"
 var age: float = 0.0
 var mouth_amount: float = 0.0
+var rest_smile: float = 0.0
 
 func configure(model: Node3D) -> void:
 	bindings.clear()
 	expression = "neutral"
+	rest_smile = 0.0
 	mouth_amount = 0.0
 	age = 0.0
 	for node: Node in model.find_children("*", "MeshInstance3D", true, false):
@@ -35,7 +37,13 @@ func update(delta: float, talking: bool, in_conversation: bool) -> void:
 		var desired: float = 0.0
 		match binding["channel"]:
 			"mouth": desired = mouth_amount
-			"smile": desired = 0.55 if key in ["greeting", "happy", "smile"] else 0.0
+			"smile":
+				if key in ["greeting", "happy", "smile"]:
+					desired = clampf(0.55+rest_smile*.45, 0.0, 0.85)
+				elif key in ["mysterious", "concern", "sad"]:
+					desired = minf(rest_smile, 0.06)
+				else:
+					desired = rest_smile
 			"curious": desired = 0.65 if key in ["curious", "surprised"] else 0.0
 			"concern": desired = 0.55 if key in ["mysterious", "concern", "sad"] else 0.0
 		# Mouth amount is already smoothed above. Filtering it a second time

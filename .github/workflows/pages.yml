@@ -49,6 +49,12 @@ jobs:
           .tools/godot/linux/godot --headless --path . --script tests/recovery_tests.gd --quit-after 1800 2>&1 | tee test-results/recovery-ci.log
           grep -q 'RECOVERY_TESTS_COMPLETE checks=19 failures=0' test-results/recovery-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/recovery-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/heroine_fall_tests.gd --quit-after 1800 2>&1 | tee test-results/heroine-fall-ci.log
+          grep -q 'HEROINE_FALL_TESTS_COMPLETE checks=18 failures=0' test-results/heroine-fall-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/heroine-fall-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/smile_tests.gd --quit-after 1800 2>&1 | tee test-results/smile-ci.log
+          grep -q 'SMILE_TESTS_COMPLETE checks=7 failures=0' test-results/smile-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/smile-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
           grep -q 'MODE_TESTS_COMPLETE checks=24 failures=0' test-results/modes-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log

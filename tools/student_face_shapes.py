@@ -22,8 +22,9 @@ def add_face_shapes(body):
                 lower = max(-1, min(1, (z-1.606)/.003))
                 point.z += mouth*front*(.0020 if lower > 0 else -.0060)*abs(lower)
             elif name == 'Smile':
-                point.z += .0022*corners
-                point.x += math.copysign(.0008*corners, x)
+                cheek = math.exp(-((abs(x)-.034)/.020)**2-((z-1.637)/.014)**2)*front
+                point.z += .0040*corners + .0016*cheek
+                point.x += math.copysign(.0015*corners, x)
             elif name == 'Curious':
                 point.z += .0020*brow*(.45+.55*max(0,1-abs(x)/.05))
             elif name == 'Concern':
