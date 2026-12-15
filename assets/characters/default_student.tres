@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=5 format=3]
+[ext_resource type="Script" path="res://src/character/character_definition.gd" id="1"]
+[ext_resource type="ShaderMaterial" path="res://assets/materials/skin.tres" id="2"]
+[ext_resource type="ShaderMaterial" path="res://assets/materials/hair.tres" id="3"]
+[ext_resource type="ShaderMaterial" path="res://assets/materials/clothing.tres" id="4"]
+[resource]
+script = ExtResource("1")
+skin_material = ExtResource("2")
+hair_material = ExtResource("3")
+clothing_material = ExtResource("4")

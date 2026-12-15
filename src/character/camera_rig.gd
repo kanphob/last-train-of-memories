@@ -1,0 +1,60 @@
+class_name ThirdPersonRig
+extends Node3D
+const NAMEPLATE_LAYER: int = 1 << 19
+## Local presentation only; never replicated.
+var yaw: float = 0.0
+var pitch: float = -0.3
+var distance: float = 5.5
+var pivot: Node3D
+var arm: SpringArm3D
+var camera: Camera3D
+var input_enabled: bool = true
+var target_height: float = 1.5
+
+func _ready() -> void:
+	position.y = 1.5
+	pivot = Node3D.new()
+	add_child(pivot)
+	arm = SpringArm3D.new()
+	arm.spring_length = distance
+	arm.collision_mask = 1
+	arm.margin = 0.2
+	pivot.add_child(arm)
+	camera = Camera3D.new()
+	camera.fov = 65.0
+	arm.add_child(camera)
+	camera.current = true
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+func _unhandled_input(event: InputEvent) -> void:
+	if not input_enabled:
+		return
+	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		yaw -= event.relative.x * 0.003
+		pitch = clampf(pitch - event.relative.y * 0.003, -1.15, 0.35)
+	if event is InputEventMouseButton and event.pressed:
+		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
+			distance = maxf(2.0, distance - 0.5)
+		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
+			distance = minf(10.0, distance + 0.5)
+		elif event.button_index == MOUSE_BUTTON_LEFT:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+
+func _process(delta: float) -> void:
+	position.y = lerpf(position.y, target_height, 1.0 - exp(-10.0 * delta))
+	pivot.rotation.y = lerp_angle(pivot.rotation.y, yaw, 1.0 - exp(-15.0 * delta))
+	pivot.rotation.x = lerpf(pivot.rotation.x, pitch, 1.0 - exp(-15.0 * delta))
+	arm.spring_length = lerpf(arm.spring_length, distance, 1.0 - exp(-12.0 * delta))
+
+func movement_direction() -> Vector2:
+	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
+		return Vector2.ZERO
+	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
+	var direction := Vector3(input.x, 0, input.y).rotated(Vector3.UP, yaw)
+	return Vector2(direction.x, direction.z)
+
+func set_nameplates_visible(visible: bool) -> void:
+	if visible:
+		camera.cull_mask |= NAMEPLATE_LAYER
+	else:
+		camera.cull_mask &= ~NAMEPLATE_LAYER

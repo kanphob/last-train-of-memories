@@ -1,0 +1,16 @@
+[remap]
+
+importer="town.vrm1"
+importer_version=2
+type="PackedScene"
+uid="uid://um23vqwnhkqg"
+path="res://.godot/imported/Main_F_01.vrm-5e30e1645fa8bc07a159a473c5ca2e9b.scn"
+
+[deps]
+
+source_file="res://assets/characters/Main_F_01.vrm"
+dest_files=["res://.godot/imported/Main_F_01.vrm-5e30e1645fa8bc07a159a473c5ca2e9b.scn"]
+
+[params]
+
+animation/add_test_motion=true

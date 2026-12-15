@@ -1,0 +1,65 @@
+name: Build and deploy Godot web game
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cache verified Godot tools
+        uses: actions/cache@v4
+        with:
+          path: |
+            .tools/godot/web/web_*.zip
+            .tools/godot/web/verified.json
+            .tools/godot/linux
+          key: godot-4.8-web-nothreads-v2
+      - name: Install official Godot and web templates
+        run: python tools/setup_web_export.py --engine
+      - name: Import project
+        run: .tools/godot/linux/godot --headless --editor --path . --import
+      - name: Verify offline gameplay
+        run: |
+          mkdir -p test-results
+          .tools/godot/linux/godot --headless --path . --script tests/solo_tests.gd --quit-after 1800 2>&1 | tee test-results/solo-ci.log
+          grep -q 'SOLO_TESTS_COMPLETE checks=10 failures=0' test-results/solo-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/solo-ci.log
+      - name: Export single-thread WebGL game
+        run: |
+          mkdir -p build/web
+          .tools/godot/linux/godot --headless --path . --export-release Web build/web/index.html
+          python tools/verify_web_build.py
+          touch build/web/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Publish game
+        id: deployment
+        uses: actions/deploy-pages@v4

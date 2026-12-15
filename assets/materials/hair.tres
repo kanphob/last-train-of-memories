@@ -1,0 +1,10 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3]
+[ext_resource type="Shader" path="res://assets/shaders/soft_toon.gdshader" id="1"]
+[resource]
+shader = ExtResource("1")
+shader_parameter/base_color = Color(0.24, 0.09, 0.07, 1)
+shader_parameter/shadow_tint = Color(0.50, 0.40, 0.47, 1)
+shader_parameter/shade_softness = 0.20
+shader_parameter/roughness = 0.65
+shader_parameter/highlight_strength = 0.22
+shader_parameter/highlight_power = 48.0

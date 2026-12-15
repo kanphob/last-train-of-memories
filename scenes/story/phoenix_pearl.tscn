@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3]
+[ext_resource type="Texture2D" path="res://assets/items/phoenix_mark.svg" id="1"]
+[sub_resource type="SphereMesh" id="Sphere"]
+radius = 0.085
+height = 0.17
+radial_segments = 24
+rings = 12
+[sub_resource type="StandardMaterial3D" id="Glass"]
+transparency = 1
+albedo_color = Color(0.95, 0.18, 0.13, 0.35)
+roughness = 0.12
+metallic_specular = 0.6
+[sub_resource type="TorusMesh" id="Loop"]
+inner_radius = 0.014
+outer_radius = 0.023
+rings = 12
+ring_segments = 8
+[sub_resource type="StandardMaterial3D" id="Gold"]
+albedo_color = Color(0.86, 0.55, 0.21, 1)
+metallic = 0.6
+roughness = 0.3
+[node name="PhoenixPearl" type="Node3D"]
+[node name="Glass" type="MeshInstance3D" parent="."]
+mesh = SubResource("Sphere")
+material_override = SubResource("Glass")
+[node name="PhoenixEngraving" type="Sprite3D" parent="."]
+texture = ExtResource("1")
+pixel_size = 0.0005
+billboard = 1
+shaded = true
+[node name="BrokenLoop" type="MeshInstance3D" parent="."]
+position = Vector3(0, 0.095, 0)
+rotation_degrees = Vector3(90, 0, 0)
+mesh = SubResource("Loop")
+material_override = SubResource("Gold")

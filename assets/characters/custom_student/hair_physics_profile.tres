@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="HairSpringProfile" load_steps=2 format=3]
+[ext_resource type="Script" path="res://src/character/hair_spring_profile.gd" id="1"]
+[resource]
+script = ExtResource("1")
+stiffness = Dictionary[String, float]({"tail":75.0,"side":150.0,"fringe":240.0,"nape":180.0})
+damping = Dictionary[String, float]({"tail":7.5,"side":10.0,"fringe":13.0,"nape":11.0})
+gravity = Dictionary[String, float]({"tail":2.0,"side":0.8,"fringe":0.4,"nape":0.7})
+max_bend_degrees = Dictionary[String, float]({"tail":43.0,"side":17.2,"fringe":8.6,"nape":14.3})

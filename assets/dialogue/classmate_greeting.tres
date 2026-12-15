@@ -1,0 +1,46 @@
+[gd_resource type="Resource" script_class="DialogueConversation" load_steps=11 format=3]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_conversation.gd" id="1"]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_entry.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/dialogue/art/classmate_vn_neutral_v1.png" id="4"]
+[sub_resource type="Resource" id="Greeting"]
+script = ExtResource("2")
+text = "นักเรียนใหม่ใช่ไหม? ห้องเรียนอยู่ตึกทางซ้ายนะ\n…ขอโทษที ฉันเผลอมองนานไปหน่อย"
+next_line = 1
+[sub_resource type="Resource" id="Question"]
+script = ExtResource("2")
+text = "เธอทำให้ฉันนึกถึงใครบางคน แต่คงเป็นแค่เรื่องบังเอิญ\nก่อนมาที่นี่… เราไม่เคยเจอกันจริง ๆ ใช่ไหม?"
+choices = Dictionary[String, int]({"น่าจะเป็นครั้งแรกนะ เธอชื่ออะไรเหรอ?": 5, "เธอกำลังนึกถึงใครอยู่?": 6})
+[sub_resource type="Resource" id="Friendly"]
+script = ExtResource("2")
+speaker_name = "ซออึน"
+text = "นั่นสินะ… ถ้างั้นก็ควรเริ่มจากแนะนำตัว\nเรียกฉันว่า ‘ซออึน’ ก็ได้ ยินดีที่ได้รู้จักนะ"
+next_line = 4
+[sub_resource type="Resource" id="Town"]
+script = ExtResource("2")
+speaker_name = "ซออึน"
+text = "คนที่เคยสัญญาว่าจะกลับมา… แต่คงไม่ใช่เธอหรอก\nอย่าใส่ใจเลย ฉันชื่อซออึน ยินดีที่ได้รู้จักนะ"
+next_line = 4
+[sub_resource type="Resource" id="Goodbye"]
+script = ExtResource("2")
+speaker_name = "ซออึน"
+text = "เสียงกริ่งกำลังจะดังแล้ว ไว้เจอกันนะ\nถ้าเจอฉันอีก… ช่วยทักก่อนนะ บางครั้งฉันก็จำเรื่องสำคัญช้าไปนิด"
+[sub_resource type="Resource" id="PlayerFriendly"]
+script = ExtResource("2")
+speaker_role = 1
+speaker_name = "คุณ"
+text = "น่าจะเป็นครั้งแรกนะ เธอชื่ออะไรเหรอ?"
+next_line = 2
+[sub_resource type="Resource" id="PlayerCurious"]
+script = ExtResource("2")
+speaker_role = 1
+speaker_name = "คุณ"
+text = "เธอกำลังนึกถึงใครอยู่?"
+next_line = 3
+[resource]
+script = ExtResource("1")
+conversation_id = &"classmate_greeting"
+speaker_name = "นักเรียนหญิง"
+location_name = "ลานโรงเรียน  /  การพบกันครั้งแรก"
+live_background = true
+portrait = ExtResource("4")
+entries = Array[ExtResource("2")]([SubResource("Greeting"), SubResource("Question"), SubResource("Friendly"), SubResource("Town"), SubResource("Goodbye"), SubResource("PlayerFriendly"), SubResource("PlayerCurious")])

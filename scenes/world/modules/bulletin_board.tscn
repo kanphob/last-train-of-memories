@@ -1,0 +1,112 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://src/interaction/interactable.gd" id="1_ms2yg"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bn8ly"]
+resource_name = "Pastel_789a94"
+albedo_color = Color(0.47058824, 0.6039216, 0.5803922, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_w86hb"]
+size = Vector3(1.8, 1.4, 0.16)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wlb8e"]
+resource_name = "Pastel_ac866b"
+albedo_color = Color(0.6745098, 0.5254902, 0.41960785, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_h8tuu"]
+size = Vector3(0.12, 1.9, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xwn5c"]
+size = Vector3(2.1, 0.14, 0.35)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_767s6"]
+resource_name = "Pastel_7c98a3"
+albedo_color = Color(0.4862745, 0.59607846, 0.6392157, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_g7oeu"]
+size = Vector3(2.25, 0.16, 0.65)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_oq8ga"]
+resource_name = "Pastel_fff1d3"
+albedo_color = Color(1, 0.94509804, 0.827451, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_w6lsj"]
+size = Vector3(0.43, 0.58, 0.02)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1knvy"]
+resource_name = "Pastel_efc8d2"
+albedo_color = Color(0.9372549, 0.78431374, 0.8235294, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xpfar"]
+resource_name = "Pastel_d8e4d2"
+albedo_color = Color(0.84705883, 0.89411765, 0.8235294, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jlpmw"]
+size = Vector3(2, 1.65, 0.35)
+
+[node name="WelcomeNotice" type="StaticBody3D" unique_id=1538338593]
+script = ExtResource("1_ms2yg")
+prompt = "Read bulletin board"
+message = "Welcome to Haneul Academy! Take a look around the courtyard, or say hello to the student nearby."
+
+[node name="BoardBack" type="MeshInstance3D" parent="." unique_id=153026438]
+material_override = SubResource("StandardMaterial3D_bn8ly")
+mesh = SubResource("BoxMesh_w86hb")
+
+[node name="Frame" type="MeshInstance3D" parent="." unique_id=422946565]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.95, -0.12, 0)
+material_override = SubResource("StandardMaterial3D_wlb8e")
+mesh = SubResource("BoxMesh_h8tuu")
+
+[node name="Frame_02" type="MeshInstance3D" parent="." unique_id=1145219300]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.95, -0.12, 0)
+material_override = SubResource("StandardMaterial3D_wlb8e")
+mesh = SubResource("BoxMesh_h8tuu")
+
+[node name="TopFrame" type="MeshInstance3D" parent="." unique_id=468347701]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+material_override = SubResource("StandardMaterial3D_wlb8e")
+mesh = SubResource("BoxMesh_xwn5c")
+
+[node name="RainCover" type="MeshInstance3D" parent="." unique_id=743325165]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+material_override = SubResource("StandardMaterial3D_767s6")
+mesh = SubResource("BoxMesh_g7oeu")
+
+[node name="Paper" type="MeshInstance3D" parent="." unique_id=1440899833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.53, -0.05, 0.1)
+material_override = SubResource("StandardMaterial3D_oq8ga")
+mesh = SubResource("BoxMesh_w6lsj")
+
+[node name="Paper_06" type="MeshInstance3D" parent="." unique_id=1148515752]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 0.1)
+material_override = SubResource("StandardMaterial3D_1knvy")
+mesh = SubResource("BoxMesh_w6lsj")
+
+[node name="Paper_07" type="MeshInstance3D" parent="." unique_id=190299392]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.53, -0.05, 0.1)
+material_override = SubResource("StandardMaterial3D_xpfar")
+mesh = SubResource("BoxMesh_w6lsj")
+
+[node name="BoardTitle" type="Label3D" parent="." unique_id=2063521340]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.43, 0.12)
+pixel_size = 0.0026
+modulate = Color(1, 0.9607843, 0.8862745, 1)
+text = "CAMPUS NOTES"
+font_size = 56
+outline_size = 3
+
+[node name="@CollisionShape3D@14" type="CollisionShape3D" parent="." unique_id=1325597914]
+shape = SubResource("BoxShape3D_jlpmw")

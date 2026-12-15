@@ -1,0 +1,82 @@
+[gd_resource type="Resource" script_class="DialogueConversation" load_steps=19 format=3]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_conversation.gd" id="1"]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_entry.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/dialogue/art/classmate_vn_neutral_v1.png" id="3"]
+[sub_resource type="Resource" id="Impact"]
+script = ExtResource("2")
+text = "โอ๊ย... นี่นายเดินดูทางบ้างหรือเปล่า?"
+next_line = 1
+[sub_resource type="Resource" id="Apology"]
+script = ExtResource("2")
+speaker_role = 1
+text = "ขอโทษครับ! เป็นอะไรหรือเปล่า?"
+next_line = 2
+[sub_resource type="Resource" id="Documents"]
+script = ExtResource("2")
+text = "ฉันไม่เป็นไร แต่ว่าเอกสารพวกนี้..."
+next_line = 3
+[sub_resource type="Resource" id="Sigh"]
+script = ExtResource("2")
+speaker_role = -1
+text = "เธอมองหนังสือที่กระจายอยู่บนพื้น ก่อนจะถอนหายใจ\nชั่วขณะหนึ่ง แสงสีแดงวาบผ่านปลายนิ้วของเธอ… หรือเป็นเพียงแสงสะท้อน?"
+next_line = 4
+[sub_resource type="Resource" id="Choice"]
+script = ExtResource("2")
+text = "แล้วนายจะยืนมองอีกนานไหม?"
+choices = Dictionary[String, int]({"ขอโทษจริง ๆ เดี๋ยวช่วยเก็บ… เราเคยเจอกันไหม?": 5, "เธอเองก็ไม่ดูทาง… กำลังหนีใครอยู่หรือเปล่า?": 7, "ฉันจะสายแล้ว… แต่ทำไมรู้สึกว่าเคยเจอเธอ?": 9, "เธอไม่เป็นอะไรแน่นะ? เมื่อกี้มีแสงสีแดง…": 11})
+choice_ids = Dictionary[String, StringName]({"ขอโทษจริง ๆ เดี๋ยวช่วยเก็บ… เราเคยเจอกันไหม?": &"help", "เธอเองก็ไม่ดูทาง… กำลังหนีใครอยู่หรือเปล่า?": &"confront", "ฉันจะสายแล้ว… แต่ทำไมรู้สึกว่าเคยเจอเธอ?": &"late", "เธอไม่เป็นอะไรแน่นะ? เมื่อกี้มีแสงสีแดง…": &"concern"})
+[sub_resource type="Resource" id="PlayerHelp"]
+script = ExtResource("2")
+speaker_role = 1
+text = "ขอโทษจริง ๆ เดี๋ยวฉันช่วยเก็บนะ… เราเคยเจอกันที่ไหนหรือเปล่า?"
+next_line = 6
+[sub_resource type="Resource" id="GirlHelp"]
+script = ExtResource("2")
+text = "ขอบใจ… แต่นายไม่ควรถามแบบนั้น\nอย่างน้อย… ก็ไม่ใช่ตอนนี้"
+next_line = 13
+[sub_resource type="Resource" id="PlayerConfront"]
+script = ExtResource("2")
+speaker_role = 1
+text = "เธอเองก็เดินไม่ดูทางเหมือนกันนี่… หรือกำลังหนีใครอยู่?"
+next_line = 8
+[sub_resource type="Resource" id="GirlConfront"]
+script = ExtResource("2")
+text = "ฉันไม่ได้หนีใคร!\n…ถ้ามีคนมาถาม นายไม่เห็นฉัน เข้าใจไหม?"
+next_line = 13
+[sub_resource type="Resource" id="PlayerLate"]
+script = ExtResource("2")
+speaker_role = 1
+text = "แย่แล้ว ฉันก็จะเข้าเรียนสาย! แต่ทำไม… ฉันรู้สึกว่าเคยเจอเธอที่นี่แล้ว?"
+next_line = 10
+[sub_resource type="Resource" id="GirlLate"]
+script = ExtResource("2")
+text = "บางครั้งความรู้สึกก็หลอกเราได้\nถ้านายจำอะไรขึ้นมา… อย่าเพิ่งบอกใคร"
+next_line = 13
+[sub_resource type="Resource" id="PlayerConcern"]
+script = ExtResource("2")
+speaker_role = 1
+text = "เธอไม่เป็นอะไรแน่นะ? เมื่อกี้ฉันเห็นแสงสีแดงตรงสร้อยของเธอ…"
+next_line = 12
+[sub_resource type="Resource" id="GirlConcern"]
+script = ExtResource("2")
+text = "นายเห็นมันด้วยเหรอ…?\nไม่สิ คงเป็นแสงแดด อย่าใส่ใจเลย"
+next_line = 13
+[sub_resource type="Resource" id="Rush"]
+script = ExtResource("2")
+text = "แปดโมงยี่สิบเจ็ดแล้ว… ฉันต้องไปก่อน!\nแล้วก็… อย่าเดินตามฉันมา"
+next_line = 14
+[sub_resource type="Resource" id="Gather"]
+script = ExtResource("2")
+speaker_role = -1
+event_id = &"gather_books"
+text = "เธอรีบรวบหนังสือและเอกสารแนบอก ราวกับกลัวว่าจะมีใครเห็นข้อความบนกระดาษ\nก่อนที่คุณจะทันถามชื่อ เธอก็หันกลับไปทางอาคารเรียน"
+[resource]
+script = ExtResource("1")
+conversation_id = &"scene03_accident"
+speaker_name = "???"
+location_name = "Scene 03 — การพบกันโดยบังเอิญ   /   08:27 น."
+portrait = ExtResource("3")
+live_background = true
+allow_cancel = false
+compact_portrait = true
+entries = Array[ExtResource("2")]([SubResource("Impact"), SubResource("Apology"), SubResource("Documents"), SubResource("Sigh"), SubResource("Choice"), SubResource("PlayerHelp"), SubResource("GirlHelp"), SubResource("PlayerConfront"), SubResource("GirlConfront"), SubResource("PlayerLate"), SubResource("GirlLate"), SubResource("PlayerConcern"), SubResource("GirlConcern"), SubResource("Rush"), SubResource("Gather")])

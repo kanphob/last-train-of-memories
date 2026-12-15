@@ -1,0 +1,3235 @@
+[
+	{
+		"bones": 65,
+		"bytes": 2364208.0,
+		"category": "Paired social",
+		"duration": 7.06666666666667,
+		"file": "res://assets/animations/source/school_life/Kiss (4).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0349405235610902,
+			0.246069325134158
+		],
+		"hips_y_range": [
+			1.03159725666046,
+			1.10694563388824
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "e12242f5b22fabb1c72acb52b5d5ebe2286f30606b6dada28af71c8f0a419fc2",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 7.06666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future paired social event; matching actor positions and compatible takes required"
+	},
+	{
+		"baked_clip": "authored/BumpBack",
+		"bones": 65,
+		"bytes": 2077776.0,
+		"category": "Contact and recovery",
+		"duration": 3.33333333333333,
+		"file": "res://assets/animations/source/school_life/Stumble Backwards.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0999760534614325,
+			1.98906530346721
+		],
+		"hips_y_range": [
+			0.0809991359710693,
+			0.977297961711884
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "adafd56d401a9c82a780f8dfab8394f0b90765e12c8a29ed96749dde3d30232a",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.33333333333333
+		},
+		"tracks": 52,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"bones": 65,
+		"bytes": 1973920.0,
+		"category": "Contact and recovery",
+		"duration": 2.1,
+		"file": "res://assets/animations/source/school_life/Tripping (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.602128682949115,
+			2.81527753733099
+		],
+		"hips_y_range": [
+			0.191319704055786,
+			1.02341556549072
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "722020779c7d4d0c9ddf1c331398c87e62e817dd8c0ef24f12f95bdee60acb21",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.1
+		},
+		"tracks": 53,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"bones": 65,
+		"bytes": 2466576.0,
+		"category": "Posture",
+		"duration": 8.26666666666667,
+		"file": "res://assets/animations/source/school_life/Stand Up.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0662896521389484,
+			0.869776737876236
+		],
+		"hips_y_range": [
+			0.108253180980682,
+			1.01586556434631
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "191fb48213c7bfaa2a37386887343ba87bf71f4e877cff7495de769857ce6e0d",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.26666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2705872.0,
+		"category": "Posture",
+		"duration": 11.4,
+		"file": "res://assets/animations/source/school_life/Standing Up.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.140974771231413,
+			0.201290614902973
+		],
+		"hips_y_range": [
+			0.0859194993972778,
+			1.01875293254852
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9e635407e515eefdead6d7189a8eb95e7bc46b2c8ce6ec9fb9e3216cb4c7efc4",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 11.4
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"baked_clip": "authored/Dismiss",
+		"bones": 65,
+		"bytes": 1989040.0,
+		"category": "Dialogue and emotion",
+		"duration": 2.23333333333333,
+		"file": "res://assets/animations/source/school_life/Dismissing Gesture.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00560812617186457,
+			0.00480081140995026
+		],
+		"hips_y_range": [
+			1.02763140201569,
+			1.03385472297668
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "92598e972b6999c5a673869312e3f80770a6d07c81e67eb5ed5528a9fb131745",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.23333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2133936.0,
+		"category": "Fitness",
+		"duration": 4.4,
+		"file": "res://assets/animations/source/school_life/Situp To Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.152505150064826,
+			0.649191372096539
+		],
+		"hips_y_range": [
+			0.143002867698669,
+			1.02782237529755
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0f38d2b18cc94fd204f88da300abbad625de8c126eb6f2625b6f53450710bcc7",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.4
+		},
+		"tracks": 53,
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Laying Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.161365628242493,
+			0.161365628242493
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3dff841aee516951b7cf2169f29449a679fc907a8c5644d92ed880baa97e1399",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 52,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2608848.0,
+		"category": "Action",
+		"duration": 10.5666666666667,
+		"file": "res://assets/animations/source/school_life/Offensive Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.402898654341698,
+			0.184225030243397
+		],
+		"hips_y_range": [
+			1.02299082279205,
+			1.04855310916901
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "d380abc324595499089cf170c5c861b672fe403a757691258cce9e8b7f2386d0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.5666666666667
+		},
+		"tracks": 53,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Sitting Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.601965546607971,
+			0.601965546607971
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "836c1cf750af2761d12702105f102b334070171514546fecb1429b2981a086a4",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1849184.0,
+		"category": "Action",
+		"duration": 1.0,
+		"file": "res://assets/animations/source/school_life/Action Idle To Fight Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0490752626210451,
+			0.199495874345303
+		],
+		"hips_y_range": [
+			0.872020483016968,
+			0.985600709915161
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "bf6507d12e560ea255af530a4ee75e447bfd9bc2a8e565e3bcc17fd7d6eb344f",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.0
+		},
+		"tracks": 53,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1908576.0,
+		"category": "Action",
+		"duration": 2.13333333333333,
+		"file": "res://assets/animations/source/school_life/Jab Cross.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.131216083653271,
+			0.627803709357977
+		],
+		"hips_y_range": [
+			0.799782812595367,
+			0.939693510532379
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "6664b6af61fbba976d66bfe266342441cee5dc128453d0a3e95a00cb8605f3c2",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.13333333333333
+		},
+		"tracks": 53,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1821888.0,
+		"category": "Action",
+		"duration": 0.766666666666667,
+		"file": "res://assets/animations/source/school_life/Light Hit To Head.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0594723867252469,
+			0.0211692750453949
+		],
+		"hips_y_range": [
+			0.876383125782013,
+			0.884288132190704
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "5cbc706fb00708fc3579796c3034f8ca1bb47d3d37835173a1f70d232250afa5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.766666666666667
+		},
+		"tracks": 53,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1799280.0,
+		"category": "Locomotion",
+		"duration": 0.6,
+		"file": "res://assets/animations/source/school_life/Running Up Stairs.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0341479470953345,
+			0.52618143428117
+		],
+		"hips_y_range": [
+			0.965242683887482,
+			1.4444226026535
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "65eaa3b2bc8cd1a7c01a5ddac40a7b8709daec8676a5f133850b3f9bdf2a2e52",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.6
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 2499280.0,
+		"category": "Fitness",
+		"duration": 8.86666666666667,
+		"file": "res://assets/animations/source/school_life/Arm Stretching.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0369274970144033,
+			0.0515557574108243
+		],
+		"hips_y_range": [
+			1.03086078166962,
+			1.03667533397675
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "ef9441c7ec14c4b1db6b03501efe354a37841a7a139715b2a25ef110e3d1dd87",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.86666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+	},
+	{
+		"bones": 65,
+		"bytes": 2137168.0,
+		"category": "Water",
+		"duration": 4.53333333333333,
+		"file": "res://assets/animations/source/school_life/Swimming.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0207031583413482,
+			2.18905501067638
+		],
+		"hips_y_range": [
+			0.695955216884613,
+			0.71652615070343
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "f05ede144b9861ebc9ed5daa80aea842c0ae12b3dec947316ba242eec95837c8",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.53333333333333
+		},
+		"tracks": 51,
+		"use_case": "Future water traversal/event; requires water volumes and a movement mode"
+	},
+	{
+		"bones": 65,
+		"bytes": 2267504.0,
+		"category": "Posture",
+		"duration": 5.93333333333333,
+		"file": "res://assets/animations/source/school_life/Sitting.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00761843682266772,
+			0.0755599737167358
+		],
+		"hips_y_range": [
+			0.621173322200775,
+			0.653006851673126
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "6b73f93d8090b021bba22e49cbe6eb189c3a7bcca87beabee8a2ad8b0002225f",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.93333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1992288.0,
+		"category": "Contact and recovery",
+		"duration": 2.5,
+		"file": "res://assets/animations/source/school_life/Hard Landing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.180862106382847,
+			1.24962739180774
+		],
+		"hips_y_range": [
+			0.474294006824493,
+			2.60353946685791
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "54a8e5966b39865fcd27a207aa95afbd00bb57a18fb6f0403f693c98be5a3444",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.5
+		},
+		"tracks": 52,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"bones": 65,
+		"bytes": 2106576.0,
+		"category": "Posture",
+		"duration": 3.33333333333333,
+		"file": "res://assets/animations/source/school_life/Sitting Clap.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.000682473881170154,
+			0.00697340816259384
+		],
+		"hips_y_range": [
+			0.614116489887238,
+			0.616664588451386
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "f3b7f24de0ff98053ebf35ac92bbe237b4dd7647a78dadc44a2b16e97823f54b",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.33333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"baked_clip": "authored/Acknowledge",
+		"bones": 65,
+		"bytes": 1955024.0,
+		"category": "Dialogue and emotion",
+		"duration": 1.93333333333333,
+		"file": "res://assets/animations/source/school_life/Acknowledging.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00666336168069392,
+			0.0101792709901929
+		],
+		"hips_y_range": [
+			1.03364288806915,
+			1.03416478633881
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "8b13140d38c9a279f2551febd644d14b900edaeea8640858a45b7b8d4d82b0e8",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.93333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2165440.0,
+		"category": "Dialogue and emotion",
+		"duration": 4.76666666666667,
+		"file": "res://assets/animations/source/school_life/Standing Clap.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0132282697595656,
+			0.418011280708015
+		],
+		"hips_y_range": [
+			0.604444921016693,
+			1.03034400939941
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "8ef9fd3d7f14f8e136681803f602f023b5fdca5518d1b5ba8566000b794f9b4f",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.76666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2069504.0,
+		"category": "Object interaction",
+		"duration": 3.43333333333333,
+		"file": "res://assets/animations/source/school_life/Picking Up Object.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0617691837251186,
+			0.0562298940494657
+		],
+		"hips_y_range": [
+			0.948668122291565,
+			1.01313328742981
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0805aefc3b1f3caf7d70e498413d2ae44fede9a4fac6ffba6cc8fb2976cf1375",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.43333333333333
+		},
+		"tracks": 53,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"bones": 65,
+		"bytes": 2237184.0,
+		"category": "Object interaction",
+		"duration": 6.26666666666667,
+		"file": "res://assets/animations/source/school_life/Pulling Lever.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0323197077959776,
+			0.0710896067321301
+		],
+		"hips_y_range": [
+			1.03385055065155,
+			1.03939008712769
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3f72cd2ee20f7a73ea9c7ccb1551c6d15bd09b3b51770c75c6dbc354fb190d18",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 6.26666666666667
+		},
+		"tracks": 52,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"baked_clip": "authored/KneelDown",
+		"bones": 65,
+		"bytes": 2019648.0,
+		"category": "Posture",
+		"duration": 2.76666666666667,
+		"file": "res://assets/animations/source/school_life/Kneeling Down.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.115508116781712,
+			0.0532585186883807
+		],
+		"hips_y_range": [
+			0.383859217166901,
+			1.03603100776672
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "fdc92701c4b954b47d015d4e17c74d698cea8eecc15293f4285bf45173f2d64a",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.76666666666667
+		},
+		"tracks": 52,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1804176.0,
+		"category": "Contact and recovery",
+		"duration": 0.633333333333333,
+		"file": "res://assets/animations/source/school_life/Injured Run.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.043076868634671,
+			1.56374386325479
+		],
+		"hips_y_range": [
+			0.840309023857117,
+			1.029332280159
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "cd259f1ab65951b50eb15f6838090d0060fb076fcbde3fac5c98d2d8b30d4965",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.633333333333333
+		},
+		"tracks": 53,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"bones": 65,
+		"bytes": 2140784.0,
+		"category": "Posture",
+		"duration": 4.16666666666667,
+		"file": "res://assets/animations/source/school_life/Seated Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.664818823337555,
+			0.664818823337555
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0b901d80b8a13889ffba58ac4c686eb2b78a9a10157c36a7be4f15b1cce4bd5c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.16666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1932336.0,
+		"category": "Dialogue and emotion",
+		"duration": 1.73333333333333,
+		"file": "res://assets/animations/source/school_life/Dribble.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0346409389749169,
+			4.83504738099873
+		],
+		"hips_y_range": [
+			0.903826296329498,
+			1.06626486778259
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "20a038b867dfe5025abbfd36d9c6791e090a2542eee07e91f351622ea89d4b55",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Standing Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.968539297580719,
+			0.968539297580719
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "361edfe813a3f503aabfcee69bb086ac16051b0f8c8e5f44b8a4e2e07f15df9c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Sitting Pose (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.590036332607269,
+			0.590036332607269
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "02b6377d52a15725b2d6c76f9eb8fe59f468049d6728a17fe998db8b265e75f9",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1931088.0,
+		"category": "Farming",
+		"duration": 2.4,
+		"file": "res://assets/animations/source/school_life/Harvesting.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0906782643869519,
+			1.00456544850022
+		],
+		"hips_y_range": [
+			0.941443502902985,
+			1.01326858997345
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "6dfd35e0402708a09c0dd2fa8f1b9fff116bbc4f876a081d76b0371b3dbeb7fa",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.4
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2081808.0,
+		"category": "Dialogue and emotion",
+		"duration": 3.6,
+		"file": "res://assets/animations/source/school_life/Pointing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.111782141029835,
+			0.00602267682552338
+		],
+		"hips_y_range": [
+			1.03154337406158,
+			1.03574085235596
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "aae44258634a3d9bb73d6fb28fbcfa5cc7bebb752be1a9add0bcdb6c4004093d",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.6
+		},
+		"tracks": 52,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1830288.0,
+		"category": "Posture",
+		"duration": 1.16666666666667,
+		"file": "res://assets/animations/source/school_life/Sitting (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00108940433710814,
+			0.00271433591842651
+		],
+		"hips_y_range": [
+			0.621772587299347,
+			0.623834609985352
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9f12268e1720e596e2f9a9b2bd16f1ddbb70910a0581225599c055bce71d9e13",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.16666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1926720.0,
+		"category": "Action",
+		"duration": 1.7,
+		"file": "res://assets/animations/source/school_life/Push.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.093548784032464,
+			1.21004212833941
+		],
+		"hips_y_range": [
+			0.972899734973907,
+			1.06028544902802
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "8d1f41f4da71dca8ec1709ddf3b3541de003fde1d42b3eda811b4b142ccda82a",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.7
+		},
+		"tracks": 53,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"baked_clip": "authored/RubShoulder",
+		"bones": 65,
+		"bytes": 2258992.0,
+		"category": "Dialogue and emotion",
+		"duration": 5.83333333333333,
+		"file": "res://assets/animations/source/school_life/Shoulder Rubbing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0347912918077782,
+			0.0199004672467709
+		],
+		"hips_y_range": [
+			1.03326880931854,
+			1.03633141517639
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "54011c18cc12b671ff2112c07c7f2122d8dfcb7ff294c468c26a41e412e9deed",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.83333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2561984.0,
+		"category": "Posture",
+		"duration": 12.5,
+		"file": "res://assets/animations/source/school_life/Laying Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00099573249462992,
+			0.00286302715539932
+		],
+		"hips_y_range": [
+			0.135733067989349,
+			0.136698842048645
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9997161c431a3e60054a5d0477baa4fa82b6fc0caa7e8d614871f6611342b079",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 12.5
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2002544.0,
+		"category": "Action",
+		"duration": 2.6,
+		"file": "res://assets/animations/source/school_life/Push Stop.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.178931437723804,
+			0.862888652831316
+		],
+		"hips_y_range": [
+			0.68763530254364,
+			0.96912282705307
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "d74d7ea4a379f8af28f68388b7f55ebe2e3346a27c80a4e3621b686aa512ed72",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.6
+		},
+		"tracks": 52,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 2250800.0,
+		"category": "Posture",
+		"duration": 5.73333333333333,
+		"file": "res://assets/animations/source/school_life/Lying Down.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0445578610524535,
+			0.471444889903069
+		],
+		"hips_y_range": [
+			0.802009761333466,
+			0.880240559577942
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "67e8b6cd6aa2e014618f8f653495023ea773a1a694e7d8fad540a8c4badb2187",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2033856.0,
+		"category": "Water",
+		"duration": 3.0,
+		"file": "res://assets/animations/source/school_life/Treading Water.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0110290534794331,
+			0.0171005204319954
+		],
+		"hips_y_range": [
+			1.02390849590302,
+			1.05069160461426
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "26f5282295d94c2368d478c52482133f8ea7c2f401700a1578c76b0c5fb69802",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.0
+		},
+		"tracks": 50,
+		"use_case": "Future water traversal/event; requires water volumes and a movement mode"
+	},
+	{
+		"bones": 65,
+		"bytes": 1971408.0,
+		"category": "Action",
+		"duration": 2.56666666666667,
+		"file": "res://assets/animations/source/school_life/Cover Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00216216035187244,
+			0.0018254118040204
+		],
+		"hips_y_range": [
+			0.589631795883179,
+			0.591055870056152
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "7a7b8e0e167de26adc37210a66142cb033ce5a9e2279ef0e3418aa521929e2e6",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.56666666666667
+		},
+		"tracks": 52,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1858896.0,
+		"category": "Action",
+		"duration": 1.2,
+		"file": "res://assets/animations/source/school_life/Standing Cover To Cover.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			2.00765838846564,
+			0.279951722361147
+		],
+		"hips_y_range": [
+			0.869710743427277,
+			0.938682496547699
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "f8fd9fbebde46b36ac815a132eecd407cdde222d508d0eb7fb500e4afaae1df2",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.2
+		},
+		"tracks": 52,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1998944.0,
+		"category": "Locomotion",
+		"duration": 2.86666666666667,
+		"file": "res://assets/animations/source/school_life/Walking.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.116586888208985,
+			2.79644541069865
+		],
+		"hips_y_range": [
+			0.955088794231415,
+			1.01420867443085
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "335fef650348603af5b7da3f9927b398e526776e525557b58400f40b041c7fd3",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.86666666666667
+		},
+		"tracks": 52,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 1966256.0,
+		"category": "Dialogue and emotion",
+		"duration": 3.23333333333333,
+		"file": "res://assets/animations/source/school_life/Praying.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0103525263257325,
+			0.094316266477108
+		],
+		"hips_y_range": [
+			1.00835764408112,
+			1.01697564125061
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "545f3369b69cb2370ed99c60a33157066ed4165d47308ae4a55760dc03e94c25",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.23333333333333
+		},
+		"tracks": 49,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"baked_clip": "authored/LookAround",
+		"bones": 65,
+		"bytes": 2100864.0,
+		"category": "Dialogue and emotion",
+		"duration": 4.46666666666667,
+		"file": "res://assets/animations/source/school_life/Look Around.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0798784308135509,
+			0.045614218339324
+		],
+		"hips_y_range": [
+			0.968336164951324,
+			1.00534904003143
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "485d3fdd7350cc582f0c74a3faffe617569c87819656d41d2d2ef02c0557162e",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.46666666666667
+		},
+		"tracks": 52,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Standing Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			1.06111419200897,
+			1.06111419200897
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9eff623b05ef170ad07eeaf33f26561505d299ac49c3140106e6487b3c702608",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1859984.0,
+		"category": "Locomotion",
+		"duration": 1.53333333333333,
+		"file": "res://assets/animations/source/school_life/Female Stop Walking (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0683958269655705,
+			1.51093347277492
+		],
+		"hips_y_range": [
+			0.966261923313141,
+			1.03536021709442
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3c45ed6feabda4bb7109fac822bfe7aa5e037e3c13f41e1a28b9cbbbddce8b63",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.53333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Standing Pose (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			1.03434360027313,
+			1.03434360027313
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "17a1adb108c6e5d995843603b041f2f2199f0c35b66d3bc5deea0e42702f0a27",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2158656.0,
+		"category": "Posture",
+		"duration": 3.93333333333333,
+		"file": "res://assets/animations/source/school_life/Sitting Disapproval.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00962756923399866,
+			0.0483841970562935
+		],
+		"hips_y_range": [
+			0.662092208862305,
+			0.664280652999878
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "580e516b9fc94324ebca7ade55e68bb524e0ddb2440e3d39aac977862986fdfd",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.93333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 3200384.0,
+		"category": "School activities",
+		"duration": 18.5333333333333,
+		"file": "res://assets/animations/source/school_life/Texting.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.022611116990447,
+			0.0185726685449481
+		],
+		"hips_y_range": [
+			1.01319527626038,
+			1.0223183631897
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9461c8204b581ece846382d3be1ba389446462ec1c00355741f6e4924621c65e",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 18.5333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2074176.0,
+		"category": "Dialogue and emotion",
+		"duration": 3.33333333333333,
+		"file": "res://assets/animations/source/school_life/Patting.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0360077926889062,
+			0.0142499161884189
+		],
+		"hips_y_range": [
+			1.04409563541412,
+			1.0468921661377
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "69708562b87183db3bbbf6ee398344e9c62d5a86f41656c1a43797b25802345b",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.33333333333333
+		},
+		"tracks": 52,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Standing Pose (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			1.0171777009964,
+			1.0171777009964
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3c9439fb0142e3e44d80e8ddfdc6bd82be076eb4ac7217af3d5492d40ecb359b",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2091456.0,
+		"category": "Action",
+		"duration": 3.46666666666667,
+		"file": "res://assets/animations/source/school_life/Kick To The Groin.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.238588325679302,
+			1.33630574867129
+		],
+		"hips_y_range": [
+			0.151243805885315,
+			1.16428327560425
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "1598cd18bb9bb393c8cb34537955bb42a6cc0c3e751add240b4a1692c9261615",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.46666666666667
+		},
+		"tracks": 52,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Laying Pose (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.121402025222778,
+			0.121402025222778
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "31b98382ebaf9a734bc56e4ba8672fac986b667de2e220ac98f23be8cff21672",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"baked_clip": "authored/CarryBooks",
+		"bones": 65,
+		"bytes": 2484432.0,
+		"category": "Prop carrying",
+		"duration": 10.0,
+		"file": "res://assets/animations/source/school_life/Carrying.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.101235073059797,
+			0.0302718114107847
+		],
+		"hips_y_range": [
+			0.976993978023529,
+			0.982838690280914
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "6f909fe8201e2fc5bf0827e2493def1c663233d40f8e823e1f1fab0c48279093",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.0
+		},
+		"tracks": 52,
+		"use_case": "Book/box carrying or turn; attach a matching prop and verify motion"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Sitting Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.586335122585297,
+			0.586335122585297
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a3982091c9e454858d0f9eda4be3483490d747b3a8b184f593eab7b5108806c5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2023056.0,
+		"category": "Dialogue and emotion",
+		"duration": 2.53333333333333,
+		"file": "res://assets/animations/source/school_life/Cocky Head Turn.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0103393136523664,
+			0.0385419558733702
+		],
+		"hips_y_range": [
+			1.02289760112762,
+			1.03391849994659
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b57edbe227038787f4844359f0db45cc7f8a83932b37d8dc6442c18a040d8534",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.53333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2132496.0,
+		"category": "Prop carrying",
+		"duration": 3.86666666666667,
+		"file": "res://assets/animations/source/school_life/Carrying Turn.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.175507232546806,
+			0.151866361498833
+		],
+		"hips_y_range": [
+			0.970779418945313,
+			0.990453958511353
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "7ec5ec6bed3ec35537dbf5ac9825aa9808ebf5f68ea26438ed9811eb806cb0d1",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.86666666666667
+		},
+		"tracks": 52,
+		"use_case": "Book/box carrying or turn; attach a matching prop and verify motion"
+	},
+	{
+		"bones": 65,
+		"bytes": 5249952.0,
+		"category": "Posture",
+		"duration": 44.9666666666667,
+		"file": "res://assets/animations/source/school_life/Sitting Talking (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00618249730905518,
+			0.00916439015418291
+		],
+		"hips_y_range": [
+			0.629415094852448,
+			0.633093893527985
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b589edb66bbd3a01bc0243de259455d63925eeeb1f5f7eba5bb1a0c327e9c934",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 44.9666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1808688.0,
+		"category": "Locomotion",
+		"duration": 0.9,
+		"file": "res://assets/animations/source/school_life/Sneak Walk.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0348417665809393,
+			2.36077756248415
+		],
+		"hips_y_range": [
+			0.73369961977005,
+			0.777994215488434
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "207cf54dc0092da2e0a7c14dc0328f590b5253d04ce9c1199a00a754924461bd",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.9
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 3080576.0,
+		"category": "School activities",
+		"duration": 16.4666666666667,
+		"file": "res://assets/animations/source/school_life/Typing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0106964120641351,
+			0.00472965091466904
+		],
+		"hips_y_range": [
+			0.572667598724365,
+			0.57924497127533
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a0d2ab7eb8eef12b33cad68cb581e04ca598c30cba79ef7cab26043054a92b1c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 16.4666666666667
+		},
+		"tracks": 52,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 1992816.0,
+		"category": "Posture",
+		"duration": 2.26666666666667,
+		"file": "res://assets/animations/source/school_life/Sit To Stand.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0438823997974396,
+			0.488701697438955
+		],
+		"hips_y_range": [
+			0.553369760513306,
+			1.03379428386688
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "633a71c7f43acb7fd5f336c51ff5e8869a25d43d7955c926f8edcb0e745577d1",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.26666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2192544.0,
+		"category": "School activities",
+		"duration": 4.06666666666667,
+		"file": "res://assets/animations/source/school_life/Hand Raising.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.140626118518412,
+			0.246187843382359
+		],
+		"hips_y_range": [
+			1.00493204593658,
+			1.03020918369293
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a0d63afd0ce89c15acc14a48e9b0d6bc1722afcd360fec97b6dcf86977910b4c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.06666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2122400.0,
+		"category": "School activities",
+		"duration": 5.03333333333333,
+		"file": "res://assets/animations/source/school_life/Gaming.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00652189529500902,
+			0.00683449767529964
+		],
+		"hips_y_range": [
+			0.577932476997375,
+			0.581760883331299
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "780ae221f818767382db63482a8bacab587df55e54772e9c51386ef83aa2627d",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.03333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2438032.0,
+		"category": "Farming",
+		"duration": 8.0,
+		"file": "res://assets/animations/source/school_life/Pick Fruit.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.170475613325834,
+			0.317676659673452
+		],
+		"hips_y_range": [
+			0.992944419384003,
+			1.04042291641235
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3827d7b2d9bdc86b421576220a162bf0bc830396e84245a8d650becb4119f6c8",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.0
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2605568.0,
+		"category": "Dialogue and emotion",
+		"duration": 11.0,
+		"file": "res://assets/animations/source/school_life/Bashful.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.37834121286869,
+			0.122895561158657
+		],
+		"hips_y_range": [
+			1.00117230415344,
+			1.02591180801392
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3277d07341e3e6104df7ca4b45d8a98de3e878f21ef79be753f5e3e7aae238b3",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 11.0
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2000384.0,
+		"category": "Dialogue and emotion",
+		"duration": 2.33333333333333,
+		"file": "res://assets/animations/source/school_life/Look Away Gesture.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0095382125582546,
+			0.0468573030084372
+		],
+		"hips_y_range": [
+			1.02256679534912,
+			1.03435528278351
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "f7a2d6298910d18a9946390ac0a5347eae8f6d6b045b23186d0ffd790a565d1c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.33333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2164224.0,
+		"category": "Farming",
+		"duration": 4.73333333333333,
+		"file": "res://assets/animations/source/school_life/Pull Plant.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0621798383072019,
+			0.17074869479984
+		],
+		"hips_y_range": [
+			0.461282074451447,
+			0.532566905021667
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "94fb24e75324a1283010f79f02095816d5b56307db54cd10ef56d9f92be724e5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2239472.0,
+		"category": "Farming",
+		"duration": 5.6,
+		"file": "res://assets/animations/source/school_life/Watering.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.163224872201681,
+			0.10050505772233
+		],
+		"hips_y_range": [
+			0.997509360313416,
+			1.03379237651825
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "c9dda4a25d93e7257287534aa6c570cf7b9a92f407390eabbc8c72bcdd0c728d",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.6
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Laying Pose.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.14254504442215,
+			0.14254504442215
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "657cfb8a61c1efc50dd0d7ea1b55f2e253f0644de7d546befa2c654c37eac437",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 52,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2361024.0,
+		"category": "Farming",
+		"duration": 7.1,
+		"file": "res://assets/animations/source/school_life/Pick Fruit (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.133870396763086,
+			0.328404763713479
+		],
+		"hips_y_range": [
+			0.484265625476837,
+			1.02711069583893
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "ecd647ce6da5815269b12a351cd8d1d324195073109c0bd3f40442d1430eb5f0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 7.1
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2101632.0,
+		"category": "Dialogue and emotion",
+		"duration": 4.73333333333333,
+		"file": "res://assets/animations/source/school_life/Waving.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0307102110236883,
+			0.0338359791785479
+		],
+		"hips_y_range": [
+			1.04079806804657,
+			1.04272699356079
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "d121aea410b8d5d8678d5db52d240f6593c80b396308453d8311d584038e28ce",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1986624.0,
+		"category": "Posture",
+		"duration": 2.23333333333333,
+		"file": "res://assets/animations/source/school_life/Stand To Sit.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0278732310980558,
+			0.485590991564095
+		],
+		"hips_y_range": [
+			0.573058426380157,
+			1.03834462165833
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "98516322d1ce8ab7384a856fe2a6d97db3c76adf7a4933ab709476c5abf2a33f",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.23333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2319488.0,
+		"category": "Posture",
+		"duration": 10.8666666666667,
+		"file": "res://assets/animations/source/school_life/Sitting Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.139003396034241,
+			0.139003396034241
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "10bdee4b1d14983e055babd91b47ad8b730f7843031b223b66f460d7372b9262",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.8666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1841760.0,
+		"category": "Contact and recovery",
+		"duration": 1.06666666666667,
+		"file": "res://assets/animations/source/school_life/Falling To Landing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0566979818977416,
+			0.144439280033112
+		],
+		"hips_y_range": [
+			0.615881741046906,
+			1.54954302310944
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "91a566ca2cb357e33a3836bc2f78f089284b10895129b2a2cc82ad66b7e7139b",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.06666666666667
+		},
+		"tracks": 52,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"bones": 65,
+		"bytes": 2050480.0,
+		"category": "School activities",
+		"duration": 5.0,
+		"file": "res://assets/animations/source/school_life/Writing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00175706669688225,
+			0.00181934237480164
+		],
+		"hips_y_range": [
+			0.646647036075592,
+			0.648819327354431
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0193a5e85a5cfcecd101ed253696f948a416e24c4d13847aa2f0270683255aa9",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.0
+		},
+		"tracks": 48,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2217184.0,
+		"category": "School activities",
+		"duration": 8.86666666666667,
+		"file": "res://assets/animations/source/school_life/Drinking.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00730724260210991,
+			0.0196409784257412
+		],
+		"hips_y_range": [
+			1.01705682277679,
+			1.03661072254181
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "923a169a2c450c38e0ac1d6bcdf658ee33c6419f745015978d1ba150ebd88dcd",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.86666666666667
+		},
+		"tracks": 51,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2512768.0,
+		"category": "Paired assistance",
+		"duration": 10.1666666666667,
+		"file": "res://assets/animations/source/school_life/Being Carried.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			1.32301221042871,
+			0.300115860998631
+		],
+		"hips_y_range": [
+			0.145161628723145,
+			1.02694988250732
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b57fb0aa69059c2bcee172c5825e799e609d200a874464fe16d2b2171ad2e16a",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.1666666666667
+		},
+		"tracks": 52,
+		"use_case": "Paired actors; align performer roles, contact offsets and timing"
+	},
+	{
+		"bones": 65,
+		"bytes": 1992752.0,
+		"category": "Dialogue and emotion",
+		"duration": 2.76666666666667,
+		"file": "res://assets/animations/source/school_life/Pointing (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0161968833417632,
+			0.0272877616807818
+		],
+		"hips_y_range": [
+			1.03137707710266,
+			1.03363442420959
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b702defaa7301ee64968bf445ee205866521fd1f321b4d6ecb0774eee6150f24",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.76666666666667
+		},
+		"tracks": 51,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2163568.0,
+		"category": "Paired assistance",
+		"duration": 5.23333333333333,
+		"file": "res://assets/animations/source/school_life/Being Carried (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.310831416398287,
+			0.526043832302094
+		],
+		"hips_y_range": [
+			0.164419412612915,
+			1.0779128074646
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0e99ba03d7e3625e0aadeb6a46016db94aec35c7da2d3c3425eb9c364b7d975e",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.23333333333333
+		},
+		"tracks": 52,
+		"use_case": "Paired actors; align performer roles, contact offsets and timing"
+	},
+	{
+		"bones": 65,
+		"bytes": 1951776.0,
+		"category": "Dialogue and emotion",
+		"duration": 2.66666666666667,
+		"file": "res://assets/animations/source/school_life/Sad Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0105681847780943,
+			0.0442807516083121
+		],
+		"hips_y_range": [
+			1.01275360584259,
+			1.0332498550415
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0cdccd556743cfbb504a7b18ea43e12a6a926270bc78d1a48b9a9c1ef0f1d264",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.66666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1861632.0,
+		"category": "Fitness",
+		"duration": 1.53333333333333,
+		"file": "res://assets/animations/source/school_life/Push Up.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0154848603415303,
+			0.104463454335928
+		],
+		"hips_y_range": [
+			0.144082188606262,
+			0.477124869823456
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b9ed6ad75fb5f43209dea06b8a52c6b21dae7701ba65b9d6df4aa3c28cea4e38",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.53333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+	},
+	{
+		"bones": 65,
+		"bytes": 2121344.0,
+		"category": "Dialogue and emotion",
+		"duration": 3.4,
+		"file": "res://assets/animations/source/school_life/Arm Gesture.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0258692477364093,
+			0.0249859532341361
+		],
+		"hips_y_range": [
+			1.00880038738251,
+			1.03385376930237
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "9a2783cf2bd11379d20a0ce12fce3e11c8377acab76022889876dbe2aa627d58",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.4
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2538048.0,
+		"category": "Posture",
+		"duration": 10.2666666666667,
+		"file": "res://assets/animations/source/school_life/Sitting Idle (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.135253548622131,
+			0.135253548622131
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "24d2e8eb9200bf62ef7edaef40fd0a5488717515a97721fb4d711f1f7e1fd412",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.2666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2323904.0,
+		"category": "Posture",
+		"duration": 6.86666666666667,
+		"file": "res://assets/animations/source/school_life/Sleeping Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00224264338612556,
+			0.00156678631901741
+		],
+		"hips_y_range": [
+			0.127424657344818,
+			0.131571054458618
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "eaa51d8b842d360df9966744cab47013302f7d20e77d0b8c8409ae5bd70cfec8",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 6.86666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1992816.0,
+		"category": "Water",
+		"duration": 2.26666666666667,
+		"file": "res://assets/animations/source/school_life/Falling Into Pool.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.194964420050383,
+			0.990858059376478
+		],
+		"hips_y_range": [
+			0.960504949092865,
+			3.89115595817566
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "94cdceb190afaebff361431a5e9fea5f81c4eeb625c067f66ac5704e30930d03",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.26666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future water traversal/event; requires water volumes and a movement mode"
+	},
+	{
+		"bones": 65,
+		"bytes": 2569408.0,
+		"category": "Object interaction",
+		"duration": 10.3333333333333,
+		"file": "res://assets/animations/source/school_life/Using A Filing Cabinet.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.167509227991104,
+			0.582827451638877
+		],
+		"hips_y_range": [
+			1.01065421104431,
+			1.03720390796661
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "25d5b044c661a2d2223c3cc051c4a02bf3076be03ee8b29bfbd4adc2037fd544",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.3333333333333
+		},
+		"tracks": 53,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"bones": 65,
+		"bytes": 2193168.0,
+		"category": "Dialogue and emotion",
+		"duration": 4.03333333333333,
+		"file": "res://assets/animations/source/school_life/Yelling While Standing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0508582210168242,
+			0.323393763974309
+		],
+		"hips_y_range": [
+			0.612233102321625,
+			0.987777233123779
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "10621db9f1655d629a815ef0d54bd5e1becbcd87dc18c02e06cc07249b8cdf9e",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.03333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1968336.0,
+		"category": "Locomotion",
+		"duration": 2.26666666666667,
+		"file": "res://assets/animations/source/school_life/Climbing.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.906762565951794,
+			0.357300911098719
+		],
+		"hips_y_range": [
+			0.935709238052368,
+			1.02052402496338
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "849bde3cb5874b2b0d69e733ff96cd4ac1a352be11dc58cba8d45787ca321f07",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.26666666666667
+		},
+		"tracks": 52,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Standing Pose (2).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			1.02893304824829,
+			1.02893304824829
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "edc0d61a4f7e35c62c68b34cd4c34b5dd639b4328e96be8d759da2251a32ee2d",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1857280.0,
+		"category": "Action",
+		"duration": 1.5,
+		"file": "res://assets/animations/source/school_life/Kicking.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.150482065975666,
+			0.194608648307621
+		],
+		"hips_y_range": [
+			0.905252516269684,
+			1.05596029758453
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "81ec84ef1681ce50ee3c0504a82a2751de096707aa9a6c29e935c238a872ddb5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.5
+		},
+		"tracks": 50,
+		"use_case": "Reserved action/reaction; combat and hit validation are not implemented"
+	},
+	{
+		"bones": 65,
+		"bytes": 2364208.0,
+		"category": "Paired social",
+		"duration": 7.06666666666667,
+		"file": "res://assets/animations/source/school_life/Kiss.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0349405235610902,
+			0.246069325134158
+		],
+		"hips_y_range": [
+			1.03159725666046,
+			1.10694563388824
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "38a13195dfa849f23c6ee8a4d5a836789eff5fe7cf388af77dfd779dee865ff4",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 7.06666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future paired social event; matching actor positions and compatible takes required"
+	},
+	{
+		"bones": 65,
+		"bytes": 2465232.0,
+		"category": "Dialogue and emotion",
+		"duration": 8.33333333333333,
+		"file": "res://assets/animations/source/school_life/Yawn.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0867820903658867,
+			0.0671114400029182
+		],
+		"hips_y_range": [
+			1.01441597938538,
+			1.02005815505981
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "df61029d44ada143eb6d3990df3be5712a272f7dff0470be04995c4e280db4d7",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.33333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2267504.0,
+		"category": "Dialogue and emotion",
+		"duration": 5.93333333333333,
+		"file": "res://assets/animations/source/school_life/Talking (6).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0568623729050159,
+			0.0648498572409153
+		],
+		"hips_y_range": [
+			0.991652429103851,
+			0.997402608394623
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "15889a78057172f314ff877b6576bb03dc1a1950619592117139e85d4d309185",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.93333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2054800.0,
+		"category": "Vehicle",
+		"duration": 5.0,
+		"file": "res://assets/animations/source/school_life/Driving.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00170727074146271,
+			0.00146666262298822
+		],
+		"hips_y_range": [
+			0.639819860458374,
+			0.641466021537781
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "6a6d7ea3b8a71890fc053795669f7375b3c68f45d2c222e956541c0280754de5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.0
+		},
+		"tracks": 52,
+		"use_case": "Future seated vehicle activity; requires seat and vehicle controller"
+	},
+	{
+		"bones": 65,
+		"bytes": 1998720.0,
+		"category": "Locomotion",
+		"duration": 2.33333333333333,
+		"file": "res://assets/animations/source/school_life/Low Crawl.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.194118332117796,
+			1.44741316884756
+		],
+		"hips_y_range": [
+			0.35158371925354,
+			0.426341652870178
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "dbcf02dad6f2c5529323ae666f41bd708dd992c38df2436a2df3b603df21eada",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.33333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 2400336.0,
+		"category": "Farming",
+		"duration": 7.56666666666667,
+		"file": "res://assets/animations/source/school_life/Plant A Plant.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0797802451997995,
+			0.16119369585067
+		],
+		"hips_y_range": [
+			0.432923316955566,
+			0.53436803817749
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "ebd197eb06db5f5fd528873fb59e1035d67489f2ee77bfb7aa876aa9ded31135",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 7.56666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future crop interaction; host-valid action, tool/plant target and reach alignment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2109024.0,
+		"category": "Paired assistance",
+		"duration": 3.63333333333333,
+		"file": "res://assets/animations/source/school_life/Being Carried (2).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.136096069123596,
+			0.819176629185677
+		],
+		"hips_y_range": [
+			0.589123725891113,
+			1.23685383796692
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "5b63e1d4d5ae94ae5ed50ce34803a8f98573c6edfb8f75e6a5c83b680523470e",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.63333333333333
+		},
+		"tracks": 52,
+		"use_case": "Paired actors; align performer roles, contact offsets and timing"
+	},
+	{
+		"bones": 65,
+		"bytes": 2087328.0,
+		"category": "Dialogue and emotion",
+		"duration": 3.1,
+		"file": "res://assets/animations/source/school_life/Hands Forward Gesture.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0158921699039638,
+			0.0163702946156263
+		],
+		"hips_y_range": [
+			1.03191232681274,
+			1.03559374809265
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "730158e765486e83f71f76e5a755236fc7b2b494748edd717bdac556670478a1",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.1
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1870560.0,
+		"category": "Locomotion",
+		"duration": 0.4,
+		"file": "res://assets/animations/source/school_life/Descending Stairs.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0284271910786629,
+			0.48076736740768
+		],
+		"hips_y_range": [
+			0.428874790668488,
+			0.919050931930542
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a9076b913b1bd0ace02c069755a9b80bef0e41a223663533ce32b290e88a31ed",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.4
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 2096816.0,
+		"category": "Posture",
+		"duration": 4.26666666666667,
+		"file": "res://assets/animations/source/school_life/Kneeling Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00000551943230675533,
+			0.00121020339429379
+		],
+		"hips_y_range": [
+			0.532471895217896,
+			0.533574521541595
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "081be9b6cd03ad05cffda6bc927b5e9b8c490b17a5f75630b72fff0fb69ca748",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.26666666666667
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 2286096.0,
+		"category": "Dialogue and emotion",
+		"duration": 6.26666666666667,
+		"file": "res://assets/animations/source/school_life/Crying.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0822864244692028,
+			0.0577990608289838
+		],
+		"hips_y_range": [
+			1.01547479629517,
+			1.02086532115936
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "34f0d96aa05b0b47f9c959c17ca3b339c4de7aeccd1fe81969c87255a9ce300a",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 6.26666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2188432.0,
+		"category": "Dialogue and emotion",
+		"duration": 5.0,
+		"file": "res://assets/animations/source/school_life/Crazy Gesture.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.237732289824635,
+			0.101709041744471
+		],
+		"hips_y_range": [
+			1.00382661819458,
+			1.02394044399261
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3709873552ee5e441d6496fb457d23b34ae6eb89d1adfaffb2f0389d91723c0f",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.0
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741504.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Male Sitting Pose (2).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			0.117115497589111,
+			0.117115497589111
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "44757f1036c18d9585baa9b178e777a14e3b8401227b7230d7b9cb80e6fa92c0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1943424.0,
+		"category": "Fitness",
+		"duration": 1.86666666666667,
+		"file": "res://assets/animations/source/school_life/Air Squat.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00964362267404795,
+			0.153576953336596
+		],
+		"hips_y_range": [
+			0.458499550819397,
+			1.02924561500549
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "30f1ed542eec03affbe06799473666094dff14033cf091b3b40e551501ece29c",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.86666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+	},
+	{
+		"bones": 65,
+		"bytes": 2159136.0,
+		"category": "Paired social",
+		"duration": 3.73333333333333,
+		"file": "res://assets/animations/source/school_life/Kiss (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0174386219587177,
+			0.0464303391054273
+		],
+		"hips_y_range": [
+			1.02686643600464,
+			1.03436017036438
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "402b18d828e9efdde0dd11e969870bcadb27d7515e52ee1db694d8aadf7acf69",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future paired social event; matching actor positions and compatible takes required"
+	},
+	{
+		"bones": 65,
+		"bytes": 5183280.0,
+		"category": "School activities",
+		"duration": 46.6666666666667,
+		"file": "res://assets/animations/source/school_life/Having A Meeting, Female.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0180790183367208,
+			0.0295842541381717
+		],
+		"hips_y_range": [
+			0.566559910774231,
+			0.590995848178864
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "7b519b60f4c06c6b70025e956d594e0d55ae5a6133c488e2a44a38e2a4f06b09",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 46.6666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future classroom/phone/desk activity; requires appropriate furniture/prop"
+	},
+	{
+		"bones": 65,
+		"bytes": 2631152.0,
+		"category": "Dialogue and emotion",
+		"duration": 10.6666666666667,
+		"file": "res://assets/animations/source/school_life/Bored.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0143130416981876,
+			0.21325796097517
+		],
+		"hips_y_range": [
+			1.01908612251282,
+			1.08806777000427
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "f75e634006cbcd1deb8e258894d9e31965f70d27f31204675a839260a9b89b96",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.6666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"baked_clip": "authored/ReachOut",
+		"bones": 65,
+		"bytes": 2189376.0,
+		"category": "Object interaction",
+		"duration": 4.0,
+		"file": "res://assets/animations/source/school_life/Reaching Out.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0273271724581718,
+			0.0242273826152086
+		],
+		"hips_y_range": [
+			1.0280921459198,
+			1.03379666805267
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "2f6f22b97ce6dac9ba87de501302c3cb562759e1719de5e16b7220a50a02eae3",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.0
+		},
+		"tracks": 53,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"bones": 65,
+		"bytes": 2133616.0,
+		"category": "Contact and recovery",
+		"duration": 4.83333333333333,
+		"file": "res://assets/animations/source/school_life/Hit By Car.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			1.749969413504,
+			0.253475754521787
+		],
+		"hips_y_range": [
+			0.183884143829346,
+			0.981466829776764
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a100efcd97e537816b56eb3bdc1471bf5a743a30ecacb701b98648590be839d6",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.83333333333333
+		},
+		"tracks": 52,
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+	},
+	{
+		"baked_clip": "authored/Pickup",
+		"bones": 65,
+		"bytes": 2509712.0,
+		"category": "Object interaction",
+		"duration": 9.56666666666667,
+		"file": "res://assets/animations/source/school_life/Picking Up.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0628208929301763,
+			0.15191075950861
+		],
+		"hips_y_range": [
+			0.877449870109558,
+			1.02187633514404
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "5373c0d9978f77a13f8131e56d62463bf4964e97e7dcd4cd4b7d5148cdb1c1dc",
+		"status": "active_scene03",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 9.56666666666667
+		},
+		"tracks": 53,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"bones": 65,
+		"bytes": 2030624.0,
+		"category": "Fitness",
+		"duration": 2.6,
+		"file": "res://assets/animations/source/school_life/Idle To Push Up.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.260978512465954,
+			0.32744973897934
+		],
+		"hips_y_range": [
+			0.145757794380188,
+			1.0283066034317
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "0ab2d459b85c2e134eb64a344f6e5002d12439a6980000c79a264e8de533a943",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 2.6
+		},
+		"tracks": 53,
+		"use_case": "Future exercise/club activity; match floor height and entry/exit poses"
+	},
+	{
+		"bones": 65,
+		"bytes": 1939904.0,
+		"category": "Dialogue and emotion",
+		"duration": 1.8,
+		"file": "res://assets/animations/source/school_life/Shaking Head No.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00581270223483443,
+			0.0192509135231376
+		],
+		"hips_y_range": [
+			1.03246510028839,
+			1.03388404846191
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "5ddaf5a941ca0c9cc22ead980b7f210a41639fbd4120efcac8c01daf50150ba0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.8
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2184256.0,
+		"category": "Dialogue and emotion",
+		"duration": 5.83333333333333,
+		"file": "res://assets/animations/source/school_life/Asking Question.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00783445313572884,
+			0.0381694436073303
+		],
+		"hips_y_range": [
+			0.649933636188507,
+			0.680258512496948
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "b1b237acee48aa667d3e74e53365d2f3459cf9a443f2256f4c9c8e9002e19a94",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 5.83333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2110400.0,
+		"category": "Dialogue and emotion",
+		"duration": 4.03333333333333,
+		"file": "res://assets/animations/source/school_life/Looking Behind.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0294846594333649,
+			0.0329368589445949
+		],
+		"hips_y_range": [
+			1.04200255870819,
+			1.04605436325073
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "e9f3df09a28568c8be42619b1902b912dfd128c41758b252f0610bac5ff48c5e",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.03333333333333
+		},
+		"tracks": 52,
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+	},
+	{
+		"bones": 65,
+		"bytes": 2949680.0,
+		"category": "Object interaction",
+		"duration": 14.4,
+		"file": "res://assets/animations/source/school_life/Looking Through Files Low.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.165173847228289,
+			0.514640028588474
+		],
+		"hips_y_range": [
+			0.403086602687836,
+			1.03379595279694
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "ff597a862273b871c0d9c62ba1f45e7feafb2d460eda1531581b68242dbbddc5",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 14.4
+		},
+		"tracks": 53,
+		"use_case": "Pickup/reach/fixture interaction; align prop height and authoritative transaction"
+	},
+	{
+		"bones": 65,
+		"bytes": 1741616.0,
+		"category": "Posture",
+		"duration": 0.0333333333333333,
+		"file": "res://assets/animations/source/school_life/Female Standing Pose (3).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0,
+			0.0
+		],
+		"hips_y_range": [
+			1.02738451957703,
+			1.02738451957703
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "32373ce9267861af536f0f6327ae411c61420d360f0fec0c1b915c4f56d187b0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 0.0333333333333333
+		},
+		"tracks": 53,
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+	},
+	{
+		"bones": 65,
+		"bytes": 1900592.0,
+		"category": "Locomotion",
+		"duration": 1.53333333333333,
+		"file": "res://assets/animations/source/school_life/Box Turn.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0855462905019522,
+			0.233329950831831
+		],
+		"hips_y_range": [
+			0.983811855316162,
+			1.00094151496887
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "84e407eef72e6f975f4a69ca6cf8c40b6dd5c4d025fb6471890c420a581b9533",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.53333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 2465344.0,
+		"category": "Paired assistance",
+		"duration": 8.63333333333333,
+		"file": "res://assets/animations/source/school_life/Administering Cpr.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.068488210439682,
+			0.0863761603832245
+		],
+		"hips_y_range": [
+			0.391264498233795,
+			0.460322499275208
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "20927bc39bcfb6298f255478124f01f4a722f770c94362bc664379647379e671",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.63333333333333
+		},
+		"tracks": 53,
+		"use_case": "Paired actors; align performer roles, contact offsets and timing"
+	},
+	{
+		"bones": 65,
+		"bytes": 2211952.0,
+		"category": "Paired assistance",
+		"duration": 8.63333333333333,
+		"file": "res://assets/animations/source/school_life/Receiving Cpr.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.00179767608642578,
+			0.00156903266906738
+		],
+		"hips_y_range": [
+			0.0882510542869568,
+			0.090930700302124
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "63091dd635fe1a1e0e79886e327885333a4743142d23f16f1edef7b91ac2ea62",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 8.63333333333333
+		},
+		"tracks": 53,
+		"use_case": "Paired actors; align performer roles, contact offsets and timing"
+	},
+	{
+		"bones": 65,
+		"bytes": 2137344.0,
+		"category": "Locomotion",
+		"duration": 4.9,
+		"file": "res://assets/animations/source/school_life/Walk To Stop.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.105278894305229,
+			1.67068139836192
+		],
+		"hips_y_range": [
+			0.981818974018097,
+			1.02237713336945
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "a84cd89ebb0d301c14050f41948f0bfdfbcab19da690f32f996263f89428acd0",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 4.9
+		},
+		"tracks": 52,
+		"use_case": "Future movement/transition variant; calibrate speed, root travel and collisions"
+	},
+	{
+		"bones": 65,
+		"bytes": 2484432.0,
+		"category": "Prop carrying",
+		"duration": 10.0,
+		"file": "res://assets/animations/source/school_life/Carrying (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.101235073059797,
+			0.0302718114107847
+		],
+		"hips_y_range": [
+			0.976993978023529,
+			0.982838690280914
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "bb69b9551e452f2d8fe5ad45dc23a472f1ac2564cddfdae03404250334530f4b",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 10.0
+		},
+		"tracks": 52,
+		"use_case": "Book/box carrying or turn; attach a matching prop and verify motion"
+	},
+	{
+		"bones": 65,
+		"bytes": 2364208.0,
+		"category": "Paired social",
+		"duration": 7.06666666666667,
+		"file": "res://assets/animations/source/school_life/Kiss (2).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0274674736429006,
+			0.057874770835042
+		],
+		"hips_y_range": [
+			1.01947712898254,
+			1.0337700843811
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "dba04035dcc23f57b81bbd4b0ecdcac3dc2b0b81f3b9aad1bdc601d0cd4555fb",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 7.06666666666667
+		},
+		"tracks": 53,
+		"use_case": "Future paired social event; matching actor positions and compatible takes required"
+	},
+	{
+		"bones": 65,
+		"bytes": 2159136.0,
+		"category": "Paired social",
+		"duration": 3.73333333333333,
+		"file": "res://assets/animations/source/school_life/Kiss (3).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0538140907883644,
+			0.204342868179083
+		],
+		"hips_y_range": [
+			1.0332338809967,
+			1.11547565460205
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "aa168ffafa8edd149597d1d48fb8effaa7717e7467d40199f1b3593d418eede7",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 3.73333333333333
+		},
+		"tracks": 53,
+		"use_case": "Future paired social event; matching actor positions and compatible takes required"
+	},
+	{
+		"bones": 65,
+		"bytes": 1836224.0,
+		"category": "Briefcase",
+		"duration": 1.03333333333333,
+		"file": "res://assets/animations/source/school_life/Walk With Briefcase (1).fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0396969513967633,
+			1.68128681741655
+		],
+		"hips_y_range": [
+			0.971046388149261,
+			1.03081214427948
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "41a5245031b00341f021e9af239e056342c2f2183e94f0017ac86abe531d3733",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 1.03333333333333
+		},
+		"tracks": 53,
+		"use_case": "Equipped briefcase idle/walk pair; needs prop/hand attachment"
+	},
+	{
+		"bones": 65,
+		"bytes": 2709232.0,
+		"category": "Briefcase",
+		"duration": 14.3333333333333,
+		"file": "res://assets/animations/source/school_life/Standing W_Briefcase Idle.fbx",
+		"finite_sampled_poses": true,
+		"hips_rest_y": 1.04274868965149,
+		"hips_xz_span": [
+			0.0804813557770103,
+			0.0670306710526347
+		],
+		"hips_y_range": [
+			1.0298023223877,
+			1.04323947429657
+		],
+		"motion_take": "mixamo_com",
+		"sha256": "3f919dcd262d2921adc71356c959d1c0d768797790e9850a0458dfa23360de24",
+		"status": "archived_native_imported",
+		"takes": {
+			"Take 001": 3.33333333333333,
+			"mixamo_com": 14.3333333333333
+		},
+		"tracks": 53,
+		"use_case": "Equipped briefcase idle/walk pair; needs prop/hand attachment"
+	}
+]

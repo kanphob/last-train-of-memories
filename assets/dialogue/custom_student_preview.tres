@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="DialogueConversation" load_steps=12 format=3]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_conversation.gd" id="1"]
+[ext_resource type="Script" path="res://src/dialogue/dialogue_entry.gd" id="2"]
+[ext_resource type="Texture2D" path="res://assets/characters/custom_student/portraits/student_neutral_v1.png" id="3"]
+[ext_resource type="Texture2D" path="res://assets/characters/custom_student/portraits/student_greeting_v1.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/characters/custom_student/portraits/student_curious_v1.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/characters/custom_student/portraits/student_mysterious_v1.png" id="6"]
+[sub_resource type="Resource" id="Greeting"]
+script = ExtResource("2")
+portrait_expression = "greeting"
+text = "เพิ่งมาถึงเหรอ? ทางเข้าห้องเรียนอยู่ด้านนั้น\n…เธอมองฉันเหมือนมีอะไรจะถามเลยนะ"
+next_line = 1
+[sub_resource type="Resource" id="Question"]
+script = ExtResource("2")
+portrait_expression = "curious"
+text = "บางทีเราอาจเคยเดินสวนกัน โดยที่เธอจำไม่ได้ก็ได้"
+choices = Dictionary[String, int]({"เราเคยเจอกันมาก่อนหรือเปล่า?": 2})
+[sub_resource type="Resource" id="Player"]
+script = ExtResource("2")
+speaker_role = 1
+text = "เราเคยเจอกันมาก่อนหรือเปล่า?"
+next_line = 3
+[sub_resource type="Resource" id="Answer"]
+script = ExtResource("2")
+portrait_expression = "mysterious"
+text = "ถ้าวันหนึ่งเธอนึกออก… ค่อยกลับมาถามฉันอีกครั้งนะ"
+next_line = 4
+[sub_resource type="Resource" id="Narration"]
+script = ExtResource("2")
+speaker_role = -1
+text = "เสียงกริ่งดังขึ้นจากอาคารเรียน เธอเงียบไปครู่หนึ่ง ก่อนหันมองตามเสียงนั้น"
+[resource]
+script = ExtResource("1")
+conversation_id = &"custom_student_art_preview"
+speaker_name = "???"
+location_name = "ตัวอย่างบทสนทนา — Custom Student 01"
+live_background = true
+portrait = ExtResource("3")
+portrait_expressions = Dictionary[String, Texture2D]({"neutral": ExtResource("3"), "greeting": ExtResource("4"), "curious": ExtResource("5"), "mysterious": ExtResource("6")})
+entries = Array[ExtResource("2")]([SubResource("Greeting"), SubResource("Question"), SubResource("Player"), SubResource("Answer"), SubResource("Narration")])

@@ -1,0 +1,99 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/foliage_breeze.gdshader" id="1_p5oho"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fcmpc"]
+resource_name = "Pastel_d6b8a4"
+albedo_color = Color(0.8392157, 0.72156864, 0.6431373, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_0ykgg"]
+size = Vector3(3.1, 0.36, 1.15)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4our0"]
+size = Vector3(3.1, 0.36, 1.15)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_t1ev1"]
+resource_name = "Pastel_9aa78a"
+albedo_color = Color(0.6039216, 0.654902, 0.5411765, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_rtt83"]
+size = Vector3(2.95, 0.08, 1)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_kj5of"]
+render_priority = 0
+shader = ExtResource("1_p5oho")
+shader_parameter/base_color = Color(0.6156863, 0.7254902, 0.5529412, 1)
+shader_parameter/breeze_strength = 0.018
+shader_parameter/breeze_speed = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_hrbga"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_81c4k"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_6hpxw"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_m10af"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8f4mi"]
+radial_segments = 12
+rings = 5
+
+[node name="Planter" type="Node3D" unique_id=1832068673]
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=1393254072]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+material_override = SubResource("StandardMaterial3D_fcmpc")
+mesh = SubResource("BoxMesh_0ykgg")
+
+[node name="BaseCollision" type="StaticBody3D" parent="." unique_id=866406074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.18, 0)
+
+[node name="@CollisionShape3D@10" type="CollisionShape3D" parent="BaseCollision" unique_id=1893967624]
+shape = SubResource("BoxShape3D_4our0")
+
+[node name="Soil" type="MeshInstance3D" parent="." unique_id=1189806860]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, 0)
+material_override = SubResource("StandardMaterial3D_t1ev1")
+mesh = SubResource("BoxMesh_rtt83")
+
+[node name="Foliage" type="MeshInstance3D" parent="." unique_id=1509111747]
+transform = Transform3D(0.9, 0, 0, 0, 0.65, 0, 0, 0, 0.85, -1.2, 0.65, 0)
+material_override = SubResource("ShaderMaterial_kj5of")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_hrbga")
+
+[node name="Foliage_04" type="MeshInstance3D" parent="." unique_id=360259822]
+transform = Transform3D(0.9, 0, 0, 0, 0.65, 0, 0, 0, 0.85, -0.6, 0.65, 0)
+material_override = SubResource("ShaderMaterial_kj5of")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_81c4k")
+
+[node name="Foliage_05" type="MeshInstance3D" parent="." unique_id=2080678308]
+transform = Transform3D(0.9, 0, 0, 0, 0.65, 0, 0, 0, 0.85, 0, 0.65, 0)
+material_override = SubResource("ShaderMaterial_kj5of")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_6hpxw")
+
+[node name="Foliage_06" type="MeshInstance3D" parent="." unique_id=1999182776]
+transform = Transform3D(0.9, 0, 0, 0, 0.65, 0, 0, 0, 0.85, 0.6, 0.65, 0)
+material_override = SubResource("ShaderMaterial_kj5of")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_m10af")
+
+[node name="Foliage_07" type="MeshInstance3D" parent="." unique_id=1441172582]
+transform = Transform3D(0.9, 0, 0, 0, 0.65, 0, 0, 0, 0.85, 1.2, 0.65, 0)
+material_override = SubResource("ShaderMaterial_kj5of")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_8f4mi")

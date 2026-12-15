@@ -1,0 +1,11 @@
+{
+  "id": "student_slender_01",
+  "description": "Modest, balanced student silhouette; match body and uniform without changing height or face.",
+  "width_scale": 0.96,
+  "depth_scale": 0.92,
+  "full_region_half_width_m": 0.20,
+  "unchanged_arm_start_m": 0.34,
+  "lower_fade_m": [0.10, 0.26],
+  "upper_fade_m": [1.40, 1.54],
+  "depth_center_m": 0.005
+}

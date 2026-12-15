@@ -1,0 +1,25 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+.tools/
+test-results/
+.rollback/
+assets/library/var/source/
+assets/characters/custom_student/dcc/*.blend1
+tools/__pycache__/
+
+# Local source archives and generated builds.
+build/
+assets/characters/scene03_custom/source/
+assets/characters/scene03_custom/prepared/
+assets/characters/scene03_custom/exports/
+assets/characters/custom_student/dcc/
+assets/characters/custom_student/vam_source/*.vab
+assets/characters/custom_student/vam_source/*.vaj
+assets/characters/custom_student/vam_source/full_preset.json
+assets/animations/source/
+assets/animations/batches/
+export_credentials.cfg
+.env
+.env.*
+!.env.example

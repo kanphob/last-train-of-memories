@@ -1,0 +1,91 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gag2j"]
+resource_name = "Pastel_b79074"
+albedo_color = Color(0.7176471, 0.5647059, 0.45490196, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_u282m"]
+size = Vector3(2.1, 0.1, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xdhpe"]
+size = Vector3(2.1, 0.12, 0.08)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_7b2gb"]
+resource_name = "Pastel_728e93"
+albedo_color = Color(0.44705883, 0.5568628, 0.5764706, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_jnxan"]
+size = Vector3(0.1, 0.5, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_i1j0e"]
+size = Vector3(0.08, 0.8, 0.08)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8mi5w"]
+size = Vector3(2.2, 1.2, 0.8)
+
+[node name="Bench" type="Node3D" unique_id=410669740]
+
+[node name="SeatSlat" type="MeshInstance3D" parent="." unique_id=649873790]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -0.27)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_u282m")
+
+[node name="SeatSlat_01" type="MeshInstance3D" parent="." unique_id=998142814]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, -0.1)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_u282m")
+
+[node name="SeatSlat_02" type="MeshInstance3D" parent="." unique_id=380354164]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0.07)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_u282m")
+
+[node name="SeatSlat_03" type="MeshInstance3D" parent="." unique_id=1653632350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.48, 0.24)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_u282m")
+
+[node name="BackSlat" type="MeshInstance3D" parent="." unique_id=110789941]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.78, -0.34)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_xdhpe")
+
+[node name="BackSlat_05" type="MeshInstance3D" parent="." unique_id=2096027833]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.94, -0.34)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_xdhpe")
+
+[node name="BackSlat_06" type="MeshInstance3D" parent="." unique_id=987023475]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, -0.34)
+material_override = SubResource("StandardMaterial3D_gag2j")
+mesh = SubResource("BoxMesh_xdhpe")
+
+[node name="Leg" type="MeshInstance3D" parent="." unique_id=279076295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_7b2gb")
+mesh = SubResource("BoxMesh_jnxan")
+
+[node name="BackSupport" type="MeshInstance3D" parent="." unique_id=1251230890]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.82, 0.77, -0.35)
+material_override = SubResource("StandardMaterial3D_7b2gb")
+mesh = SubResource("BoxMesh_i1j0e")
+
+[node name="Leg_09" type="MeshInstance3D" parent="." unique_id=1959570178]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.25, 0)
+material_override = SubResource("StandardMaterial3D_7b2gb")
+mesh = SubResource("BoxMesh_jnxan")
+
+[node name="BackSupport_10" type="MeshInstance3D" parent="." unique_id=639966782]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.82, 0.77, -0.35)
+material_override = SubResource("StandardMaterial3D_7b2gb")
+mesh = SubResource("BoxMesh_i1j0e")
+
+[node name="@StaticBody3D@8" type="StaticBody3D" parent="." unique_id=717768902]
+
+[node name="@CollisionShape3D@9" type="CollisionShape3D" parent="@StaticBody3D@8" unique_id=1196413338]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 0)
+shape = SubResource("BoxShape3D_8mi5w")

@@ -1,0 +1,178 @@
+[
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking.fbx",
+    "sha256": "c632ec489af4d5a78cadda9a943ad48c16bb65656f25b70817fb944ff7ba348a",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 5.93333333333333
+    },
+    "baked_clip": "TalkMale",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking (1).fbx",
+    "sha256": "a549d8e6fec9d441893e0ec9001f6a9524ddc61230a96bf928b1ac2fc23f8312",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 4.8
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking (2).fbx",
+    "sha256": "781d0f3f0eaca09b16b3e96252bec7f4106b1dc55a1899c0abd264a1ebdd0622",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 3.93333333333333
+    },
+    "baked_clip": "TalkFemale",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking (3).fbx",
+    "sha256": "1f896a016688033e72b42b46d53b4a5bf318784ac3f11e2602a0ce0a66042822",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 5.16666666666667
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking (4).fbx",
+    "sha256": "ba92c63c6ae3bce9befb9034cccb459bf6f1c8ef702cb44d6f6ecbf217bf4250",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 10.2666666666667
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Talking (5).fbx",
+    "sha256": "4a6149cfca7a8552180dd083785060b324f89887e2422359d9fa05c97003740f",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 5.0
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Jump-Idle.fbx",
+    "sha256": "7e1c0b769b16c7bc0f0fd8b5b98a7c15dc00fecc721a7b636f414caee022ad11",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 1.9
+    },
+    "baked_clip": "JumpIdle",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Jump-Run.fbx",
+    "sha256": "f194127a1edf19c2c868e96eb6b28e0e509b59ac5c4ed6a1b83a81f41d78739e",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 1.0
+    },
+    "baked_clip": "JumpRun",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Crouching Idle.fbx",
+    "sha256": "0b227263b825d9886f413699014ba6865870ad658535a81167942b980ffb11f9",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 2.5
+    },
+    "baked_clip": "CrouchIdle",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Sneaking Forward.fbx",
+    "sha256": "0f06886404dd119a28ee4890fae1aeb48297daec21b9eeb9c57f81459c043c81",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 1.66666666666667
+    },
+    "baked_clip": "Sneak",
+    "usage": "active"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Walking While Texting.fbx",
+    "sha256": "536bc32b9f9fd51f034cf7a4cd4d74ce503eb1f255973c57212d6fad250f8e9a",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 4.0
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Happy Walk.fbx",
+    "sha256": "842ac3b136fa2747383a6919d9b1c41405d946268390bc5c9a9c6fc34b31ad84",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 1.1
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Tripping.fbx",
+    "sha256": "865062e27a93a72c40daa8e715ec8624a5f77efd16d37a38abec832352c8e9b3",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 2.76666666666667
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Cheering While Sitting.fbx",
+    "sha256": "c804930b9c501d814a6ad1f5fc24e6d993c8b314c17107542ab356deec75d83f",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 4.33333333333333
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Left Turn W_ Briefcase.fbx",
+    "sha256": "1bc875ae84b36db2c4fe7f21be3c53b1ed4a2797a76fe98f8f35adf936366ed0",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 1.13333333333333
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  },
+  {
+    "bones": 65,
+    "file": "res://assets/animations/source/Sitting Talking.fbx",
+    "sha256": "068edec252f2d21793060a95b3de1e7807fc23df67b2baeea9bb505eb13263f6",
+    "takes": {
+      "Take 001": 3.33333333333333,
+      "mixamo_com": 44.0666666666667
+    },
+    "baked_clip": null,
+    "usage": "archived_source_only"
+  }
+]

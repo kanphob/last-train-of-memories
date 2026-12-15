@@ -1,0 +1,150 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://assets/shaders/foliage_breeze.gdshader" id="1_a47fb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cidlr"]
+resource_name = "Pastel_987565"
+albedo_color = Color(0.59607846, 0.45882353, 0.39607844, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_x3jfk"]
+top_radius = 0.1584
+bottom_radius = 0.22
+height = 2.9024818
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yh3fl"]
+top_radius = 0.0756
+bottom_radius = 0.105
+height = 1.6522712
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_oxgxl"]
+top_radius = 0.0756
+bottom_radius = 0.105
+height = 1.9339079
+radial_segments = 10
+rings = 1
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_xe2v7"]
+top_radius = 0.0756
+bottom_radius = 0.105
+height = 1.7066048
+radial_segments = 10
+rings = 1
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bpgal"]
+render_priority = 0
+shader = ExtResource("1_a47fb")
+shader_parameter/base_color = Color(0.9411765, 0.72156864, 0.8, 1)
+shader_parameter/breeze_strength = 0.018
+shader_parameter/breeze_speed = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_1wvfm"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xigoy"]
+render_priority = 0
+shader = ExtResource("1_a47fb")
+shader_parameter/base_color = Color(0.9647059, 0.80784315, 0.8666667, 1)
+shader_parameter/breeze_strength = 0.018
+shader_parameter/breeze_speed = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_4bape"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hbye3"]
+render_priority = 0
+shader = ExtResource("1_a47fb")
+shader_parameter/base_color = Color(0.972549, 0.84313726, 0.8862745, 1)
+shader_parameter/breeze_strength = 0.018
+shader_parameter/breeze_speed = 0.8
+
+[sub_resource type="SphereMesh" id="SphereMesh_o55xj"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_nqfok"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_8kjif"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="SphereMesh" id="SphereMesh_wr22i"]
+radial_segments = 12
+rings = 5
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_b6ppa"]
+height = 2.7
+radius = 0.25
+
+[node name="CherryTree" type="Node3D" unique_id=886045924]
+
+[node name="Trunk" type="MeshInstance3D" parent="." unique_id=864092036]
+transform = Transform3D(0.999145, 0.04134392, 0, -0.04134392, 0.999145, 0, 0, 0, 1, 0.06, 1.45, 0)
+material_override = SubResource("StandardMaterial3D_cidlr")
+mesh = SubResource("CylinderMesh_x3jfk")
+
+[node name="Branch" type="MeshInstance3D" parent="." unique_id=1662834822]
+transform = Transform3D(0.79499596, -0.60522753, 0.04100081, 0.60522753, 0.7867958, -0.121045515, 0.04100081, 0.121045515, 0.99179983, -0.5, 2.55, 0.1)
+material_override = SubResource("StandardMaterial3D_cidlr")
+mesh = SubResource("CylinderMesh_yh3fl")
+
+[node name="Branch_02" type="MeshInstance3D" parent="." unique_id=1105227569]
+transform = Transform3D(0.8847408, 0.465379, 0.025613148, -0.465379, 0.87904906, 0.10341756, 0.025613148, -0.10341756, 0.9943082, 0.45, 2.75, -0.1)
+material_override = SubResource("StandardMaterial3D_cidlr")
+mesh = SubResource("CylinderMesh_oxgxl")
+
+[node name="Branch_03" type="MeshInstance3D" parent="." unique_id=2005512026]
+transform = Transform3D(0.9827468, 0.17578763, -0.05751075, -0.17578763, 0.7910443, -0.5859587, -0.05751075, 0.5859587, 0.8082975, 0.15, 2.575, 0.5)
+material_override = SubResource("StandardMaterial3D_cidlr")
+mesh = SubResource("CylinderMesh_xe2v7")
+
+[node name="Foliage" type="MeshInstance3D" parent="." unique_id=1781338038]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, -1, 3.3, 0.1)
+material_override = SubResource("ShaderMaterial_bpgal")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_1wvfm")
+
+[node name="Foliage_05" type="MeshInstance3D" parent="." unique_id=349618535]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, 0.85, 3.7, -0.25)
+material_override = SubResource("ShaderMaterial_xigoy")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_4bape")
+
+[node name="Foliage_06" type="MeshInstance3D" parent="." unique_id=1136753656]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, 0.3, 3.45, 0.9)
+material_override = SubResource("ShaderMaterial_hbye3")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_o55xj")
+
+[node name="Foliage_07" type="MeshInstance3D" parent="." unique_id=1570068332]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, -0.4, 4.15, -0.35)
+material_override = SubResource("ShaderMaterial_bpgal")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_nqfok")
+
+[node name="Foliage_08" type="MeshInstance3D" parent="." unique_id=1459000587]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, 0.1, 3.7, -1)
+material_override = SubResource("ShaderMaterial_xigoy")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_8kjif")
+
+[node name="Foliage_09" type="MeshInstance3D" parent="." unique_id=161026585]
+transform = Transform3D(2.3, 0, 0, 0, 1.7, 0, 0, 0, 2.1, 1.2, 3, 0.4)
+material_override = SubResource("ShaderMaterial_hbye3")
+extra_cull_margin = 0.15
+mesh = SubResource("SphereMesh_wr22i")
+
+[node name="TrunkCollision" type="StaticBody3D" parent="." unique_id=901321519]
+
+[node name="@CollisionShape3D@7" type="CollisionShape3D" parent="TrunkCollision" unique_id=490935641]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.35, 0)
+shape = SubResource("CylinderShape3D_b6ppa")

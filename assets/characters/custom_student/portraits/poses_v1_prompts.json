@@ -1,0 +1,24 @@
+{
+  "tool": "image_gen.imagegen (built-in, imagegen skill)",
+  "date": "2026-12-16",
+  "transparent_background": true,
+  "references": [
+    "../reference/portrait_poses_reference.png",
+    "../reference/portrait_poses_reference_extra.png",
+    "student_neutral_v1.png"
+  ],
+  "prompts": [
+    {
+      "id": "greeting",
+      "prompt": "Use case: stylized-concept. Create ONE separate transparent visual novel character sprite for Godot, not a collage. Reference 1 is the user's pose/identity collage; reference 2 is the second identity/gesture collage; reference 3 is the existing painted sprite used to lock rendering style and identity. Same recognizable East Asian female school student, straight black fringe, black side ponytail on image right, fair skin, subtle natural makeup, gray-beige plaid bow, opaque white long-sleeved collared blouse FULLY BUTTONED with comfortable fabric ease, navy pleated knee-length school skirt. Modest natural slender human proportions. Korean-inspired semi-realistic anime painted VN quality, smooth soft shading, warm morning light with gentle cool fill, match existing sprite. Consistent vertical 2:3 composition head to mid-thigh, whole head and ponytail and hands within frame, centered at same scale, generous clear margin. Actual transparent alpha background; no school, no scenery, no glow, no shadow plane, no lettering, no border, no UI, no watermark. Pose: a friendly restrained greeting, one hand raised by shoulder making a small natural open-palm wave, other arm relaxed by her side; slight warm smile, direct gaze."
+    },
+    {
+      "id": "curious",
+      "prompt": "Use case: stylized-concept. Create ONE separate transparent visual novel character sprite for Godot, not a collage. Reference 1 is the user's pose/identity collage; reference 2 is the second identity/gesture collage; reference 3 is the existing painted sprite used to lock rendering style and identity. Same recognizable East Asian female school student, straight black fringe, black side ponytail on image right, fair skin, subtle natural makeup, gray-beige plaid bow, opaque white long-sleeved collared blouse FULLY BUTTONED with comfortable fabric ease, navy pleated knee-length school skirt. Modest natural slender human proportions. Korean-inspired semi-realistic anime painted VN quality, smooth soft shading, warm morning light with gentle cool fill, match existing sprite. Consistent vertical 2:3 composition head to mid-thigh, whole head and ponytail and hands within frame, centered at same scale, generous clear margin. Actual transparent alpha background; no school, no scenery, no glow, no shadow plane, no lettering, no border, no UI, no watermark. Pose: thoughtful curiosity, one hand lightly touching chin with natural fingers, other hand relaxed across lower waist; subtle head tilt, attentive questioning eyes, closed lips."
+    },
+    {
+      "id": "mysterious",
+      "prompt": "Use case: stylized-concept. Create ONE separate transparent visual novel character sprite for Godot, not a collage. Reference 1 is the user's pose/identity collage; reference 2 is the second identity/gesture collage; reference 3 is the existing painted sprite used to lock rendering style and identity. Same recognizable East Asian female school student, straight black fringe, black side ponytail on image right, fair skin, subtle natural makeup, gray-beige plaid bow, opaque white long-sleeved collared blouse FULLY BUTTONED with comfortable fabric ease, navy pleated knee-length school skirt. Modest natural slender human proportions. Korean-inspired semi-realistic anime painted VN quality, smooth soft shading, warm morning light with gentle cool fill, match existing sprite. Consistent vertical 2:3 composition head to mid-thigh, whole head and ponytail and hands within frame, centered at same scale, generous clear margin. Actual transparent alpha background; no school, no scenery, no glow, no shadow plane, no lettering, no border, no UI, no watermark. Pose: composed and quietly mysterious, both hands held comfortably behind her back, shoulders relaxed, head slightly turned toward viewer; faint knowing smile and calm direct eyes."
+    }
+  ]
+}

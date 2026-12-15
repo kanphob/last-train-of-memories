@@ -1,0 +1,73 @@
+extends RefCounted
+## Offline surface binding from copied VAR images/settings; no package runtime.
+const BASE: String = "res://assets/characters/custom_student/"
+const SURFACE = preload("res://assets/characters/custom_student/shaders/source_surface.gdshader")
+const OVERLAY = preload("res://assets/characters/custom_student/shaders/source_overlay.gdshader")
+
+static func build(source: StandardMaterial3D, mesh_name: String, profile: Dictionary) -> ShaderMaterial:
+	var label := source.resource_name
+	var skin := mesh_name.begins_with("StudentBody")
+	var hair := mesh_name in ["NewGuideHair", "NewLooseHair"]
+	var overlay := mesh_name == "OriginalStockings" or mesh_name.begins_with("OriginalEye")
+	var material := ShaderMaterial.new()
+	material.shader = OVERLAY if overlay else SURFACE
+	material.resource_name = label
+	var record: Dictionary = profile.get("materials", {}).get(label, {})
+	var settings: Dictionary = record.get("settings", {})
+	var maps: Dictionary = record.get("maps", {}).duplicate()
+	material.set_shader_parameter("surface_specular", clampf(float(settings.get("Specular Intensity", "2.5")) * 0.1, 0.0, 0.5))
+	material.set_shader_parameter("surface_roughness", clampf(0.9 - float(settings.get("Gloss", "2.0")) * 0.07, 0.3, 0.9))
+	material.set_shader_parameter("base_color", _color(settings.get("Diffuse Color", {}), source.albedo_color))
+	material.set_shader_parameter("normal_strength", 0.3)
+	if skin:
+		var prefix := "face" if label.begins_with("Face-") or label.begins_with("Lips-") or label.begins_with("Nostrils-") else ("limbs" if label.begins_with("Legs-") or label.begins_with("Hands-") or label.begins_with("Feet-") or label.begins_with("Forearms-") or label.begins_with("Shoulders-") or label.begins_with("Finger") or label.begins_with("Toenail") else "torso")
+		for pair: Array in [["diffuse", "Diffuse"], ["normal", "Normal"], ["specular", "Specular"], ["gloss", "Gloss"]]:
+			var path: String = profile.get("body_maps", {}).get(prefix + str(pair[1]) + "Url", "")
+			if not path.is_empty():
+				maps[pair[0]] = path
+		if label.begins_with("Face-") or label.begins_with("Lips-") or label.begins_with("Nostrils-"):
+			maps["decal"] = profile["body_maps"]["faceDecalUrl"]
+		if label.begins_with("Irises-") or label.begins_with("Pupils-") or label.begins_with("Sclera-") or label.begins_with("Lacrimals-"):
+			maps.clear()
+		if label.begins_with("Irises-"):
+			var iris_color := _color(profile["body_settings"]["irises"]["Diffuse Color"], Color("526c58")) * 0.6
+			iris_color.a = 1.0
+			material.set_shader_parameter("base_color", iris_color)
+			maps["normal"] = profile.get("iris_normal", "")
+		if label.begins_with("Sclera-"):
+			material.set_shader_parameter("base_color", _color(profile["body_settings"]["sclera"]["Diffuse Color"], Color.WHITE))
+		if label.begins_with("Gums-") or label.begins_with("Teeth-") or label.begins_with("InnerMouth-"):
+			maps = {"diffuse": "textures/mouth.jpg"}
+		if label.begins_with("Tongue-"):
+			maps = {"diffuse": "textures/tongue.jpg"}
+		material.set_shader_parameter("normal_strength", 0.22)
+	if hair:
+		var hair_settings: Dictionary = profile["hair_settings"].get("Dnaddr:Lateral horsetail_01", {})
+		material.set_shader_parameter("use_hair_colors", true)
+		material.set_shader_parameter("hair_root", _color(hair_settings.get("rootColor", {}), Color("08080a")).lightened(0.006))
+		material.set_shader_parameter("hair_tip", _color(hair_settings.get("tipColor", {}), Color("16161a")))
+		material.set_shader_parameter("surface_roughness", 0.68)
+		material.set_shader_parameter("surface_specular", 0.28)
+	for role: String in maps:
+		if maps[role].is_empty():
+			continue
+		var parameter := "base" if role == "diffuse" else ("makeup" if role == "decal" else role)
+		if material.shader == OVERLAY and role not in ["diffuse", "normal", "alpha"]:
+			continue
+		material.set_shader_parameter("use_" + parameter + "_texture", true)
+		material.set_shader_parameter(parameter + "_texture", load(BASE + maps[role]))
+	if overlay:
+		material.set_shader_parameter("alpha_bias", float(settings.get("Alpha Adjust", "0")))
+		material.set_shader_parameter("opacity_limit", 0.88 if mesh_name == "OriginalStockings" else 0.7)
+		material.set_shader_parameter("alpha_channel", Vector4(0, 0, 0, 1) if record.get("alpha_channel", "r") == "a" else Vector4(1, 0, 0, 0))
+		if mesh_name == "OriginalEyeReflection":
+			material.set_shader_parameter("surface_roughness", 0.12)
+			material.set_shader_parameter("surface_specular", 0.85)
+		material.render_priority = 2 if mesh_name.begins_with("OriginalEye") else 1
+	material.set_meta("source_preset", profile["preset"])
+	return material
+
+static func _color(hsv: Dictionary, fallback: Color) -> Color:
+	if hsv.is_empty():
+		return fallback
+	return Color.from_hsv(float(hsv.get("h", "0")), float(hsv.get("s", "0")), float(hsv.get("v", "1")))

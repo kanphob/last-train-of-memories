@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pwa78"]
+resource_name = "Pastel_e2c2af"
+albedo_color = Color(0.8862745, 0.7607843, 0.6862745, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_5bflr"]
+size = Vector3(0.65, 3.6, 0.7)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_buwuk"]
+size = Vector3(0.65, 3.6, 0.7)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_767s6"]
+resource_name = "Pastel_7c98a3"
+albedo_color = Color(0.4862745, 0.59607846, 0.6392157, 1)
+metallic_specular = 0.18
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="BoxMesh_cy5fg"]
+size = Vector3(0.9, 0.18, 0.95)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_i1epm"]
+size = Vector3(0.65, 3.6, 0.7)
+
+[sub_resource type="BoxMesh" id="BoxMesh_fkbdu"]
+size = Vector3(7.6, 0.7, 0.32)
+
+[node name="EntranceGate" type="Node3D" unique_id=1474643178]
+
+[node name="Pillar" type="MeshInstance3D" parent="." unique_id=479547396]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 1.8, 0)
+material_override = SubResource("StandardMaterial3D_pwa78")
+mesh = SubResource("BoxMesh_5bflr")
+
+[node name="PillarCollision" type="StaticBody3D" parent="." unique_id=1731040143]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 1.8, 0)
+
+[node name="@CollisionShape3D@11" type="CollisionShape3D" parent="PillarCollision" unique_id=1415546698]
+shape = SubResource("BoxShape3D_buwuk")
+
+[node name="PillarCap" type="MeshInstance3D" parent="." unique_id=499483120]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.8, 3.65, 0)
+material_override = SubResource("StandardMaterial3D_767s6")
+mesh = SubResource("BoxMesh_cy5fg")
+
+[node name="Pillar_03" type="MeshInstance3D" parent="." unique_id=1546591776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.8, 0)
+material_override = SubResource("StandardMaterial3D_pwa78")
+mesh = SubResource("BoxMesh_5bflr")
+
+[node name="@StaticBody3D@12" type="StaticBody3D" parent="." unique_id=1952140583]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 1.8, 0)
+
+[node name="@CollisionShape3D@13" type="CollisionShape3D" parent="@StaticBody3D@12" unique_id=1423320610]
+shape = SubResource("BoxShape3D_i1epm")
+
+[node name="PillarCap_05" type="MeshInstance3D" parent="." unique_id=471918745]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.8, 3.65, 0)
+material_override = SubResource("StandardMaterial3D_767s6")
+mesh = SubResource("BoxMesh_cy5fg")
+
+[node name="EntranceSign" type="MeshInstance3D" parent="." unique_id=2057838468]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.35, 0)
+material_override = SubResource("StandardMaterial3D_767s6")
+mesh = SubResource("BoxMesh_fkbdu")
+
+[node name="EntranceName" type="Label3D" parent="." unique_id=229964504]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.35, 0.18)
+pixel_size = 0.006
+modulate = Color(1, 0.9607843, 0.8862745, 1)
+text = "HANEUL ACADEMY"
+font_size = 56
+outline_size = 3

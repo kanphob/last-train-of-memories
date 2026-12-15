@@ -1,0 +1,2942 @@
+{
+  "batch": "2026-12-15",
+  "requested": 114,
+  "archived": 114,
+  "bytes": 5448400638,
+  "executed_plugins": false,
+  "packages": [
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv1-Entrance.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv1-Entrance.2.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv1-Entrance.2.var",
+      "sha256": "9440BB5354D070AAC96FAB07B41B874AE0AE0CC211D34775DB8CD6FC50055163",
+      "bytes": 29620264,
+      "creator": "DragonPhantom",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/school entrance.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.1.var",
+      "archive": "source/DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.1.var",
+      "sha256": "6BAD1D796CEE3BCA488A36C775852BACC568A594AA79897710B884552E98D371",
+      "bytes": 260909256,
+      "creator": "DragonPhantom",
+      "license": "CC BY-NC",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/SKYBOX/dp world megacity skyboxes-aeroview.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv2-Gym.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv2-Gym.2.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv2-Gym.2.var",
+      "sha256": "82D36A673B525B3947B43B9A100C0732C2EECEA2FAADAA338C05416F96749006",
+      "bytes": 21792009,
+      "creator": "DragonPhantom",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/school gym.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv3-Classroom.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv3-Classroom.2.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv3-Classroom.2.var",
+      "sha256": "AE9570C904B88F18208066A0D022D93161C5AB440D514F73EA4C724A52760BA9",
+      "bytes": 39247080,
+      "creator": "DragonPhantom",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/school classroom.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv4-Cafeteria.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv4-Cafeteria.2.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv4-Cafeteria.2.var",
+      "sha256": "99D110F7CF98030B625D8EF5266F9B03E2EFD54931E8C8EE499DB37EC3FFF726",
+      "bytes": 28544828,
+      "creator": "DragonPhantom",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/school cafeteria.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv5-Hallway.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv5-Hallway.2.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv5-Hallway.2.var",
+      "sha256": "42391E988CABF5160E9DBD1C900DD83A32A266C9D9FF17196B4F733BC32C17EF",
+      "bytes": 17681145,
+      "creator": "DragonPhantom",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/school hallway.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Assset]SchoolEnv6-lecture_hall.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Assset]SchoolEnv6-lecture_hall.1.var",
+      "archive": "source/DragonPhantom.[DP][Assset]SchoolEnv6-lecture_hall.1.var",
+      "sha256": "13D72895A67B0B33E291FC5153DD2A13906D5085344B2C8A81893ED218DBC1D2",
+      "bytes": 9593743,
+      "creator": "DragonPhantom",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/env/schoole lecture hall.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP][Asset]World_Megacity_Skyboxes-Aeroview.latest": {
+          "licenseType": "CC BY-NC",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "VamTastic.Kate's_DormRoom.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VamTastic.Kate's_DormRoom.1.var",
+      "archive": "source/VamTastic.Kate's_DormRoom.1.var",
+      "sha256": "005343C2F37376570396389B57F8CE57D8790DAAAB2D89F49C63E38A450C7107",
+      "bytes": 26462121,
+      "creator": "VamTastic",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Vamtastic/kates_dormroom.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "bqbq.KoreanStudio_v.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\bqbq.KoreanStudio_v.1.var",
+      "archive": "source/bqbq.KoreanStudio_v.1.var",
+      "sha256": "B5C2F03886879F4DF264B0A34FB2CB65744B7681BBECCE5291B7F37334CD4179",
+      "bytes": 230106532,
+      "creator": "bqbq",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 17,
+      "bundles": [
+        "Custom/Scripts/bqbq/KoreanStudio_v/koreanstudio_environment_v2.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 15,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Damarmau.field_path.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Damarmau.field_path.2.var",
+      "archive": "source/Damarmau.field_path.2.var",
+      "sha256": "4C48A9949ADD05C0826C5C0AB73C09C87665E7CE2261E298823D70838C1C3678",
+      "bytes": 30171598,
+      "creator": "Damarmau",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/DAMARMAU/damarmau_field_path.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "VamTastic.GameShop.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VamTastic.GameShop.1.var",
+      "archive": "source/VamTastic.GameShop.1.var",
+      "sha256": "70348BB4D352FC33B46AA56F802D8AF4C404D865442AD4A0D6C97D33B831DB93",
+      "bytes": 13867836,
+      "creator": "VamTastic",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Environment/Game-shop.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "hirohiro.pool_with_bar.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\hirohiro.pool_with_bar.1.var",
+      "archive": "source/hirohiro.pool_with_bar.1.var",
+      "sha256": "7AD111A5120478D0D61D01FCDC82AD409723572F148902DF050CFB5172077197",
+      "bytes": 14273034,
+      "creator": "hirohiro",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/hirohiro/hirohiro_pool_with_bar.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "MacGruber.Essentials.16": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "MacGruber.Essentials.16.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MacGruber.Essentials.16.var",
+      "archive": "source/MacGruber.Essentials.16.var",
+      "sha256": "6FE7202EDCF81ABA633EFD0500B328EC0EBEC4C6DF6C207192179D7C7383BF1C",
+      "bytes": 53973,
+      "creator": "MacGruber",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 17,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 15,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "VamTastic.Japanes_Villiage.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VamTastic.Japanes_Villiage.1.var",
+      "archive": "source/VamTastic.Japanes_Villiage.1.var",
+      "sha256": "B9EE2313857E8F7E97727AB5936C0F85AF3B1EE9CC0CD1CBAAABB6F4A182CF04",
+      "bytes": 33786522,
+      "creator": "VamTastic",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Environment/jap-town.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "OriginalCustard.March7Room.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\OriginalCustard.March7Room.1.var",
+      "archive": "source/OriginalCustard.March7Room.1.var",
+      "sha256": "2B50815819D04DCD233E44B31FD03A74DD517613374EE3217E0EBDF6B6E03857",
+      "bytes": 72369553,
+      "creator": "OriginalCustard",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/march_7ths_room.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "MrRipley.UnityAssetVamifier22.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "moyashi.PostProcessing.7": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Stopper.LightOptions.5": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "TheOriginalBatatis.UniverseSky_(Asset).latest": {
+          "licenseType": "CC BY-ND",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "moyashi.PostProcessing.7.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\moyashi.PostProcessing.7.var",
+      "archive": "source/moyashi.PostProcessing.7.var",
+      "sha256": "2EDDF6D95CC89DFD9E5C34D6E2A6C05D313FAA764A8FFC0E8C67155426BA385E",
+      "bytes": 280894,
+      "creator": "moyashi",
+      "license": "CC BY-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 17,
+      "bundles": [
+        "Custom/Assets/moyashi/Moyashi_PostProcessing7.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 6,
+      "image_count": 4,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MrRipley.UnityAssetVamifier22.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MrRipley.UnityAssetVamifier22.1.var",
+      "archive": "source/MrRipley.UnityAssetVamifier22.1.var",
+      "sha256": "BD1A847382CA4C11937ECC5C9C0920446CAB68BB27E7E6CC7CC90AA1012CC6D2",
+      "bytes": 5359,
+      "creator": "MrRipley",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Stopper.LightOptions.5.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Stopper.LightOptions.5.var",
+      "archive": "source/Stopper.LightOptions.5.var",
+      "sha256": "FC60CAC4176656ABCEEEFFEB95D336662B908194E68F33DC354FDF0B2BCB63AE",
+      "bytes": 7090,
+      "creator": "Stopper",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 3,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 2,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "TheOriginalBatatis.UniverseSky_(Asset).1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\TheOriginalBatatis.UniverseSky_(Asset).1.var",
+      "archive": "source/TheOriginalBatatis.UniverseSky_(Asset).1.var",
+      "sha256": "509EB5D99FDB324B5702AE0B95BB5BCE08AEF529BD873CF917D6CC196E014DCA",
+      "bytes": 156167206,
+      "creator": "TheOriginalBatatis",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/TheOriginalBatatis/batatis-skybox.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "zzzat16h.Modern_Kitchen.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\zzzat16h.Modern_Kitchen.2.var",
+      "archive": "source/zzzat16h.Modern_Kitchen.2.var",
+      "sha256": "2BC17CFA20EA81AF52562AB86AFE1A0F9A1E3081A0BF57CCD219D31C8AA50EAC",
+      "bytes": 179887327,
+      "creator": "zzzat16h",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/Modern Kitchen/modern kitchen.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "MacGruber.PostMagic.3": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "MacGruber.PostMagic.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MacGruber.PostMagic.3.var",
+      "archive": "source/MacGruber.PostMagic.3.var",
+      "sha256": "24B04FF50A260C7D22F6C7C284378FB3DBE239F671907F771EAA81DA22D7B86E",
+      "bytes": 31665997,
+      "creator": "MacGruber",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 39,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 14,
+      "image_count": 24,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Nial.[Assets]_Office.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Nial.[Assets]_Office.1.var",
+      "archive": "source/Nial.[Assets]_Office.1.var",
+      "sha256": "0DC3DEDA0ECC5CDC1109B062C0FD7DA463A5903C448788BE9DBDFA6DA404AA41",
+      "bytes": 17561951,
+      "creator": "Nial",
+      "license": "CC BY-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Nial/office.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "BlackRavenVR.BR-Club_Sega.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\BlackRavenVR.BR-Club_Sega.1.var",
+      "archive": "source/BlackRavenVR.BR-Club_Sega.1.var",
+      "sha256": "446A8895046AD4E4D8E5EAAEEAE4E0FDFDDF70DDF5DB99D8AD723CF739067590",
+      "bytes": 32536699,
+      "creator": "BlackRavenVR",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/Black Raven/Interiors/arcade_sotenbori.assetbundle",
+        "Custom/Assets/Black Raven/Interiors/arcade_sotenbori_lights.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "TiSeb.Colortone.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "MacGruber.PostMagic.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Asset]Big_College_Swimming_Pool.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Asset]Big_College_Swimming_Pool.1.var",
+      "archive": "source/DragonPhantom.[DP][Asset]Big_College_Swimming_Pool.1.var",
+      "sha256": "14025864D475413597B2A86A3A94BD095A76EE5B97BE2808E0A19A381D243A28",
+      "bytes": 17475577,
+      "creator": "DragonPhantom",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 8,
+      "bundles": [
+        "Custom/Assets/colorcorrect.assetbundle",
+        "Custom/Assets/DragonPhantom/college swimming pool.assetbundle",
+        "Custom/Assets/DragonPhantom/env/Poolwater.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "DragonPhantom.[DP]basic-skybox-pack-1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP]basic-skybox-pack-1.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP]basic-skybox-pack-1.1.var",
+      "archive": "source/DragonPhantom.[DP]basic-skybox-pack-1.1.var",
+      "sha256": "4A96AB774F02DE5D07A27B185441D8327E4C193F0126C119B6CD687FBC2C83A4",
+      "bytes": 215175880,
+      "creator": "DragonPhantom",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/SKYBOX/dp-basic-skybox-pack-1.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Beach_Homestead.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Beach_Homestead.1.var",
+      "archive": "source/SuperSamoth.Beach_Homestead.1.var",
+      "sha256": "5F53041EC9DA4A694C3D2F60974C05896BDC427554B05C1CEE12B178085B4386",
+      "bytes": 63976770,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/supersamoth_beachhomestead.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "VaM_SleSar.House_Project.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VaM_SleSar.House_Project.1.var",
+      "archive": "source/VaM_SleSar.House_Project.1.var",
+      "sha256": "A80736C294BDCADAE2CA14F23A3482C51BC2F187FCC7B1623BD5B527B1BFCEAB",
+      "bytes": 162150904,
+      "creator": "VaM_SleSar",
+      "license": "CC BY-NC",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/VaM_SleSar/houseproject.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "VamTastic.Anime_Cafe.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VamTastic.Anime_Cafe.1.var",
+      "archive": "source/VamTastic.Anime_Cafe.1.var",
+      "sha256": "BDC75F23D7D268CAFE4222534C6F2111E829E4ACD799AFE177642E95AD61B3B1",
+      "bytes": 15252036,
+      "creator": "VamTastic",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Vamtastic/animecafe.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "C&G-STUDIO.CozyMeadow.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\C&G-STUDIO.CozyMeadow.1.var",
+      "archive": "source/C&G-STUDIO.CozyMeadow.1.var",
+      "sha256": "FC68AEFAC7CAE01A871321D6503543F7A8A19CAB750DD3839409D94C62AFBA90",
+      "bytes": 14156887,
+      "creator": "C&G-STUDIO",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 7,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 3,
+      "dependencies": {
+        "MacGruber.PostMagic.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "BooMoon.BooMoon_Lut_Pack.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MR.Hero_Tree.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Phawniks.rockyenviornment.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "PetaZwega.Triumph_Spitfire_MKIII_(Car).latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Ghostwalden.Old_Well.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "C&G-STUDIO.SummerMeadow.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MrRipley.UnityAssetVamifier22.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MR.Trees_2.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "YoshiD.giant_oak_tree.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "Xstatic.MegaParticlePack.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SuperSamoth.Assets_Divers_vol2.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Romolas.Skyboxes.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SuperSamoth.Fennec_Fox.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SuperSamoth.Assets_Divers_Vol3.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SuperSamoth.Bengal_Cat.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SuperSamoth.Duck.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "hazmhox.food101.1": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "SuperSamoth.Wine_Bottle.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Shadow Venom.LumenForge.5": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MacGruber.LogicBricks.12": {
+          "licenseType": "PC EA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "BooMoon.BooMoon_Lut_Pack.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\BooMoon.BooMoon_Lut_Pack.4.var",
+      "archive": "source/BooMoon.BooMoon_Lut_Pack.4.var",
+      "sha256": "25E31F73666D8E3100C6D81BB5F538D316B068F55A4E587074992D9159F384D6",
+      "bytes": 15386195,
+      "creator": "BooMoon",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 164,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 163,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "C&G-STUDIO.SummerMeadow.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\C&G-STUDIO.SummerMeadow.1.var",
+      "archive": "source/C&G-STUDIO.SummerMeadow.1.var",
+      "sha256": "881DF4A9C51783840BDC98C9F53779D3BE9DCEF3ACC03EFC664A11A8DDD92224",
+      "bytes": 213257525,
+      "creator": "C&G-STUDIO",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/AssetsConverted/SummerMeadow/SM_Collider_15M.assetbundle",
+        "Custom/Assets/AssetsConverted/SummerMeadow/SM_Picnic.assetbundle",
+        "Custom/Assets/AssetsConverted/SummerMeadow/SM_Wind_Turbine.assetbundle",
+        "Custom/Assets/AssetsConverted/SummerMeadow/Summer_Meadow.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Ghostwalden.Old_Well.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Ghostwalden.Old_Well.1.var",
+      "archive": "source/Ghostwalden.Old_Well.1.var",
+      "sha256": "1389CDAEE8547F30290F2BB71D28C7A78CB1F5822FDA625CA26C11C8623B6844",
+      "bytes": 31490184,
+      "creator": "Ghostwalden",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/Objects/001/Old Stuff/old_well.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "hazmhox.food101.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\hazmhox.food101.1.var",
+      "archive": "source/hazmhox.food101.1.var",
+      "sha256": "8BAAC8A730E3FF2F55EB41FB2DB25636B05E52100C4C3D48C071A03F20E7FBC9",
+      "bytes": 98590466,
+      "creator": "hazmhox",
+      "license": "CC BY-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 6,
+      "bundles": [
+        "Custom/Assets/hazmhox/props/food101/food101_assets.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MacGruber.LogicBricks.12.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MacGruber.LogicBricks.12.var",
+      "archive": "source/MacGruber.LogicBricks.12.var",
+      "sha256": "046E6E96E525E76AA2AB78B46CC33A66067CEF062F119511F4774BC2F1B4AC67",
+      "bytes": 79297,
+      "creator": "MacGruber",
+      "license": "PC EA",
+      "category": "VaM plugin/tool",
+      "entry_count": 65,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 64,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MR.Hero_Tree.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MR.Hero_Tree.1.var",
+      "archive": "source/MR.Hero_Tree.1.var",
+      "sha256": "E10DDA86FB6DFE6F0C2877D59A8B8805D046DE6B884465182D4FCB65C658670D",
+      "bytes": 17771712,
+      "creator": "MR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/herotree.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MR.Trees_2.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MR.Trees_2.1.var",
+      "archive": "source/MR.Trees_2.1.var",
+      "sha256": "0732E73119C57354B39C4F6AE1995F7B1C608C3DA1AA0E1E89FFB8F213A29F6A",
+      "bytes": 2815352,
+      "creator": "MR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/trees2.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "PetaZwega.Triumph_Spitfire_MKIII_(Car).1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\PetaZwega.Triumph_Spitfire_MKIII_(Car).1.var",
+      "archive": "source/PetaZwega.Triumph_Spitfire_MKIII_(Car).1.var",
+      "sha256": "22E65BD7297E5A7AFA2F1FDC7412EEF3D9B0A88C183A3B01B15F2976F04287BE",
+      "bytes": 30216332,
+      "creator": "PetaZwega",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 9,
+      "bundles": [
+        "Custom/Assets/PetaZwega/car-keys.assetbundle",
+        "Custom/Assets/PetaZwega/triumph-spitfire.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 4,
+      "dependencies": {
+        "MacGruber.PostMagic.3": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "ClockwiseSilver.UnityAssetMultiVamifier.2": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Phawniks.rockyenviornment.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Phawniks.rockyenviornment.1.var",
+      "archive": "source/Phawniks.rockyenviornment.1.var",
+      "sha256": "5B08F5652F8AE6E5DFA5F26F4AC636389C5F7C46AEF8000677147CC264F99F36",
+      "bytes": 116981770,
+      "creator": "Phawniks",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/MyPackages/rockyenviornment.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Romolas.Skyboxes.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Romolas.Skyboxes.1.var",
+      "archive": "source/Romolas.Skyboxes.1.var",
+      "sha256": "EE9EF13B36F9B34A91D27777FF85F9D0AC1C0FFDAA2E078523068BCDA8AB3740",
+      "bytes": 193912001,
+      "creator": "Romolas",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Romolas/Skyboxes.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Shadow Venom.LumenForge.5.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Shadow Venom.LumenForge.5.var",
+      "archive": "source/Shadow Venom.LumenForge.5.var",
+      "sha256": "21EE046ECD71741EB22283597330C79165232521D854C13185B41AD1794FD22D",
+      "bytes": 487969,
+      "creator": "Shadow_Venom",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 52,
+      "bundles": [
+        "Custom/Scripts/Shadow Venom/LumenForge/data/efx_coldspark.assetbundle",
+        "Custom/Scripts/Shadow Venom/LumenForge/data/envray.assetbundle",
+        "Custom/Scripts/Shadow Venom/LumenForge/data/heroray.assetbundle",
+        "Custom/Scripts/Shadow Venom/LumenForge/data/skyray.assetbundle",
+        "Custom/Scripts/Shadow Venom/LumenForge/data/stagelight.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 36,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Assets_Divers_vol2.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Assets_Divers_vol2.1.var",
+      "archive": "source/SuperSamoth.Assets_Divers_vol2.1.var",
+      "sha256": "4CC31373A8FC197060292AE1E9CA6D7BB5F06B87EE316BF4BEC5654B711B3BA8",
+      "bytes": 312381770,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 30,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animantelope.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animbirdsvformation.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animcat.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animchick.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animcranebird.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animelephant.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animguppy.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animsharkwaltz.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animtiger.assetbundle",
+        "Custom/Assets/SuperSamoth/Environments/supersamoth-ghiblistylerock.assetbundle",
+        "Custom/Assets/SuperSamoth/Environments/supersamoth_animyingyangtree.assetbundle",
+        "Custom/Assets/SuperSamoth/Environments/supersamoth_ghibliheadhouse.assetbundle",
+        "Custom/Assets/SuperSamoth/Environments/supersamoth_ghiblistylebigrock.assetbundle",
+        "Custom/Assets/SuperSamoth/Fantasy/supersamoth_animpigmanidle.assetbundle",
+        "Custom/Assets/SuperSamoth/Fantasy/supersamoth_animpigmanidlestill.assetbundle",
+        "Custom/Assets/SuperSamoth/Fantasy/supersamoth_animpigmanwak.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animbirdcute.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animkermit.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animmarceltheprizeug.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animtooncat.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animzeldamakar.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_ghibliwhitetotoro.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_naokoghibli.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_piano.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animleaflady.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animsecuritycyborg.assetbundle",
+        "Custom/Assets/SuperSamoth/Tech/supersamoth_animfishhologram.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "AcidBubbles.Timeline.272": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Assets_Divers_Vol3.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Assets_Divers_Vol3.1.var",
+      "archive": "source/SuperSamoth.Assets_Divers_Vol3.1.var",
+      "sha256": "11420FA3C0DBC28A94CDA3FFF1F1DC5FD1D4171E2F8F195DCA0D7410E62CC62D",
+      "bytes": 178353204,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 26,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animcrocodile.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animjaguar.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animmosasaurus.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animpenguin.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animpig.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animwoodlouse.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_clothedshiba.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_dogg.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_doggo.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_dogonitsback.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_huskypup.assetbundle",
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_pygarguekosciuskomorizet.assetbundle",
+        "Custom/Assets/SuperSamoth/Fantasy/supersamoth_diremanta.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_animstylizedfalcon.assetbundle",
+        "Custom/Assets/SuperSamoth/Lightheartedstuff/supersamoth_toondog.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animcrowd.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animcultist.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animgreenman.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animheavyarmoredmech.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animmidas.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animmiko.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_animtigerman.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_coveredbody.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_deadhazmatfemale.assetbundle",
+        "Custom/Assets/SuperSamoth/Peoples/supersamoth_staticcrowd.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Bengal_Cat.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Bengal_Cat.1.var",
+      "archive": "source/SuperSamoth.Bengal_Cat.1.var",
+      "sha256": "07275134DC38389F9912E6FBE6B70C7ED9A855A22679EEB201BD74FC144E486F",
+      "bytes": 4726126,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_bengalcat.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Duck.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Duck.1.var",
+      "archive": "source/SuperSamoth.Duck.1.var",
+      "sha256": "1D30810A9EB93B312ACF30B42CDAF1F0F00E352C600A77A08793D8C83A5F26DB",
+      "bytes": 2893703,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_animduck.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Fennec_Fox.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Fennec_Fox.1.var",
+      "archive": "source/SuperSamoth.Fennec_Fox.1.var",
+      "sha256": "9B1DB34449B225DE8C15430D69381C47C61CCB80D0609657DBE70EA535DA47E9",
+      "bytes": 5405994,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/Animals/supersamoth_fennecfox.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SuperSamoth.Wine_Bottle.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SuperSamoth.Wine_Bottle.1.var",
+      "archive": "source/SuperSamoth.Wine_Bottle.1.var",
+      "sha256": "9FEDF350C5BBDF8DC211F3B17FDD751B2A4313B8AFF095FAD358A5225CC522EC",
+      "bytes": 7092340,
+      "creator": "SuperSamoth",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/SuperSamoth/French Pack/supersamoth_winebottle.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "YoshiD.giant_oak_tree.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\YoshiD.giant_oak_tree.2.var",
+      "archive": "source/YoshiD.giant_oak_tree.2.var",
+      "sha256": "FB363CD9A083D0CD4A8978E05BFD238C7ACC85DB33CB079722264421135673AA",
+      "bytes": 5504223,
+      "creator": "YoshiD",
+      "license": "FC",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/YoshiD/Landscaping/giant_oak_tree.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "LDR.University_Indoor_Swimming_Pool.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\LDR.University_Indoor_Swimming_Pool.1.var",
+      "archive": "source/LDR.University_Indoor_Swimming_Pool.1.var",
+      "sha256": "3B8BEBCDF6F1E37338D00D41328090D080F3390A99698464CD83F47DBAA355D3",
+      "bytes": 73909641,
+      "creator": "LDR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Assets/LDR/LDR_3DAsset/University Indoor Swimming Pool.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "Skynet.FluidSurface.3": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Skynet.FluidSurface.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Skynet.FluidSurface.3.var",
+      "archive": "source/Skynet.FluidSurface.3.var",
+      "sha256": "C5B20405E6E08E0C536BCAA165E7D7927AAC5A390FE69CB9B8D742E6A96C70A2",
+      "bytes": 63345,
+      "creator": "Skynet",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 9,
+      "bundles": [
+        "Custom/Scripts/Skynet/FluidSurface/src/fluidsurfaceassets.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 7,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "panchito.Julies_Apartment.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\panchito.Julies_Apartment.1.var",
+      "archive": "source/panchito.Julies_Apartment.1.var",
+      "sha256": "8CD0012A2FEC0DD85120ED90058E67A8435366CBE6DB87D5AF08748ECA298213",
+      "bytes": 12578010,
+      "creator": "panchito",
+      "license": "CC BY-SA",
+      "category": "Preset/texture/data",
+      "entry_count": 23,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 21,
+      "dependencies": {
+        "YoshiD.lafayette_bedroom.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "rernat.UnityAssetVamifier21.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "YoshiD.lina_bedroom.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "HAL9001.CUA_Editor.9": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Ghostwalden.Apple_Desktop.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Pernus.Wardrobe.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "senorcafe.coffee_cups.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "GiovniYA.assets_v1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Phawniks.garbage.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MR.Black_Cat.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "pklllzx.rockThings.latest": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "MacGruber.PostMagic.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "ptrxxx.photo_scenes.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {
+            "Stopper.LightOptions.5": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Hunting-Succubus.FemaleBodySmootherTessellation.1": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "SupaRioAmateur.Sub_Demi_Eyes.3": {
+              "licenseType": "CC BY-NC-SA",
+              "dependencies": {}
+            },
+            "paledriver.Eyes_reflection_and_shadow.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "kemenate.Morphs.latest": {
+              "licenseType": "FC",
+              "dependencies": {}
+            },
+            "MacGruber.PostMagic.4": {
+              "licenseType": "CC BY-SA",
+              "dependencies": {}
+            },
+            "Mofme.AssetBundle_LuxXeon.latest": {
+              "licenseType": "CC BY-NC-ND",
+              "dependencies": {}
+            },
+            "zzzat16h.Modern_Kitchen.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {
+                "MacGruber.PostMagic.3": {
+                  "licenseType": "CC BY-SA",
+                  "dependencies": {}
+                }
+              }
+            },
+            "everlaster.JointCorrectEE.1": {
+              "licenseType": "CC BY-NC-SA",
+              "dependencies": {
+                "FallenDancer.JointCorrect.11": {
+                  "licenseType": "CC BY-NC-SA",
+                  "dependencies": {}
+                }
+              }
+            },
+            "ascorad.asco-Finger_Morphs.latest": {
+              "licenseType": "FC",
+              "dependencies": {}
+            },
+            "Stopper.AttachToVertex.3": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Stopper.LightOptions.3": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Farger.Farger's_Particle_Pack_Volume_1.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "PluginIdea.PictureToSkybox.2": {
+              "licenseType": "CC BY-ND",
+              "dependencies": {}
+            },
+            "NoStage3.Hair_Long_Wavy_3.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "LFE.LightTexture0.9": {
+              "licenseType": "CC BY-SA",
+              "dependencies": {}
+            },
+            "PluginIdea.HPVL.9": {
+              "licenseType": "CC BY-ND",
+              "dependencies": {}
+            }
+          }
+        },
+        "Mofme.AssetBundle_LuxXeon.latest": {
+          "licenseType": "CC BY-NC-ND",
+          "dependencies": {}
+        },
+        "Skynet.Sex_doll.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {
+            "Stopper.Contortionist.5": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "AcidBubbles.Timeline.287": {
+              "licenseType": "CC BY-SA",
+              "dependencies": {}
+            },
+            "Skynet.Addon_Textures.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Skynet.Modern_Bedroom.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "rernat.UnityAssetVamifier21.1": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "ToumeiHitsuji.DiviningRod.4": {
+              "licenseType": "CC BY-SA",
+              "dependencies": {}
+            },
+            "Stopper.ClothingPluginManager.7": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Stopper.InternalClothingFix.1": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "ZRSX.Character_transparency.4": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            },
+            "Stopper.ClothingPluginManager.latest": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            }
+          }
+        },
+        "Stopper.ClothingPluginManager.7": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Stopper.InternalClothingFix.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "ZRSX.Character_transparency.4": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "zj.Luggage_1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "CheesyFX.CollisionManager.3": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "7th7andwich.Functional_DSLR_Camera.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "chakchak.Overwatch_Skybox_BW_winter.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "MacGruber.LogicBricks.14": {
+          "licenseType": "PC EA",
+          "dependencies": {}
+        },
+        "AcidBubbles.SpawnPoint.6": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "7th7andwich.Functional_DSLR_Camera.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\7th7andwich.Functional_DSLR_Camera.1.var",
+      "archive": "source/7th7andwich.Functional_DSLR_Camera.1.var",
+      "sha256": "9DDB2DC77F17AC0F59ECC8BA4FEBF0E5DF2F82A6A593E4EFA80FFDEF07A4D876",
+      "bytes": 6362011,
+      "creator": "7th7andwich",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/7th7andwich/DSLRCameraFunctional/functional dslr camera.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "AcidBubbles.SpawnPoint.6.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\AcidBubbles.SpawnPoint.6.var",
+      "archive": "source/AcidBubbles.SpawnPoint.6.var",
+      "sha256": "DD1B7FA83A52E584CFBC8ACA05BC62511F9907D969FC9B92A0CFC1F8095425D9",
+      "bytes": 2410,
+      "creator": "AcidBubbles",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "AcidBubbles.Timeline.287.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\AcidBubbles.Timeline.287.var",
+      "archive": "source/AcidBubbles.Timeline.287.var",
+      "sha256": "138E67309FF0747997919AAF4B77A2689E56FA6269DA6A7B8D815F15DC3AFE57",
+      "bytes": 274999,
+      "creator": "AcidBubbles",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 151,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 150,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "ascorad.asco-Finger_Morphs.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\ascorad.asco-Finger_Morphs.1.var",
+      "archive": "source/ascorad.asco-Finger_Morphs.1.var",
+      "sha256": "9C8DE142DD12F0C1E1B9C408307D6C395C1A4342310053BE6E3B7DC0F01E908A",
+      "bytes": 43073,
+      "creator": "ascorad",
+      "license": "FC",
+      "category": "Preset/texture/data",
+      "entry_count": 121,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "chakchak.Overwatch_Skybox_BW_winter.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\chakchak.Overwatch_Skybox_BW_winter.1.var",
+      "archive": "source/chakchak.Overwatch_Skybox_BW_winter.1.var",
+      "sha256": "178977C2B520C506D713E0F00C4B668D9CC45E43AF73F3646D2C167F09AA69DA",
+      "bytes": 607468,
+      "creator": "chakchak",
+      "license": "FC",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/ChakChak/skybox_blizzard_winter.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "CheesyFX.CollisionManager.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\CheesyFX.CollisionManager.3.var",
+      "archive": "source/CheesyFX.CollisionManager.3.var",
+      "sha256": "C2553D98F1398964C80F427EFF3A54F26AA4FC6D228F18DE04FBD38E65C623B3",
+      "bytes": 1842,
+      "creator": "CheesyFX",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "everlaster.JointCorrectEE.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\everlaster.JointCorrectEE.1.var",
+      "archive": "source/everlaster.JointCorrectEE.1.var",
+      "sha256": "C1494DB100C56703FF192AE1D0DB6FE5B97502525DF58D2C8FCA17412A42E014",
+      "bytes": 18330,
+      "creator": "everlaster",
+      "license": "CC BY-NC-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 26,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 13,
+      "image_count": 0,
+      "dependencies": {
+        "FallenDancer.JointCorrect.11": {
+          "licenseType": "CC BY-NC-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "FallenDancer.JointCorrect.11.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\FallenDancer.JointCorrect.11.var",
+      "archive": "source/FallenDancer.JointCorrect.11.var",
+      "sha256": "DAD710F0FDED52B63B627BA750B925E18910B28C3D29137C633D181DA0AABF3A",
+      "bytes": 1167196,
+      "creator": "FallenDancer",
+      "license": "CC BY-NC-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 147,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Farger.Farger's_Particle_Pack_Volume_1.7.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Farger.Farger's_Particle_Pack_Volume_1.7.var",
+      "archive": "source/Farger.Farger's_Particle_Pack_Volume_1.7.var",
+      "sha256": "33E1195CD4C1D5E782DBDE0B5E83EB56C3249945369124F82F546EF6605EEDDA",
+      "bytes": 99420749,
+      "creator": "Farger",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 246,
+      "bundles": [
+        "Custom/Assets/Particle Assets/anamoly_blue_1.assetbundle",
+        "Custom/Assets/Particle Assets/atmosphere entry effect single loop.assetbundle",
+        "Custom/Assets/Particle Assets/blue blast wave.assetbundle",
+        "Custom/Assets/Particle Assets/blue laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/chaotic particle ring pink.assetbundle",
+        "Custom/Assets/Particle Assets/cyberpunk waterfall blue.assetbundle",
+        "Custom/Assets/Particle Assets/elemental earth burst effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental earth effect inner only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental earth effect outer only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental earth effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental fire burst effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental fire effect inner only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental fire effect outer ring only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental fire effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental storm burst effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental water burst effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental water effect inner only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental water effect outer ring only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental water effect.assetbundle",
+        "Custom/Assets/Particle Assets/elemental weather effect inner only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental weather effect outer ring only.assetbundle",
+        "Custom/Assets/Particle Assets/elemental weather effect.assetbundle",
+        "Custom/Assets/Particle Assets/fireworks_002.assetbundle",
+        "Custom/Assets/Particle Assets/fireworks_003.assetbundle",
+        "Custom/Assets/Particle Assets/fireworks_006.assetbundle",
+        "Custom/Assets/Particle Assets/green laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/hyperspace effect v2.assetbundle",
+        "Custom/Assets/Particle Assets/hyperspace effect v3.assetbundle",
+        "Custom/Assets/Particle Assets/hyperspace effect v4.assetbundle",
+        "Custom/Assets/Particle Assets/hyperspace effect.assetbundle",
+        "Custom/Assets/Particle Assets/lightning_ball_pink.assetbundle",
+        "Custom/Assets/Particle Assets/orange laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/papa palpatine.assetbundle",
+        "Custom/Assets/Particle Assets/phaser beam red.assetbundle",
+        "Custom/Assets/Particle Assets/pink laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/pink particle ball thingy.assetbundle",
+        "Custom/Assets/Particle Assets/pink turbulent particle.assetbundle",
+        "Custom/Assets/Particle Assets/platform landing beacon.assetbundle",
+        "Custom/Assets/Particle Assets/portal strange.assetbundle",
+        "Custom/Assets/Particle Assets/purple falling particles v3.assetbundle",
+        "Custom/Assets/Particle Assets/purple laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/purple lasers and blast effects.assetbundle",
+        "Custom/Assets/Particle Assets/purple particle collapse.assetbundle",
+        "Custom/Assets/Particle Assets/random blue plasma lights.assetbundle",
+        "Custom/Assets/Particle Assets/random green laser bolt loop.assetbundle",
+        "Custom/Assets/Particle Assets/red laser with hum 03.assetbundle",
+        "Custom/Assets/Particle Assets/sandstorm straightline winds.assetbundle",
+        "Custom/Assets/Particle Assets/shifting_blue_particles.assetbundle",
+        "Custom/Assets/Particle Assets/shimmer planes red dim loop.assetbundle",
+        "Custom/Assets/Particle Assets/small_circle_pink_halo.assetbundle",
+        "Custom/Assets/Particle Assets/sorcerer casting spell 1.assetbundle",
+        "Custom/Assets/Particle Assets/sorcerer spell 2.assetbundle",
+        "Custom/Assets/Particle Assets/spear_blue_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spear_gold_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spear_green_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spear_orange_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spear_purple_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spear_red_particles.assetbundle",
+        "Custom/Assets/Particle Assets/spinning lights blue sparkle.assetbundle",
+        "Custom/Assets/Particle Assets/spinning particle large gold disc.assetbundle",
+        "Custom/Assets/Particle Assets/spinning particles blue orb.assetbundle",
+        "Custom/Assets/Particle Assets/starfield flythrough v3.assetbundle",
+        "Custom/Assets/Particle Assets/thunderstorm effect super large.assetbundle",
+        "Custom/Assets/Particle Assets/transporter beam strong manual.assetbundle",
+        "Custom/Assets/Particle Assets/transporter_2.assetbundle",
+        "Custom/Assets/Particle Assets/transporter_beam_3.assetbundle",
+        "Custom/Assets/Particle Assets/vent_condensation_billboard_v1.assetbundle",
+        "Custom/Assets/Particle Assets/vent_condensation_effect.assetbundle",
+        "Custom/Assets/Particle Assets/vent_condensation_effect_v2.assetbundle",
+        "Custom/Assets/Particle Assets/vent_condensation_lateral_v1.assetbundle",
+        "Custom/Assets/Particle Assets/vent_condensation_stretched_v1.assetbundle",
+        "Custom/Assets/Particle Assets/vger effect 1.assetbundle",
+        "Custom/Assets/Particle Assets/vger effect 5.assetbundle",
+        "Custom/Assets/Particle Assets/vger effect 6 energy ribbon.assetbundle",
+        "Custom/Assets/Particle Assets/waterfall green medium.assetbundle",
+        "Custom/Assets/Particle Assets/waterfall green wide.assetbundle",
+        "Custom/Assets/Particle Assets/waterfall green.assetbundle",
+        "Custom/Assets/Particle Assets/yellow laser beam.assetbundle",
+        "Custom/Assets/Particle Assets/Instrument Panel Effects/throttle power hyperdrive effect v2.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/3d ball flashing blue with light.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/3d ball flashing green with light.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/3d ball flashing pink with light.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/3d ball flashing red with light.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/antimatter core with full colliders.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/ardent_ballistic_firing_effect_loop.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/ardent_gatling_effect_loop.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/audience lights.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/blue plasma sphere chaotic.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/blue plasma sphere stable.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/boat_motor_cavitation_clockwise.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/bomb flash red w boom.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/bomb fuse effect.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/campfire v2 w colliders.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/campfire.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/candle flame.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/falcon turret blast cycle 2.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/falcon turret blast cycle delay.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/fiery_explosion.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/orbit effect 80meters.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/pink particle collapsing sphere.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/power conduit with colliders.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/rolling steam.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/screen large tactical planetary w collider.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/screen waveform analysis w collider.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/sol system ring effect.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/starfield static.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/starfield_static_box.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/starship burning effect.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/sun_tiny.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/tanhauser_laser and blast effect.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/time machine blue plasma.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/time warp shell blue.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/tub_water_plane_2x2.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/tub_water_plane_3_x_3.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/twister_1.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/twister_version_2.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/warp_speed_effect_hand_size.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/waterfall_small_slow_1.assetbundle",
+        "Custom/Assets/Particle Assets/Particle Potpourri/waterfall_small_slow_2.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 120,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Ghostwalden.Apple_Desktop.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Ghostwalden.Apple_Desktop.1.var",
+      "archive": "source/Ghostwalden.Apple_Desktop.1.var",
+      "sha256": "4D4FBD26FCDF1A72B2AEBB555548313AF935419B022E87463854B61A91945E52",
+      "bytes": 3530613,
+      "creator": "Ghostwalden",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/Objects/011/apple_desktop.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "GiovniYA.assets_v1.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\GiovniYA.assets_v1.1.var",
+      "archive": "source/GiovniYA.assets_v1.1.var",
+      "sha256": "2BC036F31FF49D0057FB51E0889206E386C7904106E19CC5500B0D311C25A06C",
+      "bytes": 91536353,
+      "creator": "GiovniYA",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/GiovniYA/GiovniYA Asset v1.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "HAL9001.CUA_Editor.9.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\HAL9001.CUA_Editor.9.var",
+      "archive": "source/HAL9001.CUA_Editor.9.var",
+      "sha256": "C98E516595AA44B097F3BAE12516E24B29BC68E3AACB9CA7F23A9032EE026EB6",
+      "bytes": 1236818,
+      "creator": "HAL9001",
+      "license": "CC BY-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 9,
+      "bundles": [
+        "Custom/Assets/TCCArchive/Props/staff.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 4,
+      "image_count": 2,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Hunting-Succubus.FemaleBodySmootherTessellation.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Hunting-Succubus.FemaleBodySmootherTessellation.1.var",
+      "archive": "source/Hunting-Succubus.FemaleBodySmootherTessellation.1.var",
+      "sha256": "FC9E10C450A8CA7CA46B3866ECFE8485A27619757E689FDDFC2CDA476E4815EB",
+      "bytes": 7105,
+      "creator": "Hunting-Succubus",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 3,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 2,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "kemenate.Morphs.10.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\kemenate.Morphs.10.var",
+      "archive": "source/kemenate.Morphs.10.var",
+      "sha256": "C9E3C0CB20B7862036B4D75D8F60317657D49092126A129BF29190419B5CA512",
+      "bytes": 1031112,
+      "creator": "kemenate",
+      "license": "FC",
+      "category": "Preset/texture/data",
+      "entry_count": 581,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "LFE.LightTexture0.9.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\LFE.LightTexture0.9.var",
+      "archive": "source/LFE.LightTexture0.9.var",
+      "sha256": "85730E76759BDA3EF327DE8A5DEEDFBBCBE5471E6A6142716894800F9C468BFE",
+      "bytes": 2290704,
+      "creator": "LFE",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 17,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 15,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MacGruber.LogicBricks.14.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MacGruber.LogicBricks.14.var",
+      "archive": "source/MacGruber.LogicBricks.14.var",
+      "sha256": "98645DB19F9E9CCCD3BE2A066E8D92FDE720E2FD31963A91ACDF17B5AB7E07D4",
+      "bytes": 88587,
+      "creator": "MacGruber",
+      "license": "PC EA",
+      "category": "VaM plugin/tool",
+      "entry_count": 71,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 70,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Mofme.AssetBundle_LuxXeon.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Mofme.AssetBundle_LuxXeon.1.var",
+      "archive": "source/Mofme.AssetBundle_LuxXeon.1.var",
+      "sha256": "4BBB75A84B250FBF15FA71DE5B534D72A58FE9EEF00F4E03959661C76013BD48",
+      "bytes": 138802006,
+      "creator": "Mofme",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Mofme/mofme_luxxeon.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "MR.Black_Cat.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\MR.Black_Cat.2.var",
+      "archive": "source/MR.Black_Cat.2.var",
+      "sha256": "177FDDEBD5BFDF32599CAE2B18AD34528F33F3A5DED335B0A3FF028CA67C06FD",
+      "bytes": 3489335,
+      "creator": "MR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/cat.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "NoStage3.Hair_Long_Wavy_3.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\NoStage3.Hair_Long_Wavy_3.1.var",
+      "archive": "source/NoStage3.Hair_Long_Wavy_3.1.var",
+      "sha256": "7B16AA8E9E04FD6B7448850D68A602905B2557E0DCD644978C81A355AEE4A11E",
+      "bytes": 828840,
+      "creator": "NoStage3",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 21,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 9,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Pernus.Wardrobe.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Pernus.Wardrobe.1.var",
+      "archive": "source/Pernus.Wardrobe.1.var",
+      "sha256": "2C1611631A1BD4428BC265C8734E967846E27E796C4B9E64206DA5DBB646F608",
+      "bytes": 656390,
+      "creator": "Pernus",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Pernus_Wardrobe.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Phawniks.garbage.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Phawniks.garbage.1.var",
+      "archive": "source/Phawniks.garbage.1.var",
+      "sha256": "EF521BDD1EFEE0DCCE8A99E20A805B9EC8625DCF99B0FABA6A4E4E445F3A0566",
+      "bytes": 144387959,
+      "creator": "Phawniks",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/MyPackages/garbage.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "pklllzx.rockThings.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\pklllzx.rockThings.1.var",
+      "archive": "source/pklllzx.rockThings.1.var",
+      "sha256": "24A9D4D30A8C7F9042C533D887ECDD23712628820B136C008829723587D8DCDC",
+      "bytes": 62331167,
+      "creator": "pklllzx",
+      "license": "CC BY-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 29,
+      "bundles": [
+        "Custom/Assets/pklllzx_rockThings/4stringbass.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/5stringbass.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/dguitar.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/drumset.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/drumstick.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/eguitar.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/fender.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/guitarstand.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/lespaul.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/microphone.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/microphone2.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/singlecab.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/stage.assetbundle",
+        "Custom/Assets/pklllzx_rockThings/vguitar.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 14,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "PluginIdea.HPVL.9.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\PluginIdea.HPVL.9.var",
+      "archive": "source/PluginIdea.HPVL.9.var",
+      "sha256": "0070852734F9B791DAF1AECADE2F5CBBE1616CDA7868689F29753E96B440FCB0",
+      "bytes": 181666,
+      "creator": "PluginIdea",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 8,
+      "bundles": [
+        "Custom/Scripts/PluginIdea/HPVL/resources/hpvl124.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 6,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "PluginIdea.PictureToSkybox.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\PluginIdea.PictureToSkybox.2.var",
+      "archive": "source/PluginIdea.PictureToSkybox.2.var",
+      "sha256": "51C7794C1C14121892E3E08EBF84298DB13CDB16E8992EE01598BB970F6422E9",
+      "bytes": 69280,
+      "creator": "PluginIdea",
+      "license": "CC BY-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Scripts/PluginIdea/Picture2Skybox/resources/imgskybox2.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 3,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "ptrxxx.photo_scenes.14.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\ptrxxx.photo_scenes.14.var",
+      "archive": "source/ptrxxx.photo_scenes.14.var",
+      "sha256": "F3888C5615763633F709D38211F9E390B9A773FA0C386212AC42A372577D77EC",
+      "bytes": 15352932,
+      "creator": "ptrxxx",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 25,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 17,
+      "dependencies": {
+        "Stopper.LightOptions.5": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Hunting-Succubus.FemaleBodySmootherTessellation.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "SupaRioAmateur.Sub_Demi_Eyes.3": {
+          "licenseType": "CC BY-NC-SA",
+          "dependencies": {}
+        },
+        "paledriver.Eyes_reflection_and_shadow.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "kemenate.Morphs.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "MacGruber.PostMagic.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Mofme.AssetBundle_LuxXeon.latest": {
+          "licenseType": "CC BY-NC-ND",
+          "dependencies": {}
+        },
+        "zzzat16h.Modern_Kitchen.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {
+            "MacGruber.PostMagic.3": {
+              "licenseType": "CC BY-SA",
+              "dependencies": {}
+            }
+          }
+        },
+        "everlaster.JointCorrectEE.1": {
+          "licenseType": "CC BY-NC-SA",
+          "dependencies": {
+            "FallenDancer.JointCorrect.11": {
+              "licenseType": "CC BY-NC-SA",
+              "dependencies": {}
+            }
+          }
+        },
+        "FallenDancer.JointCorrect.11": {
+          "licenseType": "CC BY-NC-SA",
+          "dependencies": {}
+        },
+        "ascorad.asco-Finger_Morphs.latest": {
+          "licenseType": "FC",
+          "dependencies": {}
+        },
+        "Stopper.AttachToVertex.3": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Stopper.LightOptions.3": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Farger.Farger's_Particle_Pack_Volume_1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "PluginIdea.PictureToSkybox.2": {
+          "licenseType": "CC BY-ND",
+          "dependencies": {}
+        },
+        "NoStage3.Hair_Long_Wavy_3.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "LFE.LightTexture0.9": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "PluginIdea.HPVL.9": {
+          "licenseType": "CC BY-ND",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "rernat.UnityAssetVamifier21.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\rernat.UnityAssetVamifier21.1.var",
+      "archive": "source/rernat.UnityAssetVamifier21.1.var",
+      "sha256": "BB404FE638A4DE9AD2C5A2D89F649CEDFEA6996A320301ABEEB33F01CEF0C310",
+      "bytes": 5275,
+      "creator": "rernat",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "senorcafe.coffee_cups.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\senorcafe.coffee_cups.1.var",
+      "archive": "source/senorcafe.coffee_cups.1.var",
+      "sha256": "DC8650F4F4DD4A74DD8A4F74EB98FD8A34BB319BE528C14C3EA2E86968939518",
+      "bytes": 391353,
+      "creator": "senorcafe",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/SenorCafe/coffee_cups.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Skynet.Addon_Textures.12.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Skynet.Addon_Textures.12.var",
+      "archive": "source/Skynet.Addon_Textures.12.var",
+      "sha256": "E98DC1543C0A308242865C36DBBD1876494417045EAF1A3025D3F5201AAE41E9",
+      "bytes": 413974447,
+      "creator": "Skynet",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 79,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 78,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Skynet.Modern_Bedroom.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Skynet.Modern_Bedroom.4.var",
+      "archive": "source/Skynet.Modern_Bedroom.4.var",
+      "sha256": "6EDB30B5CF846F0E613E45F1E37C499FF96E9052CD187C3109F438753872BB9A",
+      "bytes": 43454915,
+      "creator": "Skynet",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/modern bedroom baked.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Skynet.Sex_doll.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Skynet.Sex_doll.1.var",
+      "archive": "source/Skynet.Sex_doll.1.var",
+      "sha256": "EA55F19C6BC31426D91D179126E146F2D802C1DB69BC6DD7E00E5BC2FBA258EA",
+      "bytes": 14485477,
+      "creator": "Skynet",
+      "license": "CC BY",
+      "category": "Preset/texture/data",
+      "entry_count": 13,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 4,
+      "dependencies": {
+        "Stopper.Contortionist.5": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "AcidBubbles.Timeline.287": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Skynet.Addon_Textures.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Skynet.Modern_Bedroom.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {
+            "rernat.UnityAssetVamifier21.1": {
+              "licenseType": "CC BY",
+              "dependencies": {}
+            }
+          }
+        },
+        "rernat.UnityAssetVamifier21.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "ToumeiHitsuji.DiviningRod.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Stopper.ClothingPluginManager.7": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Stopper.InternalClothingFix.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "ZRSX.Character_transparency.4": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Stopper.ClothingPluginManager.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Stopper.AttachToVertex.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Stopper.AttachToVertex.3.var",
+      "archive": "source/Stopper.AttachToVertex.3.var",
+      "sha256": "681A00D283432569B92498AAA0ADD8B7A78F462CE60FE3E1412CEE215BD29025",
+      "bytes": 5420,
+      "creator": "Stopper",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Stopper.Contortionist.5.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Stopper.Contortionist.5.var",
+      "archive": "source/Stopper.Contortionist.5.var",
+      "sha256": "AB49043B3ED017993D581F84AC17D64792FB07ED2109E44AE3FC2ED786A2B4C3",
+      "bytes": 3564,
+      "creator": "Stopper",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Stopper.InternalClothingFix.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Stopper.InternalClothingFix.1.var",
+      "archive": "source/Stopper.InternalClothingFix.1.var",
+      "sha256": "641A411889E7DD7920A7C9422D1062BDF1D71B580989B8578165CC5CF85A34D5",
+      "bytes": 996,
+      "creator": "Stopper",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "SupaRioAmateur.Sub_Demi_Eyes.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\SupaRioAmateur.Sub_Demi_Eyes.3.var",
+      "archive": "source/SupaRioAmateur.Sub_Demi_Eyes.3.var",
+      "sha256": "CFD9C6142880D8AA79AE81FBD1A62160D67755863F63FF2FD9803025A64C1E3B",
+      "bytes": 6730325,
+      "creator": "SupaRioAmateur",
+      "license": "CC BY-NC-SA",
+      "category": "Unity asset bundle",
+      "entry_count": 51,
+      "bundles": [
+        "Custom/Scripts/emissiveshader.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 23,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "ToumeiHitsuji.DiviningRod.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\ToumeiHitsuji.DiviningRod.4.var",
+      "archive": "source/ToumeiHitsuji.DiviningRod.4.var",
+      "sha256": "837D747B377C8C4825590210CA40CFE4A309A11A742051CA0271969E6C279E5E",
+      "bytes": 6401,
+      "creator": "ToumeiHitsuji",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "YoshiD.lafayette_bedroom.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\YoshiD.lafayette_bedroom.1.var",
+      "archive": "source/YoshiD.lafayette_bedroom.1.var",
+      "sha256": "860968DC9C54A65FC2C3641EEEBB25CA004F40F43771813FE9CB473903939893",
+      "bytes": 42736667,
+      "creator": "YoshiD",
+      "license": "FC",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/YoshiD/Bedrooms/lafayette_bedroom.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "YoshiD.lina_bedroom.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\YoshiD.lina_bedroom.1.var",
+      "archive": "source/YoshiD.lina_bedroom.1.var",
+      "sha256": "C640B9A62135D35DD53523822B22BF6E0CDE04FB31A58BDD319C4A5F202E0770",
+      "bytes": 22251084,
+      "creator": "YoshiD",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/YoshiD/Bedrooms/lina_bedroom.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "zj.Luggage_1.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\zj.Luggage_1.1.var",
+      "archive": "source/zj.Luggage_1.1.var",
+      "sha256": "9CA965E18F9764B2881747858EA9AA9E4B4B5E7A773A4ED43BEBBBA6E999D5A2",
+      "bytes": 4258763,
+      "creator": "zj",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/zj/行李箱.assetbundle",
+        "Custom/Assets/zj/行李箱1.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "ZRSX.Character_transparency.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\ZRSX.Character_transparency.4.var",
+      "archive": "source/ZRSX.Character_transparency.4.var",
+      "sha256": "52DFEA2379C2EDC07DF4210546E4C7F8B7F89F7ACC375A66ABB5365CE579B399",
+      "bytes": 40501,
+      "creator": "ZRSX",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 4,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Yass.sagano_bamboo_forest.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Yass.sagano_bamboo_forest.1.var",
+      "archive": "source/Yass.sagano_bamboo_forest.1.var",
+      "sha256": "D45FBC275A920B89BCF8ACE2A8C43F4864AC0336741EF58AB0AFFE04D4CC1CEA",
+      "bytes": 7571614,
+      "creator": "Yass",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/sagano_bamboo_forest.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "null7881.Rooftop.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\null7881.Rooftop.1.var",
+      "archive": "source/null7881.Rooftop.1.var",
+      "sha256": "2DECF92DD28376BDF45DDDA8B3A8D8F4786BA9ED9FCBA1A0148105B945FFC5B3",
+      "bytes": 1040484,
+      "creator": "null7881",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/null7881/null7881_rooftop.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "LDR.Modern_Student_Bedroom.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\LDR.Modern_Student_Bedroom.1.var",
+      "archive": "source/LDR.Modern_Student_Bedroom.1.var",
+      "sha256": "529B6C57BCC9AA497DBB3E8800CC661624F0C4E2820821B3E4F4C7A73872F8B2",
+      "bytes": 44114700,
+      "creator": "LDR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Assets/LDR/LDR_3DAsset/modern student bedroom.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Nyx.MISIDE_HOUSE.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Nyx.MISIDE_HOUSE.1.var",
+      "archive": "source/Nyx.MISIDE_HOUSE.1.var",
+      "sha256": "CAAD2D7FF929873E602E5DD8C4849AC148CC5633FD9ECE65411CD855C5F49543",
+      "bytes": 20126164,
+      "creator": "Nyx",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Nyx/Miside House.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "LDR.Care_room.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\LDR.Care_room.1.var",
+      "archive": "source/LDR.Care_room.1.var",
+      "sha256": "1CC45AEB5473E615AD1426B40946A396EF57452ED5CF77AB82EFA6000A3240B9",
+      "bytes": 25509696,
+      "creator": "LDR",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/LDR_3DAsset/Care room.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "MrRipley.UnityAssetVamifier22.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "DragonPhantom.[DP]basic-skybox-pack-1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Yass.seoul_city.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Yass.seoul_city.1.var",
+      "archive": "source/Yass.seoul_city.1.var",
+      "sha256": "ECD894F4B307A711A233F1D599ACCAB3C3BE4759B42E6AB77F7E30015DB6F382",
+      "bytes": 82737441,
+      "creator": "Yass",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/seoul_city.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Ghostwalden.wild_west_train_station.3.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Ghostwalden.wild_west_train_station.3.var",
+      "archive": "source/Ghostwalden.wild_west_train_station.3.var",
+      "sha256": "E1D1D1B97048B6ED5B7483EA39B2B7A13041DE9E1ECAA156EC18A4F4441851D7",
+      "bytes": 84640758,
+      "creator": "Ghostwalden",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 7,
+      "bundles": [
+        "Custom/Assets/GWD/Projects/Unity Assets Environment 2025-002/wild_west_train_station.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 4,
+      "dependencies": {
+        "NoStage3.UnityAssetVamifier.20": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MacGruber.PostMagic.4": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "Romolas.Skyboxes.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Metamorphosis.Simple_pink_and_gray_themed_bedroom_with_a_large_window_view.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Metamorphosis.Simple_pink_and_gray_themed_bedroom_with_a_large_window_view.1.var",
+      "archive": "source/Metamorphosis.Simple_pink_and_gray_themed_bedroom_with_a_large_window_view.1.var",
+      "sha256": "87B1FFF67B201442A246F0829388CA24CDCE0633D140A5ACC1DB4BE5BA56F60D",
+      "bytes": 84487002,
+      "creator": "Metamorphosis",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/kloppenheim 06 (pure sky).assetbundle",
+        "Custom/Assets/simple cozy bedroom final_final.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Nial.[Assets]_Fitness_gym.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Nial.[Assets]_Fitness_gym.1.var",
+      "archive": "source/Nial.[Assets]_Fitness_gym.1.var",
+      "sha256": "C8BB108F076D9BD7707D5B6E1C82FBE48C644D8AF1D30C14EF2AF36B270A4CB3",
+      "bytes": 42731120,
+      "creator": "Nial",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Nial/fitnessgym.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Nial.[Assets]_Gym_stuff.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Nial.[Assets]_Gym_stuff.1.var",
+      "archive": "source/Nial.[Assets]_Gym_stuff.1.var",
+      "sha256": "3E06E8A58256DD2B6B429FDFB1D00774212243E94CD6E9FBE698CF6A9C80AB0B",
+      "bytes": 5771846,
+      "creator": "Nial",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/Nial/gym stuff.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "OriginalCustard.KellyUnplayedSong.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\OriginalCustard.KellyUnplayedSong.1.var",
+      "archive": "source/OriginalCustard.KellyUnplayedSong.1.var",
+      "sha256": "5C89070338456F668C7248F4F25EC78F13E7E878F5A90E51B8955E5F261F6AC2",
+      "bytes": 59907047,
+      "creator": "OriginalCustard",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 13,
+      "bundles": [
+        "Custom/Assets/decorations.assetbundle",
+        "Custom/Assets/fireplace.assetbundle",
+        "Custom/Assets/music_book.assetbundle",
+        "Custom/Assets/piano_fix.assetbundle",
+        "Custom/Assets/rectangular_frame.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 6,
+      "dependencies": {
+        "NoStage3.UnityAssetVamifier.20": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "TacoCat.Show_room.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "MrRipley.UnityAssetVamifier22.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Blazedust.Script_ColorScale.2": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "DragonPhantom.[DP][Asset]Basic_Skyboxes_1.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "DemonLord.SkyboxColor.2": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Norm.Campfire.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "everlaster.FloatParamRandomizerEE.7": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "PluginIdea.FakeLampBulb.4": {
+          "licenseType": "CC BY-ND",
+          "dependencies": {}
+        },
+        "Stopper.LightOptions.5": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "Farger.The_Rose.latest": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        },
+        "moyashi.PostProcessing.7": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Blazedust.Script_ColorScale.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Blazedust.Script_ColorScale.2.var",
+      "archive": "source/Blazedust.Script_ColorScale.2.var",
+      "sha256": "9D70C9ABDF1AD767925D4453E53F9E047FE104A6BA6C0AEF5A200FBDE0BC5D71",
+      "bytes": 8330,
+      "creator": "Blazedust",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "DemonLord.SkyboxColor.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DemonLord.SkyboxColor.2.var",
+      "archive": "source/DemonLord.SkyboxColor.2.var",
+      "sha256": "1C189B45290C869787D39F9785AE399D47D232F3F0E86EAE2BDA44028A58F197",
+      "bytes": 5051,
+      "creator": "DemonLord",
+      "license": "CC BY",
+      "category": "VaM plugin/tool",
+      "entry_count": 2,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 1,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "DragonPhantom.[DP][Asset]Basic_Skyboxes_1.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\DragonPhantom.[DP][Asset]Basic_Skyboxes_1.1.var",
+      "archive": "source/DragonPhantom.[DP][Asset]Basic_Skyboxes_1.1.var",
+      "sha256": "4A31E95455DBFF180F0F825D5F4BC275D70AD1E2A865A7725758797C34A90DE2",
+      "bytes": 140296874,
+      "creator": "DragonPhantom",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/DragonPhantom/SKYBOX/dp basic skyboxes 1.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "everlaster.FloatParamRandomizerEE.7.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\everlaster.FloatParamRandomizerEE.7.var",
+      "archive": "source/everlaster.FloatParamRandomizerEE.7.var",
+      "sha256": "521E1BB6FCAB698F2CB10DA335E1D1326A481ED42AD352FCBE8A3AA8D6D38F1F",
+      "bytes": 18167,
+      "creator": "everlaster",
+      "license": "CC BY-SA",
+      "category": "VaM plugin/tool",
+      "entry_count": 24,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 12,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Farger.The_Rose.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Farger.The_Rose.2.var",
+      "archive": "source/Farger.The_Rose.2.var",
+      "sha256": "E4C3DBF60E8BB7FACDE34D33F64A39EB971D408547C093CE02F9CC53CFE2CF88",
+      "bytes": 39116809,
+      "creator": "Farger",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 49,
+      "bundles": [
+        "Custom/Assets/Roses/cabinet modern 1.assetbundle",
+        "Custom/Assets/Roses/flower_rose_blue.assetbundle",
+        "Custom/Assets/Roses/flower_rose_blue_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_deep_purple.assetbundle",
+        "Custom/Assets/Roses/flower_rose_deep_purple_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_green.assetbundle",
+        "Custom/Assets/Roses/flower_rose_green_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_orange.assetbundle",
+        "Custom/Assets/Roses/flower_rose_orange_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_pink.assetbundle",
+        "Custom/Assets/Roses/flower_rose_pink_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_purple.assetbundle",
+        "Custom/Assets/Roses/flower_rose_purple_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_red.assetbundle",
+        "Custom/Assets/Roses/flower_rose_red_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_red_tips.assetbundle",
+        "Custom/Assets/Roses/flower_rose_red_tips_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_white.assetbundle",
+        "Custom/Assets/Roses/flower_rose_white_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_rose_yellow.assetbundle",
+        "Custom/Assets/Roses/flower_rose_yellow_emissive.assetbundle",
+        "Custom/Assets/Roses/flower_vase_1.assetbundle",
+        "Custom/Assets/Roses/flower_vase_2.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 24,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Norm.Campfire.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Norm.Campfire.4.var",
+      "archive": "source/Norm.Campfire.4.var",
+      "sha256": "F5BE4EA31C36700A3FB90BE9208841C4A43B4B1A7FAE57CE0EA57058D8D2B6B9",
+      "bytes": 4842704,
+      "creator": "Norm",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 3,
+      "bundles": [
+        "Custom/Assets/Norm/Campfire/Campfire.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "PluginIdea.FakeLampBulb.4.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\PluginIdea.FakeLampBulb.4.var",
+      "archive": "source/PluginIdea.FakeLampBulb.4.var",
+      "sha256": "E8737BA19CAAE707A83B03D156209BFCC87908A9649557215885ECF29DE0F852",
+      "bytes": 18782,
+      "creator": "PluginIdea",
+      "license": "CC BY-ND",
+      "category": "VaM plugin/tool",
+      "entry_count": 7,
+      "bundles": [],
+      "native_models": [],
+      "script_count": 6,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "TacoCat.Show_room.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\TacoCat.Show_room.1.var",
+      "archive": "source/TacoCat.Show_room.1.var",
+      "sha256": "3F99467E8C486A4D964E8A26AEF1AE9295CD20D616739A6B7B3DC548B5F02971",
+      "bytes": 484168434,
+      "creator": "TacoCat",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/[TacoCat]/show_room_bundle.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Waser.Life_is_Strange_-_Art_Class.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Waser.Life_is_Strange_-_Art_Class.1.var",
+      "archive": "source/Waser.Life_is_Strange_-_Art_Class.1.var",
+      "sha256": "9952C508B0441D0E596AA2A9703390FBB993885C9D33DF1979926B66D33F9D5A",
+      "bytes": 16634167,
+      "creator": "Waser",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Waser/lis_artclass.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Waser.LIS_Blackwell_Main_Building.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Waser.LIS_Blackwell_Main_Building.1.var",
+      "archive": "source/Waser.LIS_Blackwell_Main_Building.1.var",
+      "sha256": "3F73E51A1CBB25B95514E3574D6AB259AE79A25112E5BFD6384441262B12167E",
+      "bytes": 10699995,
+      "creator": "Waser",
+      "license": "CC BY-NC-ND",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Waser/lis_blackwellmainbuilding.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Phawniks.barn.2.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Phawniks.barn.2.var",
+      "archive": "source/Phawniks.barn.2.var",
+      "sha256": "B75A356DDA8DE06DDEE64363713E2EEA2A9E8D1B9798E41244F3CBF696B65A9A",
+      "bytes": 71623553,
+      "creator": "Phawniks",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 2,
+      "bundles": [
+        "Custom/Assets/MyPackages/barn.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 0,
+      "dependencies": {},
+      "runtime_enabled": false
+    },
+    {
+      "name": "Ghostwalden.Large_Classroom_Monster_High.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Ghostwalden.Large_Classroom_Monster_High.1.var",
+      "archive": "source/Ghostwalden.Large_Classroom_Monster_High.1.var",
+      "sha256": "B25676557ABFE5515CA88966623D6F027538213951BD1734DD00BE8E0FEBF76C",
+      "bytes": 4054628,
+      "creator": "Ghostwalden",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/Rooms/large classroom monster high.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {
+        "moyashi.PostProcessing.7": {
+          "licenseType": "CC BY-SA",
+          "dependencies": {}
+        },
+        "rernat.UnityAssetVamifier21.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "VamTastic.Diorama_Eco_Scene.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\VamTastic.Diorama_Eco_Scene.1.var",
+      "archive": "source/VamTastic.Diorama_Eco_Scene.1.var",
+      "sha256": "5C9F4FA540CB2852C6814725DB834A71DEDDA0EBDC95AB9E44F1BFD4573D79A5",
+      "bytes": 33818266,
+      "creator": "VamTastic",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 4,
+      "bundles": [
+        "Custom/Assets/Vamtastic/diorama_eco_scene1.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 1,
+      "dependencies": {
+        "Norm.Campfire.1": {
+          "licenseType": "CC BY",
+          "dependencies": {}
+        }
+      },
+      "runtime_enabled": false
+    },
+    {
+      "name": "Norm.Campfire.1.var",
+      "source": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\AddonPackages\\Norm.Campfire.1.var",
+      "archive": "source/Norm.Campfire.1.var",
+      "sha256": "076DF6696FE876755EB3BABE5187333F1FD20D41930B2251DFE8D77C7880F39D",
+      "bytes": 3715643,
+      "creator": "Norm",
+      "license": "CC BY",
+      "category": "Unity asset bundle",
+      "entry_count": 5,
+      "bundles": [
+        "Custom/Assets/Norm/Campfire/Campfire.assetbundle"
+      ],
+      "native_models": [],
+      "script_count": 0,
+      "image_count": 2,
+      "dependencies": {},
+      "runtime_enabled": false
+    }
+  ]
+}

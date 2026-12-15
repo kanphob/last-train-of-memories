@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="ItemDefinition" load_steps=3 format=3]
+[ext_resource type="Script" path="res://src/inventory/item_definition.gd" id="1"]
+[ext_resource type="Texture2D" path="res://assets/items/phoenix_mark.svg" id="2"]
+[resource]
+script = ExtResource("1")
+item_id = &"phoenix_glass_pearl"
+display_name = "ไข่มุกแก้วเพลิงฟีนิกซ์"
+description = "ไข่มุกแก้วสีแดงเพลิงที่หลุดจากสร้อยคอของหญิงสาวนิรนาม ภายในมีรอยสลักรูปนกฟีนิกซ์\nมันยังอุ่นอยู่… ทั้งที่แสงแดดยังส่องมาไม่ถึง เมื่อเอียงดู เปลวไฟข้างในคล้ายจะขยับ\nเก็บไว้คืนให้เจ้าของ เมื่อได้พบเธออีกครั้ง"
+icon = ExtResource("2")
+quest_item = true
+max_stack = 1

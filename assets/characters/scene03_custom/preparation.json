@@ -1,0 +1,38 @@
+{
+  "preferred_bind_source": "female_rest.obj",
+  "material_texture_roles": {
+    "Legs-1": "limbsD",
+    "Nostrils-1": "faceD",
+    "Lacrimals-1": "EyesM",
+    "Pupils-1": "EyesM",
+    "Lips-1": "faceD",
+    "Gums-1": "MouthD",
+    "Irises-1": "EyesM",
+    "Teeth-1": "MouthD",
+    "Cornea-1": "S6EyesTr",
+    "Face-1": "faceD",
+    "Toenails-1": "limbsD",
+    "Sclera-1": "EyesM",
+    "Fingernails-1": "limbsD",
+    "Head-1": "torsoD",
+    "Hands-1": "limbsD",
+    "Shoulders-1": "limbsD",
+    "Neck-1": "torsoD",
+    "Hips-1": "torsoD",
+    "Torso-1": "torsoD",
+    "Nipples-1": "torsoD",
+    "Forearms-1": "limbsD",
+    "Feet-1": "limbsD",
+    "Tongue-1": "MouthD",
+    "InnerMouth-1": "MouthD",
+    "Ears-1": "torsoD",
+    "defaultMat-1": "genitalsD"
+  },
+  "unresolved_texture_roles": [
+    "EyesM",
+    "MouthD",
+    "S6EyesTr"
+  ],
+  "rig_ready": false,
+  "scene03_replacement_pending_rig": true
+}

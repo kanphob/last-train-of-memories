@@ -1,0 +1,26 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://src/interaction/interactable.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/characters/humanoid.tscn" id="2"]
+[ext_resource type="Resource" path="res://assets/characters/female_student.tres" id="3"]
+[sub_resource type="CapsuleShape3D" id="Shape"]
+radius = 0.32
+height = 1.65
+[node name="Classmate" type="StaticBody3D" groups=["conversation_targets"]]
+script = ExtResource("1")
+entity_id = "npc:main_f_01"
+prompt = "คุยกับนักเรียนหญิง"
+conversation_id = &"classmate_greeting"
+interaction_offset = Vector3(0, 1, 0)
+[node name="Collision" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.825, 0)
+shape = SubResource("Shape")
+[node name="Visual" parent="." instance=ExtResource("2")]
+rotation = Vector3(0, 3.14159265, 0)
+definition = ExtResource("3")
+[node name="Name" type="Label3D" parent="."]
+layers = 524288
+position = Vector3(0, 1.94, 0)
+text = "นักเรียนหญิง"
+font_size = 32
+pixel_size = 0.003
+billboard = 1

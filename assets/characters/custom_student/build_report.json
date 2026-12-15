@@ -1,0 +1,277 @@
+{
+  "identity_id": "custom_student_01",
+  "independent_rig": true,
+  "existing_character_dependencies": [],
+  "body_source": "femalecustom.obj",
+  "rigging": "54 mapped humanoid bones plus spring hair chains; normalized anatomical weights and barycentric garment transfer",
+  "humanoid_bones": {
+    "hips": "Student_hips",
+    "spine": "Student_spine",
+    "chest": "Student_chest",
+    "upperChest": "Student_upperChest",
+    "neck": "Student_neck",
+    "head": "Student_head",
+    "leftEye": "Student_leftEye",
+    "rightEye": "Student_rightEye",
+    "leftShoulder": "Student_leftShoulder",
+    "leftUpperArm": "Student_leftUpperArm",
+    "leftLowerArm": "Student_leftLowerArm",
+    "leftHand": "Student_leftHand",
+    "leftUpperLeg": "Student_leftUpperLeg",
+    "leftLowerLeg": "Student_leftLowerLeg",
+    "leftFoot": "Student_leftFoot",
+    "leftToes": "Student_leftToes",
+    "leftThumbMetacarpal": "Student_leftThumbMetacarpal",
+    "leftThumbProximal": "Student_leftThumbProximal",
+    "leftThumbDistal": "Student_leftThumbDistal",
+    "leftIndexProximal": "Student_leftIndexProximal",
+    "leftIndexIntermediate": "Student_leftIndexIntermediate",
+    "leftIndexDistal": "Student_leftIndexDistal",
+    "leftMiddleProximal": "Student_leftMiddleProximal",
+    "leftMiddleIntermediate": "Student_leftMiddleIntermediate",
+    "leftMiddleDistal": "Student_leftMiddleDistal",
+    "leftRingProximal": "Student_leftRingProximal",
+    "leftRingIntermediate": "Student_leftRingIntermediate",
+    "leftRingDistal": "Student_leftRingDistal",
+    "leftLittleProximal": "Student_leftLittleProximal",
+    "leftLittleIntermediate": "Student_leftLittleIntermediate",
+    "leftLittleDistal": "Student_leftLittleDistal",
+    "rightShoulder": "Student_rightShoulder",
+    "rightUpperArm": "Student_rightUpperArm",
+    "rightLowerArm": "Student_rightLowerArm",
+    "rightHand": "Student_rightHand",
+    "rightUpperLeg": "Student_rightUpperLeg",
+    "rightLowerLeg": "Student_rightLowerLeg",
+    "rightFoot": "Student_rightFoot",
+    "rightToes": "Student_rightToes",
+    "rightThumbMetacarpal": "Student_rightThumbMetacarpal",
+    "rightThumbProximal": "Student_rightThumbProximal",
+    "rightThumbDistal": "Student_rightThumbDistal",
+    "rightIndexProximal": "Student_rightIndexProximal",
+    "rightIndexIntermediate": "Student_rightIndexIntermediate",
+    "rightIndexDistal": "Student_rightIndexDistal",
+    "rightMiddleProximal": "Student_rightMiddleProximal",
+    "rightMiddleIntermediate": "Student_rightMiddleIntermediate",
+    "rightMiddleDistal": "Student_rightMiddleDistal",
+    "rightRingProximal": "Student_rightRingProximal",
+    "rightRingIntermediate": "Student_rightRingIntermediate",
+    "rightRingDistal": "Student_rightRingDistal",
+    "rightLittleProximal": "Student_rightLittleProximal",
+    "rightLittleIntermediate": "Student_rightLittleIntermediate",
+    "rightLittleDistal": "Student_rightLittleDistal"
+  },
+  "bones": 97,
+  "hair_guides_rebuilt": 0,
+  "runtime_meshes": {
+    "StudentBody": {
+      "source_vertices": 14803,
+      "source_triangles": 26396
+    },
+    "NewGuideHair": {
+      "source_vertices": 4518,
+      "source_triangles": 8828
+    },
+    "NewLooseHair": {
+      "source_vertices": 6620,
+      "source_triangles": 13120
+    },
+    "OriginalStockings": {
+      "source_vertices": 6483,
+      "source_triangles": 12740
+    },
+    "OriginalShoes": {
+      "source_vertices": 2462,
+      "source_triangles": 4868
+    },
+    "OriginalRibbon": {
+      "source_vertices": 1064,
+      "source_triangles": 1824
+    },
+    "OriginalBlouse": {
+      "source_vertices": 14883,
+      "source_triangles": 29328
+    },
+    "OriginalEyeUpper": {
+      "source_vertices": 370,
+      "source_triangles": 704
+    },
+    "OriginalEyeSide": {
+      "source_vertices": 370,
+      "source_triangles": 704
+    },
+    "OriginalEyeBottom": {
+      "source_vertices": 370,
+      "source_triangles": 704
+    },
+    "OriginalEyeReflection": {
+      "source_vertices": 370,
+      "source_triangles": 704
+    },
+    "OriginalSkirt": {
+      "source_vertices": 2400,
+      "source_triangles": 4480
+    }
+  },
+  "max_influences": 4,
+  "clothing": "original preset blouse, ribbon, skirt and loafers from VAB geometry/UV/wrap data",
+  "hair": "fresh volumetric shell, layered fringe, side lobes and four-lobe ponytail; no old groom geometry or VRM parts",
+  "makeup": "original face diffuse plus independent alpha makeup texture in Godot",
+  "source_preset": "Saves/Person/full/1797353704.json",
+  "var_materials": true,
+  "stockings": true,
+  "eye_overlays": 4,
+  "head_fit_revision": 5,
+  "cap_ear_polygons": 0,
+  "side_hair_coverage": "new volume design with ear openings and layered side locks",
+  "loose_hair": {
+    "nape": 8,
+    "rear_sweep": 16,
+    "crown": 0,
+    "tail": 4
+  },
+  "hair_physics": {
+    "chains": [
+      {
+        "id": "Fringe0",
+        "bones": [
+          "Student_Hair_Fringe0_0",
+          "Student_Hair_Fringe0_1",
+          "Student_Hair_Fringe0_2"
+        ],
+        "kind": "fringe"
+      },
+      {
+        "id": "Fringe1",
+        "bones": [
+          "Student_Hair_Fringe1_0",
+          "Student_Hair_Fringe1_1",
+          "Student_Hair_Fringe1_2"
+        ],
+        "kind": "fringe"
+      },
+      {
+        "id": "Fringe2",
+        "bones": [
+          "Student_Hair_Fringe2_0",
+          "Student_Hair_Fringe2_1",
+          "Student_Hair_Fringe2_2"
+        ],
+        "kind": "fringe"
+      },
+      {
+        "id": "Side-1",
+        "bones": [
+          "Student_Hair_Side-1_0",
+          "Student_Hair_Side-1_1",
+          "Student_Hair_Side-1_2",
+          "Student_Hair_Side-1_3"
+        ],
+        "kind": "side"
+      },
+      {
+        "id": "Side1",
+        "bones": [
+          "Student_Hair_Side1_0",
+          "Student_Hair_Side1_1",
+          "Student_Hair_Side1_2",
+          "Student_Hair_Side1_3"
+        ],
+        "kind": "side"
+      },
+      {
+        "id": "Tail0",
+        "bones": [
+          "Student_Hair_Tail0_0",
+          "Student_Hair_Tail0_1",
+          "Student_Hair_Tail0_2",
+          "Student_Hair_Tail0_3",
+          "Student_Hair_Tail0_4"
+        ],
+        "kind": "tail"
+      },
+      {
+        "id": "Tail1",
+        "bones": [
+          "Student_Hair_Tail1_0",
+          "Student_Hair_Tail1_1",
+          "Student_Hair_Tail1_2",
+          "Student_Hair_Tail1_3",
+          "Student_Hair_Tail1_4"
+        ],
+        "kind": "tail"
+      },
+      {
+        "id": "Tail2",
+        "bones": [
+          "Student_Hair_Tail2_0",
+          "Student_Hair_Tail2_1",
+          "Student_Hair_Tail2_2",
+          "Student_Hair_Tail2_3",
+          "Student_Hair_Tail2_4"
+        ],
+        "kind": "tail"
+      },
+      {
+        "id": "Tail3",
+        "bones": [
+          "Student_Hair_Tail3_0",
+          "Student_Hair_Tail3_1",
+          "Student_Hair_Tail3_2",
+          "Student_Hair_Tail3_3",
+          "Student_Hair_Tail3_4"
+        ],
+        "kind": "tail"
+      },
+      {
+        "id": "Nape-1",
+        "bones": [
+          "Student_Hair_Nape-1_0",
+          "Student_Hair_Nape-1_1",
+          "Student_Hair_Nape-1_2"
+        ],
+        "kind": "nape"
+      },
+      {
+        "id": "Nape1",
+        "bones": [
+          "Student_Hair_Nape1_0",
+          "Student_Hair_Nape1_1",
+          "Student_Hair_Nape1_2"
+        ],
+        "kind": "nape"
+      }
+    ],
+    "static_lobes": 16,
+    "design": "fresh volume shell, layered fringe and four-lobe side ponytail"
+  },
+  "shape_profile": {
+    "id": "student_slender_01",
+    "description": "Modest, balanced student silhouette; match body and uniform without changing height or face.",
+    "width_scale": 0.96,
+    "depth_scale": 0.92,
+    "full_region_half_width_m": 0.2,
+    "unchanged_arm_start_m": 0.34,
+    "lower_fade_m": [
+      0.1,
+      0.26
+    ],
+    "upper_fade_m": [
+      1.4,
+      1.54
+    ],
+    "depth_center_m": 0.005
+  },
+  "max_fit_displacement_m": 0.01139386024884405,
+  "limits": [
+    "automatic weighting requires manual deformation polish",
+    "hands rigid to wrist; no independent finger deformation or facial animation",
+    "spring hair uses approximate head/ear/neck/chest colliders, without strand self-collision or cloth simulation",
+    "runtime covered skin removed; complete weighted base retained in blend",
+    "source Nanako package metadata CC BY-NC-SA; clothing CC BY; see provenance"
+  ],
+  "preset_application": {
+    "source_assets_identical": true,
+    "geometry_rebuilt": false,
+    "audit": "vam_source/preset-1797353704-audit.json"
+  }
+}

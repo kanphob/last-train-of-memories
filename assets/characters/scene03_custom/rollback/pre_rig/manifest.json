@@ -1,0 +1,22 @@
+{
+  "original_files": [
+    {
+      "path": "scenes/story/scene03_stage.tscn",
+      "sha256": "B7FEF02C7C1252DBFE252245872D2CC29F7D03E73214A1863AAAA37DEE0FC4E4"
+    },
+    {
+      "path": "assets/characters/female_student.tres",
+      "sha256": "900265A8FD8091029AC41866FD5F31588FEB9BDE8279BEE3B2317842BF2B977D"
+    },
+    {
+      "path": "assets/characters/Main_F_01.vrm",
+      "sha256": "125CB7E5B7EA716BE6270FC3ACBBC18F63F3B9E1CF41D6A2FC4848FDB0146F5A"
+    },
+    {
+      "path": "assets/animations/female_walks.res",
+      "sha256": "B90B00E7A693BB1F9D749288993483BDA55AE98F7C21A1139BEF2F6DF3B18FD0"
+    }
+  ],
+  "legacy_definition": "res://assets/characters/female_student.tres",
+  "purpose": "Before custom OBJ rig / Scene 03 replacement"
+}

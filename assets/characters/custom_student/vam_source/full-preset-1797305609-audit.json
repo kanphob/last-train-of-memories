@@ -1,0 +1,916 @@
+{
+  "preset": "C:\\Users\\User\\Downloads\\VaM_Updater (1)\\Saves\\Person\\full\\1797305609.json",
+  "sha256": "A48CFEC47E4B9E402A701946A874CC629A3A06A7D0F2117E06BBE9ECD4321031",
+  "comparison": {
+    "clothing_same": true,
+    "hair_same": true,
+    "textures_same": true,
+    "old_storables": 35,
+    "new_storables": 170,
+    "old_morphs": 4,
+    "new_morphs": 43
+  },
+  "clothing_count": 11,
+  "hair_count": 10,
+  "checked_references": 120,
+  "missing": [],
+  "licenses": [
+    {
+      "package": "ascorad.asco_HandMorphs.3",
+      "creator": "ascorad",
+      "license": "FC"
+    },
+    {
+      "package": "AshAuryn.Expressions.6",
+      "creator": "AshAuryn",
+      "license": "CC BY"
+    },
+    {
+      "package": "Dnaddr.Nanako_v2_P_26_6_30.1",
+      "creator": "",
+      "license": "CC BY-NC-SA"
+    },
+    {
+      "package": "maru01.sgirl_sailor04set.3",
+      "creator": "maru01",
+      "license": "CC BY"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "creator": "paledriver",
+      "license": "CC BY"
+    },
+    {
+      "package": "VL_13.Morph_Phonemes2.1",
+      "creator": "VL_13",
+      "license": "CC BY"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "creator": "YameteOuji",
+      "license": "CC BY"
+    },
+    {
+      "package": "YameteOuji.Shoes_LoaferA10.2",
+      "creator": "YameteOuji",
+      "license": "CC BY"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "creator": "YameteOuji",
+      "license": "CC BY"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "creator": "YameteOuji",
+      "license": "CC BY"
+    },
+    {
+      "package": "YameteOuji.Under_PantyhoseWaistReinforced.1",
+      "creator": "YameteOuji",
+      "license": "CC BY"
+    }
+  ],
+  "assets": [
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_BraLowA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/Under_BraLowA.vam",
+      "found": true,
+      "bytes": 193
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_BraLowA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/Under_BraLowA.vaj",
+      "found": true,
+      "bytes": 6534
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_BraLowA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/Under_BraLowA.vab",
+      "found": true,
+      "bytes": 930498
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/Under_PantyA.vam",
+      "found": true,
+      "bytes": 185
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/Under_PantyA.vaj",
+      "found": true,
+      "bytes": 6569
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyA",
+      "uri": "YameteOuji.Under_BraPanty_SetA01_P.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/Under_PantyA.vab",
+      "found": true,
+      "bytes": 439578
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforced",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/Under_PantyhoseWaistReinforced.vam",
+      "found": true,
+      "bytes": 199
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforced",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/Under_PantyhoseWaistReinforced.vaj",
+      "found": true,
+      "bytes": 4208
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforced",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/Under_PantyhoseWaistReinforced.vab",
+      "found": true,
+      "bytes": 3320886
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Shoes_LoaferA10",
+      "uri": "YameteOuji.Shoes_LoaferA10.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/Shoes_LoaferA10.vam",
+      "found": true,
+      "bytes": 174
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Shoes_LoaferA10",
+      "uri": "YameteOuji.Shoes_LoaferA10.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/Shoes_LoaferA10.vaj",
+      "found": true,
+      "bytes": 6612
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Shoes_LoaferA10",
+      "uri": "YameteOuji.Shoes_LoaferA10.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/Shoes_LoaferA10.vab",
+      "found": true,
+      "bytes": 287662
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:U01_BowA",
+      "uri": "YameteOuji.U01_BowA.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/U01_BowA.vam",
+      "found": true,
+      "bytes": 173
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:U01_BowA",
+      "uri": "YameteOuji.U01_BowA.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/U01_BowA.vaj",
+      "found": true,
+      "bytes": 6213
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:U01_BowA",
+      "uri": "YameteOuji.U01_BowA.2:/Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/U01_BowA.vab",
+      "found": true,
+      "bytes": 444852
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Blouse_OL01LS_SE",
+      "uri": "YameteOuji.Blouse_OL_SE.2:/Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01LS_SE/Blouse_OL01LS_SE.vam",
+      "found": true,
+      "bytes": 182
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Blouse_OL01LS_SE",
+      "uri": "YameteOuji.Blouse_OL_SE.2:/Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01LS_SE/Blouse_OL01LS_SE.vaj",
+      "found": true,
+      "bytes": 4025
+    },
+    {
+      "kind": "clothing",
+      "item": "YameteOuji:Blouse_OL01LS_SE",
+      "uri": "YameteOuji.Blouse_OL_SE.2:/Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01LS_SE/Blouse_OL01LS_SE.vab",
+      "found": true,
+      "bytes": 4296442
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes upper shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes upper shadow.vam",
+      "found": true,
+      "bytes": 176
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes upper shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes upper shadow.vaj",
+      "found": true,
+      "bytes": 3972
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes upper shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes upper shadow.vab",
+      "found": true,
+      "bytes": 40260
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes side shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes side shadow.vam",
+      "found": true,
+      "bytes": 174
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes side shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes side shadow.vaj",
+      "found": true,
+      "bytes": 3957
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes side shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes side shadow.vab",
+      "found": true,
+      "bytes": 40260
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes bottom shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes bottom shadow.vam",
+      "found": true,
+      "bytes": 178
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes bottom shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes bottom shadow.vaj",
+      "found": true,
+      "bytes": 3969
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes bottom shadow",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes bottom shadow.vab",
+      "found": true,
+      "bytes": 40260
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes reflection",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes reflection.vam",
+      "found": true,
+      "bytes": 172
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes reflection",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes reflection.vaj",
+      "found": true,
+      "bytes": 3957
+    },
+    {
+      "kind": "clothing",
+      "item": "paledriver:Eyes reflection",
+      "uri": "paledriver.Eyes_reflection_and_shadow.1:/Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes reflection.vab",
+      "found": true,
+      "bytes": 40260
+    },
+    {
+      "kind": "clothing",
+      "item": "maru01:skirt01m2",
+      "uri": "maru01.sgirl_sailor04set.3:/Custom/Clothing/Female/maru01/skirt01m2/skirt01m2.vam",
+      "found": true,
+      "bytes": 172
+    },
+    {
+      "kind": "clothing",
+      "item": "maru01:skirt01m2",
+      "uri": "maru01.sgirl_sailor04set.3:/Custom/Clothing/Female/maru01/skirt01m2/skirt01m2.vaj",
+      "found": true,
+      "bytes": 6205
+    },
+    {
+      "kind": "clothing",
+      "item": "maru01:skirt01m2",
+      "uri": "maru01.sgirl_sailor04set.3:/Custom/Clothing/Female/maru01/skirt01m2/skirt01m2.vab",
+      "found": true,
+      "bytes": 653668
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Corrine_temples04",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/Corrine01/Corrine_temples04.vam",
+      "found": true,
+      "bytes": 161
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Corrine_temples04",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/Corrine01/Corrine_temples04.vaj",
+      "found": true,
+      "bytes": 5093
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Corrine_temples04",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/Corrine01/Corrine_temples04.vab",
+      "found": true,
+      "bytes": 25581
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Lateral horsetail_01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Lateral horsetail_01.vam",
+      "found": true,
+      "bytes": 167
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Lateral horsetail_01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Lateral horsetail_01.vaj",
+      "found": true,
+      "bytes": 5128
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Lateral horsetail_01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Lateral horsetail_01.vab",
+      "found": true,
+      "bytes": 413105
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Excess hair_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Excess hair_02.vam",
+      "found": true,
+      "bytes": 155
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Excess hair_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Excess hair_02.vaj",
+      "found": true,
+      "bytes": 5059
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Excess hair_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Excess hair_02.vab",
+      "found": true,
+      "bytes": 35213
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:YM-KJL-07",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/YM-KJL-07.vam",
+      "found": true,
+      "bytes": 170
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:YM-KJL-07",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/YM-KJL-07.vaj",
+      "found": true,
+      "bytes": 5021
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:YM-KJL-07",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/YM-KJL-07.vab",
+      "found": true,
+      "bytes": 19394
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:BF-01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/BF-01.vam",
+      "found": true,
+      "bytes": 159
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:BF-01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/BF-01.vaj",
+      "found": true,
+      "bytes": 5024
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:BF-01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/BF-01.vab",
+      "found": true,
+      "bytes": 15233
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:WB_03",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/WB_03.vam",
+      "found": true,
+      "bytes": 159
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:WB_03",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/WB_03.vaj",
+      "found": true,
+      "bytes": 5107
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:WB_03",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/WB_03.vab",
+      "found": true,
+      "bytes": 16265
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:tp022",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/tp022.vam",
+      "found": true,
+      "bytes": 159
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:tp022",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/tp022.vaj",
+      "found": true,
+      "bytes": 5187
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:tp022",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/tp022.vab",
+      "found": true,
+      "bytes": 8396
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_029-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_029-2.vam",
+      "found": true,
+      "bytes": 165
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_029-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_029-2.vaj",
+      "found": true,
+      "bytes": 5117
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_029-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_029-2.vab",
+      "found": true,
+      "bytes": 57584
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_030-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_030-2.vam",
+      "found": true,
+      "bytes": 165
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_030-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_030-2.vaj",
+      "found": true,
+      "bytes": 5106
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:Bangs_030-2",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/Bangs_030-2.vab",
+      "found": true,
+      "bytes": 57584
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:MW_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/MW_02.vam",
+      "found": true,
+      "bytes": 159
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:MW_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/MW_02.vaj",
+      "found": true,
+      "bytes": 5116
+    },
+    {
+      "kind": "hair",
+      "item": "Dnaddr:MW_02",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Hair/Female/Dnaddr/dnaddr/MW_02.vab",
+      "found": true,
+      "bytes": 92533
+    },
+    {
+      "kind": "texture",
+      "item": "irises:customTexture_BumpMap",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/！！！！！！！！美瞳+睫毛+化妆+阴毛+舌头/！！美瞳makeup/Normals/d_eyes-Dummy-01_N.jpg",
+      "found": true,
+      "bytes": 519229
+    },
+    {
+      "kind": "texture",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforcedMaterialCombined:customTexture_MainTex",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_diffuse_gre.png",
+      "found": true,
+      "bytes": 51620
+    },
+    {
+      "kind": "texture",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforcedMaterialCombined:customTexture_AlphaTex",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_alpha2.png",
+      "found": true,
+      "bytes": 461325
+    },
+    {
+      "kind": "texture",
+      "item": "YameteOuji:Under_PantyhoseWaistReinforcedMaterialCombined:customTexture_BumpMap",
+      "uri": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_normal.png",
+      "found": true,
+      "bytes": 351856
+    },
+    {
+      "kind": "texture",
+      "item": "textures:faceDiffuseUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Nanako_v2_25.3.12/Nanako_Face_25.3.12-7.png",
+      "found": true,
+      "bytes": 15381067
+    },
+    {
+      "kind": "texture",
+      "item": "textures:torsoDiffuseUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Nanako_v2_25.3.12/G2F_Base_Color_1001.png",
+      "found": true,
+      "bytes": 14650942
+    },
+    {
+      "kind": "texture",
+      "item": "textures:limbsDiffuseUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/5.28/G2F_baseColor_1012 (2).png",
+      "found": true,
+      "bytes": 14420680
+    },
+    {
+      "kind": "texture",
+      "item": "textures:genitalsDiffuseUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/Sizhi_23.5.26.png",
+      "found": true,
+      "bytes": 1580098
+    },
+    {
+      "kind": "texture",
+      "item": "textures:faceSpecularUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/faceS_6.18.jpg",
+      "found": true,
+      "bytes": 4486977
+    },
+    {
+      "kind": "texture",
+      "item": "textures:torsoSpecularUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/Torso_S_10.3.jpg",
+      "found": true,
+      "bytes": 4394325
+    },
+    {
+      "kind": "texture",
+      "item": "textures:limbsSpecularUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/limbsS_24.2.29-2.png",
+      "found": true,
+      "bytes": 9308731
+    },
+    {
+      "kind": "texture",
+      "item": "textures:genitalsSpecularUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/Torso_S_10.30-2.jpg",
+      "found": true,
+      "bytes": 4343585
+    },
+    {
+      "kind": "texture",
+      "item": "textures:faceGlossUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/FaceG - 26.6.jpg",
+      "found": true,
+      "bytes": 4692682
+    },
+    {
+      "kind": "texture",
+      "item": "textures:torsoGlossUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/Torso_G_10.3.jpg",
+      "found": true,
+      "bytes": 2055379
+    },
+    {
+      "kind": "texture",
+      "item": "textures:limbsGlossUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/limbsG_24.2.29.png",
+      "found": true,
+      "bytes": 5764099
+    },
+    {
+      "kind": "texture",
+      "item": "textures:genitalsGlossUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Vivi_v2.1_26.6/Torso_G_10.30-2.jpg",
+      "found": true,
+      "bytes": 2048067
+    },
+    {
+      "kind": "texture",
+      "item": "textures:faceNormalUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/投票第一黑发高冷妹24.5.12/NewFace_10.3_NORM2.png",
+      "found": true,
+      "bytes": 64870526
+    },
+    {
+      "kind": "texture",
+      "item": "textures:limbsNormalUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/LimbsN.png",
+      "found": true,
+      "bytes": 18672368
+    },
+    {
+      "kind": "texture",
+      "item": "textures:faceDecalUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/7.20/Face_MakeUp_7.26_2.png",
+      "found": true,
+      "bytes": 5953872
+    },
+    {
+      "kind": "texture",
+      "item": "textures:torsoDecalUrl",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/TorsoDecal_Makeup.png",
+      "found": true,
+      "bytes": 1268879
+    },
+    {
+      "kind": "texture",
+      "item": "tongue:customTexture_MainTex",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthD3.jpg",
+      "found": true,
+      "bytes": 4650342
+    },
+    {
+      "kind": "texture",
+      "item": "tongue:customTexture_BumpMap",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthDisplace.jpg",
+      "found": true,
+      "bytes": 175961
+    },
+    {
+      "kind": "texture",
+      "item": "mouth:customTexture_MainTex",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/Tongue map.jpg",
+      "found": true,
+      "bytes": 4779571
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_base_wth",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_base_wth.vmi",
+      "found": true,
+      "bytes": 264
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_base_wth",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_base_wth.vmb",
+      "found": true,
+      "bytes": 4548
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_bend_b",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_bend_b.vmi",
+      "found": true,
+      "bytes": 874
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_bend_b",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_bend_b.vmb",
+      "found": true,
+      "bytes": 4
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_D",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_D.vmi",
+      "found": true,
+      "bytes": 3003
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_D",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_D.vmb",
+      "found": true,
+      "bytes": 4596
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_E",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_E.vmi",
+      "found": true,
+      "bytes": 3012
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_E",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_E.vmb",
+      "found": true,
+      "bytes": 4596
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_i",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_i.vmi",
+      "found": true,
+      "bytes": 5745
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_i",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_i.vmb",
+      "found": true,
+      "bytes": 5108
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_in",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_in.vmi",
+      "found": true,
+      "bytes": 5726
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_in",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_in.vmb",
+      "found": true,
+      "bytes": 6516
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_K",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_K.vmi",
+      "found": true,
+      "bytes": 250
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_K",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_K.vmb",
+      "found": true,
+      "bytes": 4420
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_long",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_long.vmi",
+      "found": true,
+      "bytes": 5742
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_long",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_long.vmb",
+      "found": true,
+      "bytes": 5508
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_T",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_T.vmi",
+      "found": true,
+      "bytes": 880
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_T",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_T.vmb",
+      "found": true,
+      "bytes": 4
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_tip_a",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_tip_a.vmi",
+      "found": true,
+      "bytes": 258
+    },
+    {
+      "kind": "morph",
+      "item": "0phm_tongue_tip_a",
+      "uri": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_tip_a.vmb",
+      "found": true,
+      "bytes": 1828
+    },
+    {
+      "kind": "morph",
+      "item": "asco - Reach L Hand",
+      "uri": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Reach L Hand.vmi",
+      "found": true,
+      "bytes": 3331
+    },
+    {
+      "kind": "morph",
+      "item": "asco - Reach L Hand",
+      "uri": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Reach L Hand.vmb",
+      "found": true,
+      "bytes": 142884
+    },
+    {
+      "kind": "morph",
+      "item": "asco - Relaxed R Hand",
+      "uri": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Relaxed R Hand.vmi",
+      "found": true,
+      "bytes": 2316
+    },
+    {
+      "kind": "morph",
+      "item": "asco - Relaxed R Hand",
+      "uri": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Relaxed R Hand.vmb",
+      "found": true,
+      "bytes": 142884
+    },
+    {
+      "kind": "morph",
+      "item": "AA_L - Tongue 1",
+      "uri": "AshAuryn.Expressions.6:/Custom/Atom/Person/Morphs/female/ASHAURYN OFFICIAL/LEGACY/EXPRESSIONS/AshAuryn_tongue1.vmi",
+      "found": true,
+      "bytes": 7017
+    },
+    {
+      "kind": "morph",
+      "item": "AA_L - Tongue 1",
+      "uri": "AshAuryn.Expressions.6:/Custom/Atom/Person/Morphs/female/ASHAURYN OFFICIAL/LEGACY/EXPRESSIONS/AshAuryn_tongue1.vmb",
+      "found": true,
+      "bytes": 63908
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2.1_26.6-Body",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Body-2026-01-7--17_00_21.169.vmi",
+      "found": true,
+      "bytes": 103550
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2.1_26.6-Body",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Body-2026-01-7--17_00_21.169.vmb",
+      "found": true,
+      "bytes": 211444
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2.1_26.6-Head",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Head-2026-01-7--17_00_21.169.vmi",
+      "found": true,
+      "bytes": 15456
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2.1_26.6-Head",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Head-2026-01-7--17_00_21.169.vmb",
+      "found": true,
+      "bytes": 142884
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2_26.6 Genital",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female_genitalia/Dnaddr_Nanako_v2_26.6-2026-01-7--16_56_05.240-Genital.vmi",
+      "found": true,
+      "bytes": 277
+    },
+    {
+      "kind": "morph",
+      "item": "Dnaddr_Nanako_v2_26.6 Genital",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female_genitalia/Dnaddr_Nanako_v2_26.6-2026-01-7--16_56_05.240-Genital.vmb",
+      "found": true,
+      "bytes": 23236
+    },
+    {
+      "kind": "morph",
+      "item": "Cute smile 01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Cute smile 01-ce1d05ac.vmi",
+      "found": true,
+      "bytes": 263
+    },
+    {
+      "kind": "morph",
+      "item": "Cute smile 01",
+      "uri": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Cute smile 01-ce1d05ac.vmb",
+      "found": true,
+      "bytes": 54388
+    }
+  ]
+}

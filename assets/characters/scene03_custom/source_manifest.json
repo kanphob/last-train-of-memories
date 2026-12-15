@@ -1,0 +1,44 @@
+[
+  {
+    "file": "femalecustom.obj",
+    "sha256": "7bb57338cc528b02d22f0bf531bab70020a49a0cc872ef933dfc10c6660b1332",
+    "vertices": 24928,
+    "uvs": 24928,
+    "normals": 24928,
+    "faces": 44474,
+    "triangles": 44474,
+    "material_slots": 29,
+    "aabb_min": [
+      -0.7839618,
+      0.006340796,
+      -0.1276798
+    ],
+    "aabb_max": [
+      0.7839693,
+      1.78944,
+      0.1947877
+    ],
+    "rig_available": false
+  },
+  {
+    "file": "femalecustom_skinned.obj",
+    "sha256": "a01c27e978545601f50623e52659c05b112863d86fc50664a4b01cc11956b962",
+    "vertices": 24928,
+    "uvs": 24928,
+    "normals": 24928,
+    "faces": 44474,
+    "triangles": 44474,
+    "material_slots": 29,
+    "aabb_min": [
+      -0.7667099,
+      0.02713207,
+      -0.1178103
+    ],
+    "aabb_max": [
+      0.7672103,
+      1.847497,
+      0.1899234
+    ],
+    "rig_available": false
+  }
+]
