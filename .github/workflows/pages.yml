@@ -46,6 +46,9 @@ jobs:
       - name: Verify Main and Debug casting
         run: |
           python tools/verify_student_faces.py
+          .tools/godot/linux/godot --headless --path . --script tests/recovery_tests.gd --quit-after 1800 2>&1 | tee test-results/recovery-ci.log
+          grep -q 'RECOVERY_TESTS_COMPLETE checks=19 failures=0' test-results/recovery-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/recovery-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
           grep -q 'MODE_TESTS_COMPLETE checks=24 failures=0' test-results/modes-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log
@@ -57,10 +60,10 @@ jobs:
           grep -q 'DIALOGUE_CAMERA_TESTS_COMPLETE checks=16 failures=0' test-results/camera-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/camera-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/face_tests.gd --quit-after 1800 2>&1 | tee test-results/face-ci.log
-          grep -q 'FACE_TESTS_COMPLETE checks=12 failures=0' test-results/face-ci.log
+          grep -q 'FACE_TESTS_COMPLETE checks=16 failures=0' test-results/face-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/face-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/scene_clock_tests.gd --quit-after 1800 2>&1 | tee test-results/clock-ci.log
-          grep -q 'SCENE_CLOCK_TESTS_COMPLETE checks=2 failures=0' test-results/clock-ci.log
+          grep -q 'SCENE_CLOCK_TESTS_COMPLETE checks=3 failures=0' test-results/clock-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/clock-ci.log
           mkdir -p build/web
           .tools/godot/linux/godot --headless --path . --export-release Web build/web/index.html

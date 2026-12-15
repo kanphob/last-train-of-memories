@@ -1,6 +1,6 @@
 # Supplied character animations
 
-The **150 FBX files** in `source/` are preserved user-supplied copies. The latest **124-file school-life batch**, including both briefcase additions, is in `source/school_life/` (257.2 MiB), with hashes/takes/bones/root ranges/status in `school_life_clips.json`. [CASE_INDEX.md](CASE_INDEX.md) lists all cases. Nine sources now drive Scene 03; 115 are native-imported reserves. Native import/finite samples do not imply complete visual review or runtime integration of every clip. No external dependency was installed.
+The **150 FBX files** in `source/` are preserved user-supplied copies. The latest **124-file school-life batch**, including both briefcase additions, is in `source/school_life/` (257.2 MiB), with hashes/takes/bones/root ranges/status in `school_life_clips.json`. [CASE_INDEX.md](CASE_INDEX.md) lists all cases. Thirteen sources now drive Scene 03; 111 are native-imported reserves. Native import/finite samples do not imply complete visual review or runtime integration of every clip. No external dependency was installed.
 
 Each source includes a static `Take 001` and the actual `mixamo_com` motion. The offline baker explicitly selects `mixamo_com`, maps 52 Mixamo humanoid joints onto the VRM humanoid map (including hands/fingers), and samples at 30 Hz. Global rest-relative rotations are solved back into each target's local bone frames. Target bone lengths and rest offsets remain intact. Hips Y is scaled by rest-height ratio; X/Z travel is removed so animations cannot move the physics root. Other bones and hair retain their hierarchy.
 
@@ -91,3 +91,9 @@ Rebuild after an editor import if sources or avatar rest rigs change:
 ```
 
 The retargeter is tailored to the supplied Mixamo-named rigs and VRM 1 humanoid maps, not arbitrary skeletons. It preserves authored timing except for explicit jump/contact/pickup excerpts. Standing walk/run speeds remain 4/7 m/s, crouch is 1.6 m/s. Foot sliding and transition differences remain until gait calibration and foot IK. Start/stop clips are retained rather than forcing long transitions into responsive movement. Motion tests verify source takes, finite bone-only tracks, fixed jump hips, action/loop selection and state restoration; physics tests cover stance/jump restrictions. All peers use the same project assets. The school-life archive does not change the network protocol.
+
+## Scene 03 fall and recovery follow-up
+
+Each actor library retains its original 25 clips and appends four one-shot clips via `tools/bake_scene03_recovery.gd`: FallForward from Tripping (1), source 0.70–2.10 s (1.40 s runtime); GetUp from Standing Up, source 2.50–9.50 s (7.00 s runtime); LookBehind (4.03 s); ShakeHead (1.80 s). Both base humanoid libraries and the independent student library contain 29 clips. Run this append tool after rebuilding the base libraries. Existing locomotion/talking clips are retained rather than rebaked. Hip Y is preserved for a true floor transition, with horizontal root travel still removed.
+
+The Scene 03 protagonist falls; the heroine stumbles and kneels to check on him. Natural-length recovery precedes shoulder-rub, looking-behind and head-shake reactions. Staged AnimationPlayers use the same bounded manual clock as the routes so a loading/background hitch cannot fast-forward only the pose. No physics-root motion or network animation stream is added.

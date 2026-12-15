@@ -2,11 +2,15 @@
 
 ## Current art and conversation polish — 2026-12-16
 
+Latest Scene 03 pass adds a real forward fall, seven-second get-up, female stumble/kneel/reverse-rise, look-behind and head-shake reactions. The original 25 clips remain and four new one-shots bring each library to 29. The 30 + 30 second acting phases remain. Scene 03 questions finish their speaking beat, widen the camera, then hold 0.7 seconds before enabling choices; early choices are rejected, with no automatic answer. Staged animations and routes now share the bounded clock.
+
+Latest local follow-up removes the added blouse front/lining, gives short lines a readable minimum speaking beat, and makes the custom lip target clearer. Scene 03 no longer attaches the pearl to the heroine: it appears only at the drop cue, at 30% of its former physical size, and retains the original pickup/reward sequence. No push is scheduled for this polish pass.
+
 Publishing cadence: accumulate and validate local progress, then push at substantial milestones. The user requested stopping frequent pushes; the pending upload was cancelled and the remote remains at `989f9bb`. The Main/Debug and current art/facial work is local until the next substantial publishing milestone.
 
 Follow-up: conversation close shots now use a 1.70 m distance / 30° FOV and head/shoulder framing. Custom facial shapes and existing VRM targets add smooth dialogue-key expressions and subtle current-speaker-only mouth motion. Portraits remain separate images; no animated 2D lipsync is claimed.
 
-Speaker changes now drive a smooth local close shot for both ordinary E conversations and Scene 03; choices/narration return to the two-shot and closing restores the gameplay camera. Debug casts the independent student in the courtyard and plot. Her warm brown irises, forehead-fitted bangs, less splayed arm-clearance envelope and continuous opaque blouse front are reproducible offline art settings. Body width/depth, humanoid rest bones and the 25 authored clips remain unchanged by this polish. Detailed VN portraits stay separate.
+Speaker changes now drive a smooth local close shot for both ordinary E conversations and Scene 03; choices/narration return to the two-shot and closing restores the gameplay camera. Debug casts the independent student in the courtyard and plot. Her warm brown irises, forehead-fitted bangs, less splayed arm-clearance envelope and original blouse without an added front panel are reproducible offline art settings. Body width/depth, humanoid rest bones and the 25 authored clips remain unchanged by this polish. Detailed VN portraits stay separate.
 
 The current art is a prototype: automatic garment weights, coarse hair lobes, approximate spring colliders and no cloth/facial simulation still need manual art polish. This phase does not add farming, schedules, housing, persistent saves or browser multiplayer. See `tests/TEST_RESULTS.md` for verified scope and `tools/restore_student_fit.ps1` for the local guarded art rollback.
 

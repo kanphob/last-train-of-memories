@@ -56,9 +56,28 @@ func _run() -> void:
 		high = maxf(high, _value(female, "mouth"))
 	_check(high-low > .04 and high <= .58, "mouth_changes_with_bounded_speaking_cycle")
 	await _capture("npc_close")
+	# Exercise a naturally revealed short line, rather than freezing reveal:
+	# its speaking beat must remain visible after the camera arrives.
+	var original_text := view.conversation.entries[0].text
+	view.conversation.entries[0].text = "อืม..."
+	view._show_line(0)
+	view.set_process(true)
+	await create_timer(.9).timeout
+	_check(view.body.visible_characters >= view.body.get_total_character_count() and view.speech_remaining > .5, "short_line_reveals_before_speech_beat_ends")
+	_check(stage.female.conversation_speaking and _value(female, "mouth") > .01 and _value(male, "mouth") < .005, "short_line_keeps_only_speaker_mouth_visible_after_camera_arrives")
+	view.set_process(false)
+	var remaining := view.speech_remaining
+	view._process(5.0)
+	_check(is_equal_approx(view.speech_remaining, remaining-.1), "loading_hitch_cannot_skip_the_spoken_beat")
+	view.set_process(true)
+	await create_timer(1.8).timeout
+	_check(not stage.female.conversation_speaking and _value(female, "mouth") < .005, "finished_beat_returns_to_idle_without_changing_line")
+	view.conversation.entries[0].text = original_text
+	view.set_process(false)
+	view._show_line(0)
 	view.advance()
 	await create_timer(.5).timeout
-	# Below .005 is under 0.015 mm of the custom lip target: visually closed,
+	# Below .005 is under 0.030 mm of the custom lip target: visually closed,
 	# while allowing the last subpixel tail of the exponential blend.
 	_check(_value(female, "mouth") < .005 and _value(female, "curious") > .4, "reading_stops_mouth_but_preserves_expression")
 	view._show_line(1)

@@ -25,17 +25,24 @@ var scattered: Array[Node3D] = []
 var scattered_origins: Array[Vector3] = []
 var player_name: String = "คุณ"
 var dialogue_speaker: int = DialogueEntry.Speaker.NONE
+## Authored courtyard tile top: 0.018 m center + 0.0175 m half-height.
+@export var drop_surface_height: float = 0.0355
 var last_tick: int = 0
 @onready var male: CharacterPresentation = $Male
 @onready var female: CharacterPresentation = $Female
 @onready var camera: CinematicCamera = $Camera
 
 func _ready() -> void:
+	# Staged animation and route clocks share bounded time. A background-tab or
+	# shader stall cannot finish a fall/get-up clip while choreography is paused.
+	for actor: CharacterPresentation in [male, female]:
+		actor.animator.callback_mode_process = AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL
 	held_books = BOOKS.instantiate() as Node3D
 	_attach(female, held_books, "leftHand", Vector3(0, 0.02, 0))
 	pearl = PEARL.instantiate() as Node3D
-	_attach(female, pearl, "chest", Vector3(0, 0.16, 0.09))
-	pearl.scale = Vector3.ONE * 0.4
+	# The bead belongs to the drop/pickup staging, never the heroine's outfit.
+	add_child(pearl)
+	pearl.hide()
 
 func mark(id: String) -> Vector3:
 	return (get_node("Paths/" + id) as Node3D).position
@@ -97,6 +104,8 @@ func _process(_delta: float) -> void:
 			_dialogue_shot()
 		Mode.DEPARTURE:
 			_departure(step)
+	for actor: CharacterPresentation in [male, female]:
+		actor.animator.advance(step)
 
 func _intro(delta: float) -> void:
 	if age < PACING.male_run_start:
@@ -114,39 +123,48 @@ func _intro(delta: float) -> void:
 			female.animator.speed_scale = 0.9 if age < PACING.female_clear_time else 0.6
 		var t := _part(age, PACING.male_run_start, PACING.impact_time)
 		camera.frame(&"crossing_paths", Vector3(3.6, 2.3, 20).lerp(Vector3(2.4, 2.1, 9.2), t), male.position.lerp(female.position, t * 0.45) + Vector3.UP, 48)
-	elif age < 11.0:
+	elif age < PACING.recovery_time:
 		_once(&"impact", PACING.impact_time, func() -> void:
 			impacted = true
-			_action(male, &"bump_back")
+			_action(male, &"fall_forward")
 			_action(female, &"bump_back")
 			_scatter()
 			subtitle_changed.emit("หนังสือและเอกสารหลุดจากมือ กระจายไปทั่วพื้น")
 		)
 		beat = &"contact"
+		_once(&"female_checks_fall", PACING.female_kneel_time, func() -> void: _action(female, &"kneel_down"))
 		male.position = mark("MaleContact").lerp(mark("MaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, 9.5)))
 		female.position = mark("FemaleContact").lerp(mark("FemaleRecover"), smoothstep(0, 1, _part(age, PACING.impact_time, 9.5)))
 		_update_scatter(age - PACING.impact_time)
-		_pair_shot(&"contact", 46, 6.0)
-	elif age < 17.0:
-		_once(&"reactions", 11.0, func() -> void:
+		_pair_shot(&"contact", 46, 5.6, .6)
+	elif age < PACING.reactions_time:
+		_once(&"get_up", PACING.recovery_time, func() -> void:
+			_action(male, &"get_up")
+			subtitle_changed.emit("คุณยันพื้น ค่อย ๆ ลุกขึ้น… เธอยังมองคุณอย่างไม่วางใจ")
+		)
+		_once(&"female_rise", PACING.female_rise_time, func() -> void: _action(female, &"kneel_down", -1.0, true))
+		beat = &"recovery"
+		_pair_shot(&"recovery", 44, 5.7, lerpf(.6, 1.0, _part(age, PACING.recovery_time, PACING.reactions_time)))
+	elif age < PACING.apology_time:
+		_once(&"reactions", PACING.reactions_time, func() -> void:
 			_action(male, &"rub_shoulder")
-			_action(female, &"look_around")
+			_action(female, &"look_behind")
 		)
 		beat = &"reactions"
 		_face_pair(delta)
 		_pair_shot(&"reactions", 43, 5.5)
-	elif age < 22.0:
-		_once(&"apology", 17.0, func() -> void:
+	elif age < PACING.papers_time:
+		_once(&"apology", PACING.apology_time, func() -> void:
 			_action(male, &"acknowledge")
-			_action(female, &"dismiss")
+			_action(female, &"shake_head")
 			subtitle_changed.emit("เธอชะงัก… ราวกับจำบางอย่างเกี่ยวกับคุณได้")
 		)
-		_once(&"apology_idle", 19.5, func() -> void: _idle_pair())
+		_once(&"apology_idle", 24.7, func() -> void: _idle_pair())
 		beat = &"apology"
 		_face_pair(delta)
 		_pair_shot(&"apology", 41, 5.5)
 	elif age < 27.0:
-		_once(&"papers", 22.0, func() -> void: _action(male, &"look_around"))
+		_once(&"papers", PACING.papers_time, func() -> void: _action(male, &"look_around"))
 		beat = &"papers"
 		var middle := (male.position + female.position) * 0.5
 		camera.frame(&"papers", middle + Vector3(3.0, 2.8, 6), middle + Vector3(0, 0.6, 0), 46)
@@ -215,7 +233,8 @@ func _departure(delta: float) -> void:
 	elif age < PACING.pickup_start:
 		_once(&"approach_pearl", PACING.walk_start, func() -> void: _state(male, "walk", 0.65))
 		beat = &"approach_pearl"
-		_move(male, mark("MaleRecover").lerp(drop_end + Vector3(0, -0.1, 0.6), _part(age, PACING.walk_start, PACING.walk_end)), delta)
+		var stand_at := Vector3(drop_end.x, 0.0, drop_end.z + 0.6)
+		_move(male, mark("MaleRecover").lerp(stand_at, _part(age, PACING.walk_start, PACING.walk_end)), delta)
 		if age >= PACING.walk_end:
 			_state(male, "idle")
 		camera.frame(&"approach_pearl", drop_end + Vector3(2.4, 1.65, 3.2), male.position + Vector3(0, 0.8, -0.2), 44)
@@ -254,10 +273,13 @@ func _departure(delta: float) -> void:
 
 func _drop_pearl() -> void:
 	detached = true
-	pearl.reparent(self, true)
-	pearl.scale = Vector3.ONE
+	if pearl.get_parent() != self:
+		pearl.reparent(self, true)
 	drop_start = female.position + Vector3(0.15, 1.15, 0.12)
-	drop_end = Vector3(drop_start.x + 0.25, 0.1, drop_start.z + 0.3)
+	var bead_radius := (pearl.get_node("Glass").mesh as SphereMesh).radius
+	drop_end = Vector3(drop_start.x + 0.25, drop_surface_height + bead_radius + 0.001, drop_start.z + 0.3)
+	pearl.position = drop_start
+	pearl.show()
 
 func _scatter() -> void:
 	held_books.hide()
@@ -280,9 +302,9 @@ func _update_scatter(time: float) -> void:
 func _dialogue_shot(snap: bool = false) -> void:
 	camera.frame_dialogue(male, female, dialogue_speaker, snap)
 
-func _pair_shot(id: StringName, lens: float, distance: float) -> void:
+func _pair_shot(id: StringName, lens: float, distance: float, target_height: float = 1.0) -> void:
 	var middle := (male.position + female.position) * 0.5
-	camera.frame(id, middle + Vector3(1.8, 2.0, distance), middle + Vector3(0, 1.0, 0), lens)
+	camera.frame(id, middle + Vector3(1.8, 2.0, distance), middle + Vector3(0, target_height, 0), lens)
 
 func _face_pair(delta: float) -> void:
 	_face(male, female.position - male.position, delta)

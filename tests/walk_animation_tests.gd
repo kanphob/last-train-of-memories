@@ -17,7 +17,7 @@ func _run() -> void:
 		view.definition = load("res://assets/characters/%s_student.tres" % avatar) as CharacterDefinition
 		root.add_child(view)
 		var library := view.definition.authored_animations
-		_check(library.get_animation_list().size() == 25, avatar + "_twenty_five_clips")
+		_check(library.get_animation_list().size() == 29, avatar + "_original_clips_plus_four_recovery_motions")
 		for name: StringName in library.get_animation_list():
 			var animation := library.get_animation(name)
 			_check(animation.get_meta("source_take", "") == "mixamo_com" and animation.get_track_count() == 53, avatar + "_motion_take_" + str(name))

@@ -20,7 +20,7 @@ def add_face_shapes(body):
             point = key.data[index].co
             if name == 'Talk':
                 lower = max(-1, min(1, (z-1.606)/.003))
-                point.z += mouth*front*(.0012 if lower > 0 else -.0030)*abs(lower)
+                point.z += mouth*front*(.0020 if lower > 0 else -.0060)*abs(lower)
             elif name == 'Smile':
                 point.z += .0022*corners
                 point.x += math.copysign(.0008*corners, x)

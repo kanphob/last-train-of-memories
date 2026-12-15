@@ -6,7 +6,7 @@ Target: <https://kanphob.github.io/last-train-of-memories/>. Publishing source: 
 
 ## Scope
 
-Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's new student has brown irises, closer bangs and a continuous opaque blouse front. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **97,251,588 bytes (92.75 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
+Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's new student has brown irises, closer bangs and a continuous opaque blouse front. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **98,645,236 bytes (94.08 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
 
 The browser offers **Main** and **Debug** tabs. Main runs the normal courtyard and original VRM cast. Debug exposes the Scene 03 prototype, new-character courtyard/E conversation, 3-pose portrait preview, animation/hair Character Lab and experimental inventory/diagnostics. Debug uses the actual `custom_student_01` 3D rig as classmate and story heroine, with matching black-haired portraits; the protagonist stays male. Planned farming/school/housing are explicitly marked unimplemented. Leave a session to choose another mode.
 

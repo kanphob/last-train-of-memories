@@ -88,8 +88,8 @@
       "source_triangles": 1824
     },
     "OriginalBlouse": {
-      "source_vertices": 8442,
-      "source_triangles": 16411
+      "source_vertices": 8274,
+      "source_triangles": 16129
     },
     "OriginalEyeUpper": {
       "source_vertices": 370,
@@ -265,15 +265,15 @@
   },
   "max_fit_displacement_m": 0.01139386024884405,
   "wardrobe_fit": {
-    "front_vertices_fitted": 4076,
-    "max_front_displacement_m": 0.03295075194897885,
+    "front_vertices_fitted": 0,
+    "max_front_displacement_m": 0.0,
     "body_changed": false,
-    "opaque_lining_faces": 256,
-    "fit": "continuous woven blouse front with opaque inner lining"
+    "opaque_lining_faces": 0,
+    "fit": "source blouse with welded seams; no added front panel"
   },
   "appearance": {
     "iris_color": "6b4028",
-    "blouse_fit": "continuous woven front, no under-bust contour",
+    "blouse_fit": "source blouse; no added front panel or lining",
     "blouse_normal_strength": 0.08,
     "blouse_roughness": 0.88,
     "blouse_specular": 0.12

@@ -2,7 +2,7 @@
 
 124 supplied FBX files, including the two additional briefcase clips. Every original is preserved under `source/school_life/` and SHA256-verified. All native motion takes loaded with finite poses at 31 sample times. Case descriptions are suggestions; they do not implement those gameplay systems.
 
-9 sources are active in Scene 03; the other 115 remain archived. `school_life_clips.json` contains hashes, byte sizes, takes/durations, bone counts, root ranges and status. Full source timing/travel remains intact; runtime excerpts are separately baked. Rebuild with `tools/catalog_animation_batch.gd` after native import.
+13 sources are active in Scene 03; the other 111 remain archived. `school_life_clips.json` contains hashes, byte sizes, takes/durations, bone counts, root ranges and status. Full source timing/travel remains intact; runtime excerpts are separately baked. Rebuild with `tools/catalog_animation_batch.gd` after native import.
 
 ## Action
 
@@ -31,7 +31,7 @@
 | Source | Motion length | Status | Intended case |
 | --- | --- | --- | --- |
 | [Stumble Backwards.fbx](<source/school_life/Stumble Backwards.fbx>) | 3.333 s | authored/BumpBack — Scene 03 | Collision/stumble/landing event; inspect root travel and recovery before use |
-| [Tripping (1).fbx](<source/school_life/Tripping (1).fbx>) | 2.100 s | archived_native_imported | Collision/stumble/landing event; inspect root travel and recovery before use |
+| [Tripping (1).fbx](<source/school_life/Tripping (1).fbx>) | 2.100 s | active_scene03 | Collision/stumble/landing event; inspect root travel and recovery before use |
 | [Hard Landing.fbx](<source/school_life/Hard Landing.fbx>) | 2.500 s | archived_native_imported | Collision/stumble/landing event; inspect root travel and recovery before use |
 | [Injured Run.fbx](<source/school_life/Injured Run.fbx>) | 0.633 s | archived_native_imported | Collision/stumble/landing event; inspect root travel and recovery before use |
 | [Falling To Landing.fbx](<source/school_life/Falling To Landing.fbx>) | 1.067 s | archived_native_imported | Collision/stumble/landing event; inspect root travel and recovery before use |
@@ -64,9 +64,9 @@
 | [Crying.fbx](<source/school_life/Crying.fbx>) | 6.267 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
 | [Crazy Gesture.fbx](<source/school_life/Crazy Gesture.fbx>) | 5.000 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
 | [Bored.fbx](<source/school_life/Bored.fbx>) | 10.667 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
-| [Shaking Head No.fbx](<source/school_life/Shaking Head No.fbx>) | 1.800 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
+| [Shaking Head No.fbx](<source/school_life/Shaking Head No.fbx>) | 1.800 s | active_scene03 | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
 | [Asking Question.fbx](<source/school_life/Asking Question.fbx>) | 5.833 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
-| [Looking Behind.fbx](<source/school_life/Looking Behind.fbx>) | 4.033 s | archived_native_imported | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
+| [Looking Behind.fbx](<source/school_life/Looking Behind.fbx>) | 4.033 s | active_scene03 | Future dialogue/emotion gesture; inspect seated/standing context and speaker role |
 
 ## Farming
 
@@ -139,7 +139,7 @@
 | Source | Motion length | Status | Intended case |
 | --- | --- | --- | --- |
 | [Stand Up.fbx](<source/school_life/Stand Up.fbx>) | 8.267 s | archived_native_imported | Seat/floor pose or transition; align height and choose compatible entry/exit clips |
-| [Standing Up.fbx](<source/school_life/Standing Up.fbx>) | 11.400 s | archived_native_imported | Seat/floor pose or transition; align height and choose compatible entry/exit clips |
+| [Standing Up.fbx](<source/school_life/Standing Up.fbx>) | 11.400 s | active_scene03 | Seat/floor pose or transition; align height and choose compatible entry/exit clips |
 | [Male Laying Pose.fbx](<source/school_life/Male Laying Pose.fbx>) | 0.033 s | archived_native_imported | Seat/floor pose or transition; align height and choose compatible entry/exit clips |
 | [Male Sitting Pose.fbx](<source/school_life/Male Sitting Pose.fbx>) | 0.033 s | archived_native_imported | Seat/floor pose or transition; align height and choose compatible entry/exit clips |
 | [Sitting.fbx](<source/school_life/Sitting.fbx>) | 5.933 s | archived_native_imported | Seat/floor pose or transition; align height and choose compatible entry/exit clips |

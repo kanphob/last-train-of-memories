@@ -1,7 +1,7 @@
-param([switch]$VerifyOnly)
+param([switch]$VerifyOnly, [ValidateSet('BeforeFit','DialogueCleanup')][string]$Version = 'BeforeFit')
 $ErrorActionPreference = 'Stop'
 $projectPath = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..'))
-$backupRoot = Join-Path $projectPath '.rollback/fringe_fit_20261216'
+$backupRoot = Join-Path $projectPath $(if ($Version -eq 'DialogueCleanup') { '.rollback/student_dialogue_cleanup_20261216' } else { '.rollback/fringe_fit_20261216' })
 $before = @(Get-Content -LiteralPath (Join-Path $backupRoot 'manifest.json') -Raw | ConvertFrom-Json)
 $after = @(Get-Content -LiteralPath (Join-Path $backupRoot 'after.json') -Raw | ConvertFrom-Json)
 $allowed = @(
@@ -13,6 +13,24 @@ $allowed = @(
     'assets/characters/custom_student/heroine_definition.tres',
     'assets/characters/custom_student/material_profile.json'
 )
+if ($Version -eq 'DialogueCleanup') {
+    $allowed = @(
+        'tools/student_wardrobe_fit.py', 'tools/student_face_shapes.py', 'tools/build_custom_student.py',
+        'tools/verify_student_faces.py', 'src/dialogue/dialogue_view.gd', 'src/character/character_face.gd',
+        'assets/characters/custom_student/appearance_profile.json',
+        'assets/characters/custom_student/heroine_skinned.glb',
+        'assets/characters/custom_student/heroine_runtime.tscn',
+        'assets/characters/custom_student/dcc/heroine_editable.blend',
+        'assets/characters/custom_student/build_report.json',
+        'assets/characters/custom_student/material_profile.json',
+        'src/story/scene03_sequence.gd', 'scenes/story/phoenix_pearl.tscn',
+        'assets/characters/male_student.tres', 'assets/characters/female_student.tres',
+        'assets/characters/custom_student/heroine_definition.tres',
+        'assets/animations/male_walks.res', 'assets/animations/female_walks.res',
+        'assets/characters/custom_student/heroine_animations.res', 'src/story/scene03_pacing.gd',
+        'src/dialogue/dialogue_conversation.gd', 'assets/dialogue/scene03_accident.tres'
+    )
+}
 if ($before.Count -ne $allowed.Count) { throw 'Unexpected fit backup scope' }
 foreach ($record in $before) {
     if ($record.path -cnotin $allowed) { throw "Unexpected path: $($record.path)" }
@@ -29,4 +47,4 @@ if (-not $VerifyOnly) {
         Copy-Item -LiteralPath (Join-Path $backupRoot $record.path) -Destination (Join-Path $projectPath $record.path) -Force
     }
 }
-Write-Output "Student fit rollback $(if ($VerifyOnly) {'verified'} else {'restored'}): $($before.Count) files. New helper/profile files remain unreferenced. Reimport/restart Godot."
+Write-Output "Student fit rollback $Version $(if ($VerifyOnly) {'verified'} else {'restored'}): $($before.Count) files. New helper/profile files remain unreferenced. Reimport/restart Godot."

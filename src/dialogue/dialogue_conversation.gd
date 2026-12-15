@@ -13,6 +13,8 @@ extends Resource
 @export var allow_cancel: bool = true
 ## Keep the live two-shot clear in events that emphasize interacting 3D actors.
 @export var compact_portrait: bool = false
+## Optional question hold + camera-settle pause. Zero keeps ordinary choices immediate.
+@export_range(0.0, 3.0, 0.05) var choice_pause_seconds: float = 0.0
 @export var entries: Array[DialogueEntry] = []
 
 func portrait_for(entry: DialogueEntry) -> Texture2D:

@@ -35,6 +35,12 @@ var reveal: float = 0.0
 var speaking_role: int = DialogueEntry.Speaker.NONE
 var framing_role: int = -2
 var player_display_name: String = "คุณ"
+## Give the camera time to arrive before a short line finishes performing.
+@export_range(0.0, 5.0, 0.1) var minimum_speech_seconds: float = 2.2
+var speech_remaining: float = 0.0
+var choice_pause_remaining: float = 0.0
+var choice_pause_started: bool = false
+var choice_last_tick: int = 0
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
@@ -180,6 +186,9 @@ func _show_line(index: int) -> void:
 		return
 	line_index = index
 	var entry := conversation.entries[index]
+	speech_remaining = clampf(float(entry.text.length()) * 0.065, minimum_speech_seconds, 8.0) if entry.speaker_role != DialogueEntry.Speaker.NONE else 0.0
+	choice_pause_remaining = conversation.choice_pause_seconds if not entry.choices.is_empty() else 0.0
+	choice_pause_started = false
 	speaker.text = player_display_name if entry.speaker_role == DialogueEntry.Speaker.PLAYER else (entry.speaker_name if not entry.speaker_name.is_empty() else conversation.speaker_name)
 	if entry.speaker_role == DialogueEntry.Speaker.NONE:
 		speaker.text = entry.speaker_name
@@ -211,6 +220,8 @@ func _show_line(index: int) -> void:
 func choose(target: int) -> void:
 	if not active or transitioning or target not in conversation.entries[line_index].choices.values():
 		return
+	if conversation.choice_pause_seconds > 0.0 and not choices.visible:
+		return
 	var entry := conversation.entries[line_index]
 	for label: String in entry.choices:
 		if entry.choices[label] == target and entry.choice_ids.has(label):
@@ -224,9 +235,14 @@ func advance() -> void:
 	if body.visible_characters < body.get_total_character_count():
 		body.visible_characters = body.get_total_character_count()
 		reveal = float(body.visible_characters)
+		speech_remaining = 0.0
 		_update_choices()
 		return
 	var entry := conversation.entries[line_index]
+	if not entry.choices.is_empty() and speech_remaining > 0.0:
+		speech_remaining = 0.0
+		_update_choices()
+		return
 	if entry.choices.is_empty():
 		if entry.next_line < 0:
 			completed.emit(conversation.conversation_id)
@@ -235,18 +251,32 @@ func advance() -> void:
 			_show_line(entry.next_line)
 
 func _process(delta: float) -> void:
-	if active and not transitioning and body.visible_characters < body.get_total_character_count():
-		reveal += 42.0 * delta
+	if not active or transitioning:
+		return
+	# A model/shader upload must not consume the entire spoken beat at once.
+	var step := minf(delta, 0.1)
+	speech_remaining = maxf(0.0, speech_remaining - step)
+	if body.visible_characters < body.get_total_character_count():
+		reveal += 42.0 * step
 		body.visible_characters = mini(body.get_total_character_count(), int(reveal))
-		_update_choices()
+	if choice_pause_started and choice_pause_remaining > 0.0:
+		var now := Time.get_ticks_msec()
+		var choice_step := clampf((now-choice_last_tick)/1000.0, 0.0, 0.1)
+		choice_last_tick = now
+		choice_pause_remaining = maxf(0.0, choice_pause_remaining - choice_step)
+	_update_choices()
 
 func _update_choices() -> void:
 	var has_choices: bool = not conversation.entries[line_index].choices.is_empty()
 	var revealed: bool = body.visible_characters >= body.get_total_character_count()
-	choices.visible = has_choices and revealed
-	next_button.visible = not (has_choices and revealed)
-	_update_presentation(conversation.entries[line_index].speaker_role, has_choices and revealed)
-	if revealed:
+	var question_finished: bool = has_choices and revealed and (conversation.choice_pause_seconds <= 0.0 or speech_remaining <= 0.0)
+	if question_finished and choice_pause_remaining > 0.0 and not choice_pause_started:
+		choice_pause_started = true
+		choice_last_tick = Time.get_ticks_msec()
+	choices.visible = question_finished and choice_pause_remaining <= 0.0
+	next_button.visible = not question_finished
+	_update_presentation(conversation.entries[line_index].speaker_role, question_finished)
+	if revealed and (question_finished or speech_remaining <= 0.0):
 		_set_performer(DialogueEntry.Speaker.NONE)
 
 func _set_portrait(texture: Texture2D) -> void:
@@ -316,6 +346,9 @@ func close() -> void:
 	if not active or transitioning:
 		return
 	transitioning = true
+	speech_remaining = 0.0
+	choice_pause_remaining = 0.0
+	choice_pause_started = false
 	_set_performer(DialogueEntry.Speaker.NONE)
 	transition = create_tween()
 	transition.tween_property(self, "modulate:a", 0.0, 0.3).set_trans(Tween.TRANS_SINE)
@@ -331,6 +364,9 @@ func dismiss_immediately() -> void:
 	portrait.self_modulate.a = 1.0
 	portrait_target = null
 	var was_active := active
+	speech_remaining = 0.0
+	choice_pause_remaining = 0.0
+	choice_pause_started = false
 	_set_performer(DialogueEntry.Speaker.NONE)
 	active = false
 	transitioning = false

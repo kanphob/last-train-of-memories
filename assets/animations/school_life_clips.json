@@ -70,13 +70,14 @@
 		],
 		"motion_take": "mixamo_com",
 		"sha256": "722020779c7d4d0c9ddf1c331398c87e62e817dd8c0ef24f12f95bdee60acb21",
-		"status": "archived_native_imported",
+		"status": "active_scene03",
 		"takes": {
 			"Take 001": 3.33333333333333,
 			"mixamo_com": 2.1
 		},
 		"tracks": 53,
-		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use"
+		"use_case": "Collision/stumble/landing event; inspect root travel and recovery before use",
+		"baked_clip": "authored/FallForward"
 	},
 	{
 		"bones": 65,
@@ -122,13 +123,14 @@
 		],
 		"motion_take": "mixamo_com",
 		"sha256": "9e635407e515eefdead6d7189a8eb95e7bc46b2c8ce6ec9fb9e3216cb4c7efc4",
-		"status": "archived_native_imported",
+		"status": "active_scene03",
 		"takes": {
 			"Take 001": 3.33333333333333,
 			"mixamo_com": 11.4
 		},
 		"tracks": 53,
-		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips"
+		"use_case": "Seat/floor pose or transition; align height and choose compatible entry/exit clips",
+		"baked_clip": "authored/GetUp"
 	},
 	{
 		"baked_clip": "authored/Dismiss",
@@ -2563,7 +2565,7 @@
 		"finite_sampled_poses": true,
 		"hips_rest_y": 1.04274868965149,
 		"hips_xz_span": [
-			0.00000551943230675533,
+			5.51943230675533e-06,
 			0.00121020339429379
 		],
 		"hips_y_range": [
@@ -2886,13 +2888,14 @@
 		],
 		"motion_take": "mixamo_com",
 		"sha256": "5ddaf5a941ca0c9cc22ead980b7f210a41639fbd4120efcac8c01daf50150ba0",
-		"status": "archived_native_imported",
+		"status": "active_scene03",
 		"takes": {
 			"Take 001": 3.33333333333333,
 			"mixamo_com": 1.8
 		},
 		"tracks": 53,
-		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role",
+		"baked_clip": "authored/ShakeHead"
 	},
 	{
 		"bones": 65,
@@ -2938,13 +2941,14 @@
 		],
 		"motion_take": "mixamo_com",
 		"sha256": "e9f3df09a28568c8be42619b1902b912dfd128c41758b252f0610bac5ff48c5e",
-		"status": "archived_native_imported",
+		"status": "active_scene03",
 		"takes": {
 			"Take 001": 3.33333333333333,
 			"mixamo_com": 4.03333333333333
 		},
 		"tracks": 52,
-		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role"
+		"use_case": "Future dialogue/emotion gesture; inspect seated/standing context and speaker role",
+		"baked_clip": "authored/LookBehind"
 	},
 	{
 		"bones": 65,

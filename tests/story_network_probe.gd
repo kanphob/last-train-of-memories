@@ -22,6 +22,7 @@ func _ready() -> void:
 	var args := OS.get_cmdline_user_args()
 	role = args[args.find("--story-test-role") + 1]
 	var port := int(args[args.find("--test-port") + 1])
+	if role == "host": session.debug_mode = true
 	_check((session.host_game(port) if role == "host" else session.join_game("127.0.0.1", port)) == OK, "start")
 	# Inject host-local synthetic input after Session sampling, before player physics.
 	session.process_physics_priority = -100
@@ -91,6 +92,8 @@ func _client(delta: float) -> void:
 			if view.line_index == 4:
 				break
 			view.advance()
+		if not view.choices.visible:
+			return
 		_check(view.choices.get_child_count() == 4 and view.speaker.text == "???", "remote_vn_choices_unknown_name")
 		(view.choices.get_child(0) as Button).pressed.emit()
 		_check(view.line_index == 5 and scene.male.state == "talk" and scene.female.state == "idle", "remote_selected_help_and_speaker_pose")

@@ -1,5 +1,19 @@
 # Phase 1 test results
 
+## Local Scene 03 recovery, speech, choices and smaller pearl — 2026-12-16
+
+The added blouse front/lining is removed; original garment positions and existing body proportions are retained. Runtime material inspection confirms no StudentBlouseLining surface. Short spoken lines now keep the current 3D speaker performing for a readable beat (2.2 s minimum budget, capped at 8 s); skipping, narration and expiry close the mouth. Talk morph has a maximum 5.997 mm component offset, played below 0.58 weight, with one smoothing pass. This is procedural 3D mouth motion without voice/phoneme matching; VN portrait sprites remain static.
+
+Scene 03 uses a 1.4 s forward fall for the protagonist, a 7.0 s get-up, the heroine's stumble/kneel/reverse rise, and look-behind/head-shake reactions. Four new clips append to each of the three libraries, preserving the original 25 (29 total). Source excerpts, library bindings and actual floor/intermediate/standing poses were inspected. Stage animation and route timing share the bounded manual clock; gameplay actors keep their regular clock. The 30 s intro + 30 s departure remain.
+
+Scene 03 choices wait for the spoken question, widen the camera, then hold 0.7 s before enabling buttons. The final full sequence measured **730 ms** for the pause with the two-shot active. Early choice calls are rejected; no automatic answer/timeout is added. Ordinary E conversations keep their zero-pause setting. The pearl is hidden as a stage child before its original drop cue, never attached to the heroine. Glass/engraving/loop geometry is 30% of the previous size (5.1 cm glass diameter); its bottom rests 1 mm above the paving, and pickup preserves its size and grants the same single quest item.
+
+Final native verification: recovery **22 rendered / 19 headless**, rig/material/all-29-clip poses **54**, facial performance **18 rendered / 16 headless**, ordinary dialogue regression **60**, close-camera regression **21**, bounded stage clocks **3**, and the complete revised Scene 03 **57** checks passed. The three-process private story ENet test passed **23** checks after the new choice gate, including host locks/branch validation, late observer, pickup idempotency and requester-only inventory; an earlier three-process action/interaction suite in this pass also passed. Timing-sensitive initial test attempts are retained in ignored logs; the final natural-duration, camera-pause and synchronized-clock runs have no test/script failures.
+
+The local single-thread web artifact verifies at **98,645,236 bytes PCK (94.08 MiB)** plus **32,012,415 bytes WASM**. A new 23-file SHA256 checkpoint covers pre-pass art, libraries/definitions and runtime dialogue/staging settings; verify with `tools/restore_student_fit.ps1 -Version DialogueCleanup -VerifyOnly`. New tests/tools/docs remain after a runtime rollback. Nothing was pushed or deployed in this pass; the public site remains the earlier build.
+
+Limits: staged contact and hand/ground alignment are authored approximations without ragdoll or full-body IK. Source cloth/skirt weights and coarse hair still need manual polish. Native sandbox shutdown can log shader-cache write errors; final gameplay scripts/tests complete successfully. Web export was rebuilt/structurally checked; the final revised sequence was visually tested in native Godot, not manually replayed end-to-end in a browser.
+
 ## Main/Debug, closer dialogue cameras and student art/face — 2026-12-16
 
 Godot 4.8 stable, Windows Forward+/D3D12 on RTX 4060; Blender 5.3.1 offline. All final suites below passed. Earlier timing-sensitive attempts are retained in ignored logs; final face tests hold text reveal while checking morph motion, avoiding asset-upload timing, and allow a visually closed exponential tail below 0.005 weight (<0.015 mm on the custom lip target).

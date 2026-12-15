@@ -132,7 +132,10 @@ func _run() -> void:
 	(dialogue.choices.get_child(1) as Button).pressed.emit()
 	_check(dialogue.line_index == 6 and player.talking and not npc.talking, "curious_choice_player_speaks")
 	await create_timer(1.0).timeout
-	_check(dialogue.active and not player.talking and not npc.talking, "automatic_typewriter_finish_returns_both_idle")
+	_check(dialogue.active and player.talking and not npc.talking, "short_player_line_has_visible_speaking_hold")
+	while dialogue.speech_remaining > 0.0:
+		await process_frame
+	_check(dialogue.active and not player.talking and not npc.talking, "automatic_speech_beat_finish_returns_both_idle")
 	dialogue.advance()
 	_check(dialogue.line_index == 3 and npc.talking and not player.talking, "curious_branch_npc_reply")
 	var escape := InputEventKey.new()

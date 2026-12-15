@@ -1,7 +1,7 @@
 extends SceneTree
 ## Offline source inventory. Case tags are suggestions, not implemented gameplay.
 const MANIFEST: String = "res://assets/animations/school_life_clips.json"
-const ACTIVE: Dictionary[String, String] = {"Stumble Backwards": "BumpBack", "Picking Up": "Pickup", "Carrying": "CarryBooks", "Look Around": "LookAround", "Shoulder Rubbing": "RubShoulder", "Acknowledging": "Acknowledge", "Dismissing Gesture": "Dismiss", "Kneeling Down": "KneelDown", "Reaching Out": "ReachOut"}
+const ACTIVE: Dictionary[String, String] = {"Stumble Backwards": "BumpBack", "Picking Up": "Pickup", "Carrying": "CarryBooks", "Look Around": "LookAround", "Shoulder Rubbing": "RubShoulder", "Acknowledging": "Acknowledge", "Dismissing Gesture": "Dismiss", "Kneeling Down": "KneelDown", "Reaching Out": "ReachOut", "Tripping (1)": "FallForward", "Standing Up": "GetUp", "Looking Behind": "LookBehind", "Shaking Head No": "ShakeHead"}
 
 func _initialize() -> void:
 	call_deferred("_run")

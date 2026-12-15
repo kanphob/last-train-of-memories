@@ -38,5 +38,7 @@ func update(delta: float, talking: bool, in_conversation: bool) -> void:
 			"smile": desired = 0.55 if key in ["greeting", "happy", "smile"] else 0.0
 			"curious": desired = 0.65 if key in ["curious", "surprised"] else 0.0
 			"concern": desired = 0.55 if key in ["mysterious", "concern", "sad"] else 0.0
-		var blend := 1.0-exp(-10.0*delta)
+		# Mouth amount is already smoothed above. Filtering it a second time
+		# weakens visible syllables and leaves a long open-mouth tail on narration.
+		var blend := 1.0 if binding["channel"] == "mouth" else 1.0-exp(-10.0*delta)
 		mesh.set_blend_shape_value(index, lerpf(mesh.get_blend_shape_value(index), desired, blend))

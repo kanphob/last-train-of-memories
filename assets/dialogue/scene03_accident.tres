@@ -79,4 +79,5 @@ portrait = ExtResource("3")
 live_background = true
 allow_cancel = false
 compact_portrait = true
+choice_pause_seconds = 0.7
 entries = Array[ExtResource("2")]([SubResource("Impact"), SubResource("Apology"), SubResource("Documents"), SubResource("Sigh"), SubResource("Choice"), SubResource("PlayerHelp"), SubResource("GirlHelp"), SubResource("PlayerConfront"), SubResource("GirlConfront"), SubResource("PlayerLate"), SubResource("GirlLate"), SubResource("PlayerConcern"), SubResource("GirlConcern"), SubResource("Rush"), SubResource("Gather")])
