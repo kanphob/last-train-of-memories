@@ -2,6 +2,8 @@
 
 ## Current art and conversation polish — 2026-12-16
 
+Publishing cadence: accumulate and validate local progress, then push at substantial milestones. The user requested stopping frequent pushes; the pending upload was cancelled and the remote remains at `989f9bb`. The Main/Debug and current art/facial work is local until the next substantial publishing milestone.
+
 Follow-up: conversation close shots now use a 1.70 m distance / 30° FOV and head/shoulder framing. Custom facial shapes and existing VRM targets add smooth dialogue-key expressions and subtle current-speaker-only mouth motion. Portraits remain separate images; no animated 2D lipsync is claimed.
 
 Speaker changes now drive a smooth local close shot for both ordinary E conversations and Scene 03; choices/narration return to the two-shot and closing restores the gameplay camera. Debug casts the independent student in the courtyard and plot. Her warm brown irises, forehead-fitted bangs, less splayed arm-clearance envelope and continuous opaque blouse front are reproducible offline art settings. Body width/depth, humanoid rest bones and the 25 authored clips remain unchanged by this polish. Detailed VN portraits stay separate.

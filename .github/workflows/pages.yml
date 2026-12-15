@@ -45,6 +45,7 @@ jobs:
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/solo-ci.log
       - name: Verify Main and Debug casting
         run: |
+          python tools/verify_student_faces.py
           .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
           grep -q 'MODE_TESTS_COMPLETE checks=24 failures=0' test-results/modes-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log
