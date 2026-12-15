@@ -11,12 +11,17 @@ var phase_age: float = 0.0
 var seen: Dictionary[String, bool] = {}
 var last_report: String = ""
 var finished: bool = false
+var debug_session: bool = false
+var mode_verified: bool = false
 
 func _ready() -> void:
 	session = get_parent().session
 	var args := OS.get_cmdline_user_args()
+	debug_session = "--debug-session" in args
 	role = args[args.find("--action-test-role") + 1]
 	var port := int(args[args.find("--test-port") + 1])
+	if role == "host":
+		session.debug_mode = debug_session
 	_check((session.host_game(port) if role == "host" else session.join_game("127.0.0.1", port)) == OK, "start")
 	process_physics_priority = 100
 	if role == "host":
@@ -31,6 +36,11 @@ func _physics_process(delta: float) -> void:
 		return
 	if not session.ready_for_input:
 		return
+	if not mode_verified:
+		mode_verified = true
+		_check(session.debug_mode == debug_session, "host_mode_applied")
+		var identity: StringName = session.world.get_node("Classmate/Visual").definition.identity_id
+		_check(identity == (&"custom_student_01" if debug_session else &"main_f_01"), "host_cast_applied_before_ready")
 	age += delta
 	phase_age += delta
 	var npc := session.world.get_node("Classmate") as TownInteractable
@@ -144,8 +154,9 @@ func _command(value: String) -> void:
 		var dialogue: DialogueView = get_parent().dialogue
 		dialogue.advance()
 		dialogue.advance()
-		dialogue.choose(5)
-		_check(dialogue.line_index == 5 and dialogue.speaking_role == DialogueEntry.Speaker.PLAYER, "actual_player_branch_selected")
+		var reply := 2 if debug_session else 5
+		dialogue.choose(reply)
+		_check(dialogue.line_index == reply and dialogue.speaking_role == DialogueEntry.Speaker.PLAYER, "actual_player_branch_selected")
 		phase = "reply"
 	elif value == "close":
 		get_parent().dialogue.close()

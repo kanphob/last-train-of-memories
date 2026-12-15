@@ -12,21 +12,20 @@ func _check(ok: bool, label: String) -> void:
 func _run() -> void:
 	var main := load("res://scenes/main.tscn").instantiate() as Node
 	root.add_child(main)
+	main.session.debug_mode = true
 	main.session.host_game(24702)
-	var stage := OpeningCutscene.STAGE.instantiate() as Scene03Sequence
-	main.session.world.add_child(stage)
+	main.session.opening.request_start()
+	var cutscene: OpeningCutscene = main.opening_cutscene
+	var stage := cutscene.stage
 	stage.male.position = stage.mark("MaleRecover")
 	stage.female.position = stage.mark("FemaleRecover")
 	stage.play_dialogue()
-	stage.camera.make_current()
-	main.session.local_player().presentation.hide()
-	main.session.world.get_node("Classmate/Visual").hide()
-	main.dialogue.performance_changed.connect(stage.speak)
-	main.dialogue.begin(OpeningCutscene.CONVERSATION)
+	cutscene.mode = OpeningCutscene.Mode.DIALOGUE
+	main.dialogue.begin(cutscene.active_conversation)
 	await create_timer(0.5).timeout
 	main.dialogue._show_line(4)
 	main.dialogue.advance()
-	await process_frame
+	await create_timer(0.9).timeout
 	var safe := Rect2(Vector2(root.size) * Vector2(0.02, 0.03), Vector2(root.size) * Vector2(0.68, 0.40))
 	for actor: CharacterPresentation in [stage.male, stage.female]:
 		var skeleton := actor.model.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D

@@ -33,6 +33,7 @@ var reward: PanelContainer
 var cancel: Button
 var title: Label
 var pickup_started: bool = false
+var active_conversation: DialogueConversation
 
 func setup(source: TownSession, view: DialogueView) -> void:
 	session = source
@@ -41,6 +42,15 @@ func setup(source: TownSession, view: DialogueView) -> void:
 	session.opening.phase_received.connect(_on_phase)
 	session.left_world.connect(_cleanup)
 	view.performance_changed.connect(_perform)
+	view.facial_cue.connect(func(role: int, expression: String) -> void:
+		if active and mode == Mode.DIALOGUE:
+			stage.male.face.expression = expression if role == DialogueEntry.Speaker.PLAYER else "neutral"
+			stage.female.face.expression = expression if role == DialogueEntry.Speaker.NPC else "neutral"
+	)
+	view.shot_requested.connect(func(role: int) -> void:
+		if active and mode == Mode.DIALOGUE:
+			stage.dialogue_speaker = role
+	)
 	view.choice_selected.connect(_choose)
 	view.event_reached.connect(func(id: StringName) -> void:
 		if active and mode == Mode.DIALOGUE and id == &"gather_books":
@@ -146,7 +156,7 @@ func _on_phase(_run_id: int, phase: int) -> void:
 			title.hide()
 			stage.play_dialogue()
 			subtitle.text = ""
-			dialogue.begin(CONVERSATION)
+			dialogue.begin(active_conversation)
 			var reveal_world := create_tween()
 			tweens.append(reveal_world)
 			reveal_world.tween_property(flash, "color:a", 0.0, 0.4).set_trans(Tween.TRANS_SINE)
@@ -172,6 +182,9 @@ func _begin() -> void:
 	dialogue_complete = false
 	previous_camera = get_viewport().get_camera_3d()
 	stage = STAGE.instantiate() as Scene03Sequence
+	active_conversation = DebugContent.story(CONVERSATION) if session.debug_mode else CONVERSATION
+	if session.debug_mode:
+		(stage.get_node("Female") as CharacterPresentation).definition = DebugContent.student()
 	session.world.add_child(stage)
 	male = stage.male
 	female = stage.female

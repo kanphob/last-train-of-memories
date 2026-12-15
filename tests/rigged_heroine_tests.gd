@@ -36,6 +36,7 @@ func _run() -> void:
 	var pbr_maps: int = 0
 	var oversized: int = 0
 	var originals: Array[String] = []
+	var brown_irises: int = 0
 	for node: Node in view.model.find_children("*", "MeshInstance3D", true, false):
 		var mesh := node as MeshInstance3D
 		if str(node.name) == "OriginalStockings":
@@ -53,6 +54,10 @@ func _run() -> void:
 			if material != null and material.get_shader_parameter("use_makeup_texture") == true:
 				makeup_materials.append(material)
 			if material != null:
+				if material.resource_name.begins_with("Irises-"):
+					var iris: Color = material.get_shader_parameter("base_color")
+					if iris.is_equal_approx(Color("6b4028")):
+						brown_irises += 1
 				for role: String in ["base", "normal", "specular", "gloss", "alpha", "makeup"]:
 					if material.get_shader_parameter("use_" + role + "_texture") == true:
 						var texture := material.get_shader_parameter(role + "_texture") as Texture2D
@@ -77,6 +82,7 @@ func _run() -> void:
 				if absf(total-1.0) > 0.001:
 					invalid += 1
 	_check(vertices > 15000 and invalid == 0, "all_exported_vertices_have_valid_normalized_skin")
+	_check(brown_irises > 0, "custom_student_has_brown_irises")
 	_check(originals.size() == 9 and originals.has("OriginalStockings") and eye_layers.size() == 4, "nine_original_var_clothing_and_eye_meshes")
 	var stock_material := stockings.get_active_material(0) as ShaderMaterial
 	var stock_color: Color = stock_material.get_shader_parameter("base_color")

@@ -55,3 +55,8 @@ The scene test checks branch graphs, actual menu entry, private staging/camera, 
 Contact uses the same upright source excerpt over 1.2 s. Pickup now plays its 0.5–5.2 s source window at the natural 4.7 s duration. Added LookAround, RubShoulder, Acknowledge, Dismiss, KneelDown and ReachOut; KneelDown plays backward to stand. Carrying provides the held-item idle. Nine scripted cases are mapped; all source files remain intact. Runtime bone data and scripted actions remain local.
 
 Remaining limits: books still use a hand attachment during ordinary walk/run, and gathering uses an approximate crouch plus prop tweens. There is no carrying locomotion blend or exact hand/ground contact IK, cloth physics, lipsync, voice/SFX or portrait expression set. The pickup hand/prop alignment is still approximate. Replace props/timing in this feature without modifying authority, networking or the normal dialogue preview.
+# Debug casting and browser playback
+
+Launch the prototype from **Debug → Scene 03**. Debug assigns `custom_student_01` before the cinematic heroine enters the scene tree and selects her black-haired portrait expressions; the male protagonist, plot choices, props, routes and pearl entitlement remain the same. The default Main menu exposes the ordinary courtyard and keeps the original cast. Debug also offers story replay and the experimental inventory in its HUD.
+
+Presentation time now advances by bounded monotonic frame intervals. Heavy model/shader loading or a background browser tab cannot skip the approach/collision/recovery beats and leave the actors at their starting positions. The existing host phase guards still enforce at least 30 real seconds per acting half. Stalls may extend playback rather than shortening it.

@@ -4,6 +4,9 @@ extends Control
 signal opened
 signal closed
 signal performance_changed(speaker_role: int)
+## Reading keeps the last speaker framed; choices/narration request a wide shot.
+signal shot_requested(speaker_role: int)
+signal facial_cue(speaker_role: int, expression: String)
 signal choice_selected(choice_id: StringName)
 signal completed(conversation_id: StringName)
 signal event_reached(event_id: StringName)
@@ -30,6 +33,7 @@ var portrait_transition: Tween
 var portrait_target: Texture2D
 var reveal: float = 0.0
 var speaking_role: int = DialogueEntry.Speaker.NONE
+var framing_role: int = -2
 var player_display_name: String = "คุณ"
 
 func _ready() -> void:
@@ -90,7 +94,7 @@ func _ready() -> void:
 	hint.add_theme_color_override("font_color", Color("89756b"))
 	footer.add_child(hint)
 	next_button = Button.new()
-	next_button.text = "อ่านต่อ  ▾"
+	next_button.text = "อ่านต่อ  >" if OS.has_feature("web") else "อ่านต่อ  ▾"
 	_decorate_button(next_button, true)
 	next_button.pressed.connect(advance)
 	footer.add_child(next_button)
@@ -156,6 +160,7 @@ func begin(data: DialogueConversation) -> void:
 	hint.text = "E / Enter / คลิก เพื่ออ่านต่อ   ·   Esc กลับเข้าเกม" if data.allow_cancel else "E / Enter / คลิก อ่านต่อ   ·   ออกจากฉากด้านบน (ยังไม่ได้รับไอเทม)"
 	active = true
 	presentation_initialized = false
+	framing_role = -2
 	transitioning = true
 	modulate.a = 0.0
 	show()
@@ -196,6 +201,7 @@ func _show_line(index: int) -> void:
 	choices.hide()
 	next_button.show()
 	_set_portrait(conversation.portrait_for(entry))
+	facial_cue.emit(entry.speaker_role, entry.portrait_expression)
 	_update_presentation(entry.speaker_role, false)
 	if not transitioning:
 		_set_performer(entry.speaker_role)
@@ -260,6 +266,10 @@ func _set_portrait(texture: Texture2D) -> void:
 	portrait_transition.tween_property(portrait, "self_modulate:a", 1.0, 0.12)
 
 func _update_presentation(role: int, choosing: bool) -> void:
+	var requested_role := DialogueEntry.Speaker.NONE if choosing else role
+	if framing_role != requested_role:
+		framing_role = requested_role
+		shot_requested.emit(framing_role)
 	var use_vn := role == DialogueEntry.Speaker.NPC and not choosing and portrait_target != null
 	var changed := not presentation_initialized or vn_presentation != use_vn
 	presentation_initialized = true

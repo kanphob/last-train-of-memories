@@ -1,6 +1,6 @@
 extends Node
 var session: TownSession
-var menu: PanelContainer
+var menu: GameMenu
 var hud: VBoxContainer
 var debug_label: Label
 var prompt_label: Label
@@ -14,6 +14,12 @@ var inventory_view: InventoryView
 var hud_panel: PanelContainer
 var crosshair: Label
 var play_opening_on_enter: bool = false
+var controls: Label
+var debug_story_button: Button
+var debug_inventory_button: Button
+var menu_backdrop: ColorRect
+var character_lab: Node3D
+var dialogue_camera: DialogueCamera
 
 func _ready() -> void:
 	_setup_input()
@@ -73,65 +79,23 @@ func _build_ui() -> void:
 	backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	backdrop.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(backdrop)
-	menu = PanelContainer.new()
-	menu.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
-	menu.offset_left = -250
-	menu.offset_right = 250
-	menu.offset_top = -330
-	menu.offset_bottom = 330
+	menu_backdrop = backdrop
+	menu = GameMenu.new()
 	root.add_child(menu)
-	var margin := MarginContainer.new()
-	for side in ["left", "right", "top", "bottom"]:
-		margin.add_theme_constant_override("margin_" + side, 20)
-	menu.add_child(margin)
-	var column := VBoxContainer.new()
-	column.add_theme_constant_override("separation", 8)
-	margin.add_child(column)
-	var title := Label.new()
-	title.text = "LAST TRAIN\nOF MEMORIES"
-	title.add_theme_font_size_override("font_size", 28)
-	column.add_child(title)
-	var subtitle := Label.new()
-	var web_build := OS.has_feature("web")
-	subtitle.text = "School town • Browser solo demo\nWASD · Mouse · E to interact" if web_build else "School town • Character & dialogue courtyard\n1–10 players • Direct IP / ENet"
-	column.add_child(subtitle)
-	address = LineEdit.new()
-	address.text = "127.0.0.1"
-	address.placeholder_text = "Host IP address"
-	column.add_child(address)
-	address.visible = not web_build
-	port = SpinBox.new()
-	port.min_value = 1024
-	port.max_value = 65535
-	port.value = TownSession.DEFAULT_PORT
-	port.prefix = "UDP port "
-	column.add_child(port)
-	port.visible = not web_build
-	_button(column, "เริ่มเรื่อง — Scene 03 / New Story", func() -> void:
-		play_opening_on_enter = true
-		if session.host_game(int(port.value)) != OK:
-			play_opening_on_enter = false
+	address = menu.address
+	port = menu.port
+	status_label = menu.status_label
+	menu.play_requested.connect(_launch_game)
+	menu.join_requested.connect(func(wants_debug: bool) -> void:
+		if session.active: return
+		session.debug_mode = wants_debug
+		play_opening_on_enter = false
+		session.join_game(address.text, int(port.value))
 	)
-	_button(column, "Play Solo — Courtyard" if web_build else "Play Solo / Host Game — Courtyard", func() -> void: session.host_game(int(port.value)))
-	if web_build:
-		_button(column, "Portrait Preview — ตัวละครใหม่", func() -> void:
-			if session.start_solo() == OK:
-				dialogue.begin(preload("res://assets/dialogue/custom_student_preview.tres"))
-		)
-	var join_button := _button(column, "Join Game", func() -> void:
-		play_opening_on_enter = true
-		if session.join_game(address.text, int(port.value)) != OK:
-			play_opening_on_enter = false
-	)
-	join_button.visible = not web_build
-	var cancel_button := _button(column, "Cancel Connection", func() -> void: session.leave_game("Offline"))
-	cancel_button.visible = not web_build
-	if not web_build:
-		_button(column, "Quit", func() -> void: get_tree().quit())
-	status_label = Label.new()
-	status_label.text = "Offline"
-	status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	column.add_child(status_label)
+	menu.portraits_requested.connect(_launch_portraits)
+	menu.review_requested.connect(_launch_lab)
+	menu.cancel_requested.connect(func() -> void: session.leave_game("Offline"))
+	menu.quit_requested.connect(func() -> void: get_tree().quit())
 	hud_panel = PanelContainer.new()
 	hud_panel.position = Vector2(16, 16)
 	var hud_style := StyleBoxFlat.new()
@@ -148,7 +112,7 @@ func _build_ui() -> void:
 	hud_panel.add_child(hud)
 	debug_label = Label.new()
 	hud.add_child(debug_label)
-	var controls := Label.new()
+	controls = Label.new()
 	controls.text = "WASD Move · Shift Run · Space Jump · C Crouch · Mouse Look\nWheel Zoom · E Interact · I Inventory · Esc Release mouse"
 	hud.add_child(controls)
 	prompt_label = Label.new()
@@ -157,8 +121,8 @@ func _build_ui() -> void:
 	message_label.custom_minimum_size.x = 500
 	message_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	hud.add_child(message_label)
-	_button(hud, "Scene 03 — เล่นฉากเปิด", func() -> void: session.opening.request_start())
-	_button(hud, "กระเป๋า / Inventory [I]", _toggle_inventory)
+	debug_story_button = _button(hud, "DEBUG • Scene 03 — เล่นฉากเปิด", func() -> void: session.opening.request_start())
+	debug_inventory_button = _button(hud, "กระเป๋าทดลอง / Inventory [I]", _toggle_inventory)
 	_button(hud, "Leave Session", func() -> void: session.leave_game())
 	crosshair = Label.new()
 	crosshair.text = "+"
@@ -168,6 +132,8 @@ func _build_ui() -> void:
 	crosshair.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
 	crosshair.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.add_child(crosshair)
+	_sync_mode_ui()
+	session.entered_world.connect(_sync_mode_ui)
 	hud.hide()
 	hud_panel.hide()
 	session.entered_world.connect(func() -> void: hud_panel.show())
@@ -177,12 +143,24 @@ func _build_ui() -> void:
 	crosshair.hide()
 	dialogue = DialogueView.new()
 	root.add_child(dialogue)
+	dialogue_camera = DialogueCamera.new()
+	add_child(dialogue_camera)
+	dialogue.shot_requested.connect(dialogue_camera.focus)
+	dialogue.facial_cue.connect(func(role: int, expression: String) -> void:
+		if not session.ready_for_input or (opening_cutscene != null and opening_cutscene.active): return
+		session.local_player().presentation.face.expression = expression if role == DialogueEntry.Speaker.PLAYER else "neutral"
+		var npc := session.world.get_node("Classmate/Visual") as CharacterPresentation
+		npc.face.expression = expression if role == DialogueEntry.Speaker.NPC else "neutral"
+	)
+	dialogue.closed.connect(dialogue_camera.end)
+	session.left_world.connect(dialogue_camera.end)
 	dialogue.performance_changed.connect(session.set_dialogue_speaker)
 	dialogue.opened.connect(func() -> void:
 		session.block_local_controls(true)
 		var player := session.local_player()
 		if player != null and (opening_cutscene == null or not opening_cutscene.active):
 			player.camera_rig.set_nameplates_visible(false)
+			dialogue_camera.begin(player.presentation, session.world.get_node("Classmate/Visual") as CharacterPresentation, dialogue.framing_role)
 		hud_panel.hide()
 		crosshair.hide()
 	)
@@ -228,8 +206,56 @@ func _build_ui() -> void:
 			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 	)
 
+func _launch_game(debug_mode: bool, opening: bool) -> void:
+	if session.active:
+		return
+	session.debug_mode = debug_mode
+	play_opening_on_enter = opening
+	if session.host_game(int(port.value)) != OK:
+		play_opening_on_enter = false
+
+func _launch_portraits() -> void:
+	if session.active:
+		return
+	_launch_game(true, false)
+	if not session.ready_for_input:
+		return
+	var npc := session.world.get_node("Classmate") as Node3D
+	session.local_player().position = npc.position + Vector3(0, 0.1, 2.2)
+	await get_tree().create_timer(0.25).timeout
+	if session.ready_for_input and session.debug_mode:
+		session.request_interaction("npc:main_f_01")
+
+func _launch_lab() -> void:
+	if session.active or is_instance_valid(character_lab):
+		return
+	character_lab = load("res://scenes/characters/custom_student.tscn").instantiate() as Node3D
+	add_child(character_lab)
+	menu.hide(); menu_backdrop.hide()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	var back := _button(character_lab.get_node("CanvasLayer"), "กลับเมนู / Back to menu", _close_lab)
+	back.position = Vector2(24, 142)
+
+func _close_lab() -> void:
+	if not is_instance_valid(character_lab):
+		return
+	character_lab.dialogue.dismiss_immediately()
+	remove_child(character_lab)
+	character_lab.queue_free()
+	character_lab = null
+	menu.show(); menu_backdrop.show()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+
+func _sync_mode_ui() -> void:
+	debug_label.visible = session.debug_mode
+	debug_story_button.visible = session.debug_mode
+	debug_inventory_button.visible = session.debug_mode
+	controls.text = "WASD Move · Shift Run · Space Jump · C Crouch · Mouse Look\nWheel Zoom · E Interact · Esc Release mouse" + (" · I Inventory" if session.debug_mode else "")
+	if session.ready_for_input:
+		menu.modes.current_tab = 1 if session.debug_mode else 0
+
 func _toggle_inventory() -> void:
-	if not session.ready_for_input or dialogue.active or opening_cutscene.active:
+	if not session.debug_mode or not session.ready_for_input or dialogue.active or opening_cutscene.active:
 		return
 	if inventory_view.visible:
 		inventory_view.close()
@@ -239,7 +265,7 @@ func _toggle_inventory() -> void:
 
 func _open_dialogue(id: StringName) -> void:
 	if session.ready_for_input and id == &"classmate_greeting":
-		dialogue.begin(preload("res://assets/dialogue/classmate_greeting.tres"))
+		dialogue.begin(preload("res://assets/dialogue/custom_student_preview.tres") if session.debug_mode else preload("res://assets/dialogue/classmate_greeting.tres"))
 
 func _button(parent: Node, text: String, callback: Callable) -> Button:
 	var button := Button.new()

@@ -29,7 +29,7 @@ common/auto_focus_strategy=1
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/town_vrm/plugin.cfg")
+enabled=PackedStringArray("res://addons/town_vrm/plugin.cfg", "res://addons/web_art_export/plugin.cfg")
 
 [input_devices]
 

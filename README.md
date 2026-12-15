@@ -83,3 +83,7 @@ See [PROJECT_PLAN.md](PROJECT_PLAN.md) for phased scope and [ARCHITECTURE.md](AR
 
 GitHub Pages target: **https://kanphob.github.io/last-train-of-memories/**. The workflow on `main` exports the real Godot game using Compatibility/WebGL 2. The browser build supports **solo play**; 1–10-player ENet host/join remains a Windows feature. See [WEB_DEPLOYMENT.md](WEB_DEPLOYMENT.md) for build/run instructions, publishing setup and limits, and [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md) for asset credits. Git LFS is required for the independent custom character model.
 
+# Main and Debug
+
+The start menu defaults to **Main** for the normal courtyard and original cast. **Debug** contains the work-in-progress Scene 03 plot with the new black-haired 3D heroine, her E conversation/portrait preview, Character Lab, experimental inventory and diagnostics. Leave the session before changing modes. Farming, school simulation and house building remain planned and are labeled accordingly. Both modes are available on the web; native co-op uses the host's selected mode.
+

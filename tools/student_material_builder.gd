@@ -30,8 +30,7 @@ static func build(source: StandardMaterial3D, mesh_name: String, profile: Dictio
 		if label.begins_with("Irises-") or label.begins_with("Pupils-") or label.begins_with("Sclera-") or label.begins_with("Lacrimals-"):
 			maps.clear()
 		if label.begins_with("Irises-"):
-			var iris_color := _color(profile["body_settings"]["irises"]["Diffuse Color"], Color("526c58")) * 0.6
-			iris_color.a = 1.0
+			var iris_color := Color(str(profile.get("appearance", {}).get("iris_color", "6b4028")))
 			material.set_shader_parameter("base_color", iris_color)
 			maps["normal"] = profile.get("iris_normal", "")
 		if label.begins_with("Sclera-"):
@@ -41,6 +40,13 @@ static func build(source: StandardMaterial3D, mesh_name: String, profile: Dictio
 		if label.begins_with("Tongue-"):
 			maps = {"diffuse": "textures/tongue.jpg"}
 		material.set_shader_parameter("normal_strength", 0.22)
+	if mesh_name == "OriginalBlouse":
+		var appearance: Dictionary = profile.get("appearance", {})
+		material.set_shader_parameter("normal_strength", float(appearance.get("blouse_normal_strength", 0.08)))
+		material.set_shader_parameter("surface_roughness", float(appearance.get("blouse_roughness", 0.88)))
+		material.set_shader_parameter("surface_specular", float(appearance.get("blouse_specular", 0.12)))
+		maps.erase("gloss")
+		maps.erase("specular")
 	if hair:
 		var hair_settings: Dictionary = profile["hair_settings"].get("Dnaddr:Lateral horsetail_01", {})
 		material.set_shader_parameter("use_hair_colors", true)

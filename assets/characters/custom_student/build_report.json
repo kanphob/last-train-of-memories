@@ -64,8 +64,8 @@
   "hair_guides_rebuilt": 0,
   "runtime_meshes": {
     "StudentBody": {
-      "source_vertices": 14803,
-      "source_triangles": 26396
+      "source_vertices": 12793,
+      "source_triangles": 22435
     },
     "NewGuideHair": {
       "source_vertices": 4518,
@@ -76,8 +76,8 @@
       "source_triangles": 13120
     },
     "OriginalStockings": {
-      "source_vertices": 6483,
-      "source_triangles": 12740
+      "source_vertices": 3615,
+      "source_triangles": 7006
     },
     "OriginalShoes": {
       "source_vertices": 2462,
@@ -88,8 +88,8 @@
       "source_triangles": 1824
     },
     "OriginalBlouse": {
-      "source_vertices": 14883,
-      "source_triangles": 29328
+      "source_vertices": 8442,
+      "source_triangles": 16411
     },
     "OriginalEyeUpper": {
       "source_vertices": 370,
@@ -120,7 +120,7 @@
   "var_materials": true,
   "stockings": true,
   "eye_overlays": 4,
-  "head_fit_revision": 5,
+  "head_fit_revision": 6,
   "cap_ear_polygons": 0,
   "side_hair_coverage": "new volume design with ear openings and layered side locks",
   "loose_hair": {
@@ -242,7 +242,9 @@
       }
     ],
     "static_lobes": 16,
-    "design": "fresh volume shell, layered fringe and four-lobe side ponytail"
+    "design": "fresh volume shell, forehead-fitted fringe and four-lobe side ponytail",
+    "forehead_clearance_m": 0.008,
+    "fringe_max_inset_m": 0.053
   },
   "shape_profile": {
     "id": "student_slender_01",
@@ -262,16 +264,31 @@
     "depth_center_m": 0.005
   },
   "max_fit_displacement_m": 0.01139386024884405,
+  "wardrobe_fit": {
+    "front_vertices_fitted": 4076,
+    "max_front_displacement_m": 0.03295075194897885,
+    "body_changed": false,
+    "opaque_lining_faces": 256,
+    "fit": "continuous woven blouse front with opaque inner lining"
+  },
+  "appearance": {
+    "iris_color": "6b4028",
+    "blouse_fit": "continuous woven front, no under-bust contour",
+    "blouse_normal_strength": 0.08,
+    "blouse_roughness": 0.88,
+    "blouse_specular": 0.12
+  },
+  "face_shapes": [
+    "Talk",
+    "Smile",
+    "Curious",
+    "Concern"
+  ],
   "limits": [
     "automatic weighting requires manual deformation polish",
-    "hands rigid to wrist; no independent finger deformation or facial animation",
+    "hands rigid to wrist; facial shapes are an initial pass without voice-based lipsync",
     "spring hair uses approximate head/ear/neck/chest colliders, without strand self-collision or cloth simulation",
     "runtime covered skin removed; complete weighted base retained in blend",
     "source Nanako package metadata CC BY-NC-SA; clothing CC BY; see provenance"
-  ],
-  "preset_application": {
-    "source_assets_identical": true,
-    "geometry_rebuilt": false,
-    "audit": "vam_source/preset-1797353704-audit.json"
-  }
+  ]
 }

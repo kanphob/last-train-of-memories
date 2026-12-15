@@ -55,7 +55,7 @@ func _run() -> void:
 	Input.action_release("interact")
 	_check(dialogue.active, "e_opens_dialogue")
 	_check(dialogue.conversation.live_background and not dialogue.background.visible and dialogue.background.texture == null, "live_world_not_still_image")
-	_check(root.get_camera_3d() == player.camera_rig.camera, "same_gameplay_camera_during_dialogue")
+	_check(root.get_camera_3d() == main.dialogue_camera.camera and main.dialogue_camera.previous == player.camera_rig.camera, "local_dialogue_camera_preserves_gameplay_camera")
 	_check((player.camera_rig.camera.cull_mask & ThirdPersonRig.NAMEPLATE_LAYER) == 0, "nameplates_hidden_locally")
 	_check(dialogue.speaker.text == "นักเรียนหญิง", "first_meeting_name_not_revealed")
 	_check(dialogue.conversation.portrait.get_image().detect_alpha() == Image.ALPHA_BLEND, "portrait_has_transparent_alpha")

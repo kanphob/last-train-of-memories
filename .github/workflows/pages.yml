@@ -43,8 +43,24 @@ jobs:
           .tools/godot/linux/godot --headless --path . --script tests/solo_tests.gd --quit-after 1800 2>&1 | tee test-results/solo-ci.log
           grep -q 'SOLO_TESTS_COMPLETE checks=10 failures=0' test-results/solo-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/solo-ci.log
-      - name: Export single-thread WebGL game
+      - name: Verify Main and Debug casting
         run: |
+          .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
+          grep -q 'MODE_TESTS_COMPLETE checks=24 failures=0' test-results/modes-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log
+      - name: Export single-thread WebGL game
+        # Timeline hitches must not skip the larger Debug actor's story beats.
+        # The full one-minute rendered sequence is exercised locally as well.
+        run: |
+          .tools/godot/linux/godot --headless --path . --script tests/dialogue_camera_tests.gd --quit-after 1800 2>&1 | tee test-results/camera-ci.log
+          grep -q 'DIALOGUE_CAMERA_TESTS_COMPLETE checks=16 failures=0' test-results/camera-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/camera-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/face_tests.gd --quit-after 1800 2>&1 | tee test-results/face-ci.log
+          grep -q 'FACE_TESTS_COMPLETE checks=12 failures=0' test-results/face-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/face-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/scene_clock_tests.gd --quit-after 1800 2>&1 | tee test-results/clock-ci.log
+          grep -q 'SCENE_CLOCK_TESTS_COMPLETE checks=2 failures=0' test-results/clock-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/clock-ci.log
           mkdir -p build/web
           .tools/godot/linux/godot --headless --path . --export-release Web build/web/index.html
           python tools/verify_web_build.py

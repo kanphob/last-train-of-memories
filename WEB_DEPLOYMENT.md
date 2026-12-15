@@ -4,13 +4,17 @@ Target: <https://kanphob.github.io/last-train-of-memories/>. Publishing source: 
 
 ## Scope
 
-The browser runs the real third-person courtyard, interaction/dialogue, Scene 03 opening and connection-scoped pearl inventory through the same host gameplay rules as Windows. `TownSession.start_solo()` uses OfflineMultiplayerPeer, creates peer 1 and opens no UDP socket. Web menus offer solo courtyard/story and the new character's portrait conversation preview. Main gameplay still uses the existing male/female VRMs. The independent 3D custom student remains an editor art-review asset rather than being silently assigned to the story.
+Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's new student has brown irises, closer bangs and a continuous opaque blouse front. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **97,251,828 bytes (92.75 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
+
+The browser offers **Main** and **Debug** tabs. Main runs the normal courtyard and original VRM cast. Debug exposes the Scene 03 prototype, new-character courtyard/E conversation, 3-pose portrait preview, animation/hair Character Lab and experimental inventory/diagnostics. Debug uses the actual `custom_student_01` 3D rig as classmate and story heroine, with matching black-haired portraits; the protagonist stays male. Planned farming/school/housing are explicitly marked unimplemented. Leave a session to choose another mode.
+
+`TownSession.start_solo()` uses OfflineMultiplayerPeer, creates peer 1 and opens no UDP socket. Story and pearl inventory follow the same host rules as Windows. For native co-op, the host's mode is synchronized before each joiner's world/cast is created, including late joiners. Use matching builds for all peers.
 
 Browsers cannot use ENet/UDP. Online host/join remains available in the native Windows build. Browser co-op would require a separate WebSocket/WebRTC transport and a deployed multiplayer server/signaling service; GitHub Pages itself is static hosting. No such server is deployed here.
 
 Web overrides use Compatibility/WebGL 2, GodotPhysics3D and single-thread templates. Windows retains Forward+ / Jolt / ENet. Bloom and other Forward+ effects are reduced or unavailable on WebGL. Noto Sans Thai is bundled under OFL. Click the game canvas to capture the mouse; Esc releases it. Use a desktop browser with a keyboard/mouse and WebGL 2. Touch UI is not implemented. Items/story completion still reset when the session/tab is closed; persistence is not added by hosting the game.
 
-The VRM importer saves losslessly compressed scenes: cached male/female scenes drop from about 95/76 MiB to 11/10 MiB without reducing model/texture quality. Fresh clones use importer format 3. Older local import caches may need a forced reimport. The Compatibility-only lighting component prevents overexposure; it does not change the Forward+ art setup. Current main-game export is about 36.2 MiB PCK plus 30.5 MiB WASM before HTTP compression.
+The VRM importer saves losslessly compressed scenes: cached male/female scenes drop from about 95/76 MiB to 11/10 MiB without reducing model/texture quality. Fresh clones use importer format 3. Older local import caches may need a forced reimport. The Compatibility-only lighting component prevents overexposure; it does not change the Forward+ art setup. The earlier main-only export was about 36.2 MiB PCK. The new combined Main/Debug export also contains the custom character and lab; actual measured sizes are recorded with the latest test results. WASM remains about 30.5 MiB before HTTP compression. A Web-only compiler plugin remaps reduced-size 3D character maps, preserving native/source quality and full-size VN art.
 
 ## Rebuild locally
 

@@ -24,7 +24,8 @@ var pearl: Node3D
 var scattered: Array[Node3D] = []
 var scattered_origins: Array[Vector3] = []
 var player_name: String = "คุณ"
-var phase_started: int = 0
+var dialogue_speaker: int = DialogueEntry.Speaker.NONE
+var last_tick: int = 0
 @onready var male: CharacterPresentation = $Male
 @onready var female: CharacterPresentation = $Female
 @onready var camera: CinematicCamera = $Camera
@@ -42,7 +43,7 @@ func mark(id: String) -> Vector3:
 func play_intro() -> void:
 	mode = Mode.INTRO
 	age = 0.0
-	phase_started = Time.get_ticks_msec()
+	last_tick = Time.get_ticks_msec()
 	cues.clear()
 	male.position = mark("MaleStart")
 	female.position = mark("FemaleStart")
@@ -54,16 +55,17 @@ func play_intro() -> void:
 func play_dialogue() -> void:
 	mode = Mode.DIALOGUE
 	age = 0.0
-	phase_started = Time.get_ticks_msec()
+	last_tick = Time.get_ticks_msec()
 	_state(male, "idle")
 	_state(female, "idle")
 	speak(DialogueEntry.Speaker.NONE)
+	dialogue_speaker = DialogueEntry.Speaker.NONE
 	_dialogue_shot(true)
 
 func play_departure() -> void:
 	mode = Mode.DEPARTURE
 	age = 0.0
-	phase_started = Time.get_ticks_msec()
+	last_tick = Time.get_ticks_msec()
 	cues.clear()
 	male.set_conversation_pose(null, false)
 	female.set_conversation_pose(null, false)
@@ -81,16 +83,20 @@ func speak(role: int) -> void:
 	male.set_conversation_pose(female, role == DialogueEntry.Speaker.PLAYER)
 	female.set_conversation_pose(male, role == DialogueEntry.Speaker.NPC)
 
-func _process(delta: float) -> void:
-	# Asset-loading time from the first frame must not fast-forward a new phase.
-	age = (Time.get_ticks_msec() - phase_started) / 1000.0
+func _process(_delta: float) -> void:
+	# Shader/model upload and background browser tabs must not skip route beats.
+	# Authority still enforces the unchanged real-time minimum for each phase.
+	var now := Time.get_ticks_msec()
+	var step := clampf((now - last_tick) / 1000.0, 0.0, 0.1)
+	last_tick = now
+	age += step
 	match mode:
 		Mode.INTRO:
-			_intro(delta)
+			_intro(step)
 		Mode.DIALOGUE:
 			_dialogue_shot()
 		Mode.DEPARTURE:
-			_departure(delta)
+			_departure(step)
 
 func _intro(delta: float) -> void:
 	if age < PACING.male_run_start:
@@ -272,9 +278,7 @@ func _update_scatter(time: float) -> void:
 		scattered[index].position = female.position.lerp(end, t) + Vector3.UP * (1.0 - t + sin(t * PI) * 0.6)
 
 func _dialogue_shot(snap: bool = false) -> void:
-	var middle := (male.position + female.position) * 0.5
-	# Aim right of the pair: actor heads occupy the left two-thirds, beside portrait.
-	camera.frame(&"dialogue_two_shot", middle + Vector3(1.4, 1.9, 5.3), middle + Vector3(0.65, 0.65, 0), 42, snap)
+	camera.frame_dialogue(male, female, dialogue_speaker, snap)
 
 func _pair_shot(id: StringName, lens: float, distance: float) -> void:
 	var middle := (male.position + female.position) * 0.5

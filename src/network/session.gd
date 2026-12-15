@@ -13,6 +13,8 @@ const WORLD_SCENE: PackedScene = preload("res://scenes/world/school_courtyard.ts
 var players: Dictionary[int, TownPlayer] = {}
 var world: Node3D
 var active: bool = false
+## Host-selected world presentation, sent before late-join world creation.
+var debug_mode: bool = false
 var ready_for_input: bool = false
 var status: String = "Offline"
 var snapshot_clock: float = 0.0
@@ -117,6 +119,9 @@ func leave_game(reason: String = "Disconnected") -> void:
 func _create_world() -> void:
 	world = WORLD_SCENE.instantiate() as Node3D
 	world.name = "World"
+	if debug_mode:
+		var visual := world.get_node("Classmate/Visual") as CharacterPresentation
+		visual.definition = DebugContent.student()
 	add_child(world)
 
 func _spawn_point(slot: int) -> Vector3:
@@ -147,7 +152,7 @@ func _peer_connected(id: int) -> void:
 		multiplayer.multiplayer_peer.disconnect_peer(id)
 		return
 	# A reliable ordered handshake builds the world and roster before enabling input.
-	_initial_world.rpc_id(id)
+	_initial_world.rpc_id(id, debug_mode)
 	for existing_id: int in players:
 		_spawn_player.rpc_id(id, existing_id, players[existing_id].position)
 	var at := _spawn_point(players.size() + 1)
@@ -158,8 +163,9 @@ func _peer_connected(id: int) -> void:
 	_world_ready.rpc_id(id)
 
 @rpc("authority", "call_remote", "reliable", 0)
-func _initial_world() -> void:
+func _initial_world(host_debug_mode: bool = false) -> void:
 	if world == null:
+		debug_mode = host_debug_mode
 		_create_world()
 
 @rpc("authority", "call_remote", "reliable", 0)

@@ -20,6 +20,7 @@ var resting_yaw: float = 0.0
 var restoring_yaw: bool = false
 var current_action: StringName
 var current_action_speed: float = 1.0
+var face := CharacterFace.new()
 
 func _ready() -> void:
 	rebuild()
@@ -56,6 +57,7 @@ func rebuild() -> void:
 			animator.add_animation_library("authored", definition.authored_animations)
 		_configure_loops()
 		_install_arm_clearance()
+	face.configure(model)
 	for candidate: String in STATES:
 		if animator == null or not animator.has_animation(_clip(candidate)):
 			missing_states.append(candidate)
@@ -114,6 +116,7 @@ func set_conversation_pose(target: Node3D, speaking: bool, restore_facing: bool 
 	_play_state(("talk" if conversation_speaking else "idle") if conversation_active else requested_state)
 
 func _process(delta: float) -> void:
+	face.update(delta, state == "talk", conversation_active or state == "talk")
 	if conversation_active and is_instance_valid(conversation_target):
 		# Turn only the visual pivot, preserving feet, physics root and camera.
 		var direction := (get_parent() as Node3D).to_local(conversation_target.global_position) - position

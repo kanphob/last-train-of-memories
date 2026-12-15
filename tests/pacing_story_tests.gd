@@ -52,8 +52,9 @@ func _run() -> void:
 	_check(is_equal_approx(pacing.intro_duration + pacing.departure_duration, 60.0), "sixty_authored_seconds_excluding_vn")
 	_check(OpeningAuthority.PACING == pacing and OpeningCutscene.CONVERSATION.compact_portrait, "host_and_presentation_share_pacing")
 	main.port.value = 24685
+	main.menu.modes.current_tab = 1
 	for button: Node in main.menu.find_children("*", "Button", true, false):
-		if button.text.begins_with("เริ่มเรื่อง"):
+		if button.text.begins_with("Scene 03"):
 			button.pressed.emit()
 	await create_timer(0.2).timeout
 	var begin_tick := Time.get_ticks_msec()
@@ -62,6 +63,7 @@ func _run() -> void:
 	var original_position := player.position
 	var token := session.opening.local_run_id
 	_check(scene.active and player.story_locked and not player.presentation.visible, "new_story_stages_and_locks_only_requester")
+	_check(session.debug_mode and scene.female.definition.identity_id == &"custom_student_01", "debug_story_uses_new_student_rig")
 	var route_clear := true
 	for sample in range(201):
 		var at := scene.stage.female_route(lerpf(pacing.female_run_start, pacing.impact_time, sample / 200.0))
@@ -98,8 +100,8 @@ func _run() -> void:
 	_check(view.active and view.speaker.text == "???" and scene.female.state == "talk" and scene.male.state == "idle", "vn_keeps_unknown_name_and_speaker_specific_animation")
 	if DisplayServer.get_name() != "headless":
 		var safe := Rect2(Vector2(root.size) * Vector2(0.03, 0.04), Vector2(root.size) * Vector2(0.66, 0.40))
-		for actor: CharacterPresentation in [scene.male, scene.female]:
-			_check(safe.has_point(scene.camera.unproject_position(_head(actor))), "two_shot_head_clear_of_portrait_" + str(actor.name))
+		_check(safe.has_point(scene.camera.unproject_position(_head(scene.female))), "speaking_heroine_head_clear_of_ui")
+		_check(scene.camera.shot == &"dialogue_npc_close" and scene.camera.fov < 38, "speaking_heroine_is_zoomed_in")
 	await _capture("dialogue_pair")
 	_advance_until(view, 4)
 	view.advance()

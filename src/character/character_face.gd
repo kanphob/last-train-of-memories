@@ -1,0 +1,42 @@
+class_name CharacterFace
+extends RefCounted
+## Instance-local morph driver. No audio phoneme analysis or networking needed.
+var bindings: Array[Dictionary] = []
+var expression: String = "neutral"
+var age: float = 0.0
+var mouth_amount: float = 0.0
+
+func configure(model: Node3D) -> void:
+	bindings.clear()
+	expression = "neutral"
+	mouth_amount = 0.0
+	age = 0.0
+	for node: Node in model.find_children("*", "MeshInstance3D", true, false):
+		var mesh := node as MeshInstance3D
+		for index in range(mesh.get_blend_shape_count()):
+			var label := str(mesh.mesh.get_blend_shape_name(index)).to_lower()
+			var channel: String = ""
+			if label in ["talk", "fcl_mth_a"]: channel = "mouth"
+			elif label in ["smile", "fcl_all_joy"]: channel = "smile"
+			elif label in ["curious", "fcl_brw_surprised"]: channel = "curious"
+			elif label in ["concern", "fcl_brw_sorrow"]: channel = "concern"
+			if not channel.is_empty():
+				bindings.append({"mesh": mesh, "index": index, "channel": channel})
+
+func update(delta: float, talking: bool, in_conversation: bool) -> void:
+	age += delta
+	# Two bounded frequencies avoid a uniform chewing loop; reading stops motion.
+	var target := (0.24 + 0.22*sin(age*17.0) + 0.12*sin(age*29.0)) if talking else 0.0
+	mouth_amount = lerpf(mouth_amount, clampf(target, 0.0, 0.58), 1.0-exp(-22.0*delta))
+	var key := expression if in_conversation else "neutral"
+	for binding: Dictionary in bindings:
+		var mesh: MeshInstance3D = binding["mesh"]
+		var index: int = binding["index"]
+		var desired: float = 0.0
+		match binding["channel"]:
+			"mouth": desired = mouth_amount
+			"smile": desired = 0.55 if key in ["greeting", "happy", "smile"] else 0.0
+			"curious": desired = 0.65 if key in ["curious", "surprised"] else 0.0
+			"concern": desired = 0.55 if key in ["mysterious", "concern", "sad"] else 0.0
+		var blend := 1.0-exp(-10.0*delta)
+		mesh.set_blend_shape_value(index, lerpf(mesh.get_blend_shape_value(index), desired, blend))

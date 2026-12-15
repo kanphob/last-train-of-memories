@@ -5,6 +5,19 @@ from mathutils import Vector
 def create_volume_hair(body,rig,mapping,bind):
     static=([],[],[],[]); moving=([],[],[],[]); chains=[]
     center=Vector((0,.014,1.689)); radii=Vector((.091,.116,.119))
+    fitted_samples=[]
+
+    def fit_forehead(point):
+        # Smooth field fitted to measured forehead cross-sections. Direct ray
+        # hits at the temple boundary introduce kinks when a ray misses skin.
+        # Preserve root volume and gradually draw the side fringe farther in.
+        result=point.copy()
+        if not 1.680 <= point.z < 1.780: return result
+        t=max(0,min(1,(1.780-point.z)/.040)); t=t*t*(3-2*t)
+        inset=(.008+.045*min(1,(abs(point.x)/.073)**2))*t
+        result.y+=inset
+        fitted_samples.append(inset)
+        return result
 
     def shell(a,t):
         c=math.cos(a)
@@ -12,7 +25,13 @@ def create_volume_hair(body,rig,mapping,bind):
         if c>=0: floor-=.052*math.exp(-((c-.40)/.18)**2)*abs(math.sin(a))**3
         end=math.acos(max(-1,min(1,(floor-center.z)/radii.z)))
         p=end*t
-        return center+Vector((radii.x*math.sin(p)*math.sin(a),-radii.y*math.sin(p)*c,radii.z*math.cos(p)))
+        point=center+Vector((radii.x*math.sin(p)*math.sin(a),-radii.y*math.sin(p)*c,radii.z*math.cos(p)))
+        # Move the cap behind the closer fringe too, retaining side/rear volume.
+        if c>.4:
+            fitted=fit_forehead(point)
+            t=max(0,min(1,(c-.4)/.4)); t=t*t*(3-2*t)
+            point=point.lerp(fitted,t)
+        return point
 
     vertices,faces,uvs,weights=static
     columns=64; rows=22
@@ -105,11 +124,13 @@ def create_volume_hair(body,rig,mapping,bind):
     for k in range(3):
         x=(k-1)*.045
         curve=bezier([Vector((x*.6,-.036,1.794)),Vector((x,-.075,1.780)),Vector((x,-.100,1.730)),Vector((x,-.096,1.682))])
+        curve=[fit_forehead(p) for p in curve]
         fringe_chains.append(joints('Fringe'+str(k),curve,2,'fringe'))
     for i in range(12):
         x=-.071+.142*i/11
         tip=1.682+.013*math.cos(i*.9)**2
         curve=bezier([Vector((x*.65,-.036,1.794-.007*abs(x)/.07)),Vector((x*.92,-.079,1.785)),Vector((x,-.105,1.733)),Vector((x*1.03,-.098,tip))])
+        curve=[fit_forehead(p) for p in curve]
         loft(curve,.0095+.0015*math.sin(i)**2,.0038,moving,fringe_chains[min(2,i//4)])
 
     for sign in [-1,1]:
@@ -167,4 +188,5 @@ def create_volume_hair(body,rig,mapping,bind):
                 if w>0: groups[n].add([i],w/total,'REPLACE')
         obj.parent=rig; modifier=obj.modifiers.new('HumanoidSkin','ARMATURE'); modifier.object=rig
         return obj
-    return mesh_object('NewGuideHair',static),mesh_object('NewLooseHair',moving),{'chains':chains,'static_lobes':back_lobes,'design':'fresh volume shell, layered fringe and four-lobe side ponytail'}
+    return mesh_object('NewGuideHair',static),mesh_object('NewLooseHair',moving),{'chains':chains,'static_lobes':back_lobes,'design':'fresh volume shell, forehead-fitted fringe and four-lobe side ponytail',
+        'forehead_clearance_m':.008,'fringe_max_inset_m':max(fitted_samples,default=0)}

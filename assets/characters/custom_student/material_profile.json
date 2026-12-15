@@ -182,7 +182,8 @@
           "s": "0",
           "v": "1"
         }
-      }
+      },
+      "alpha_channel": "r"
     },
     "OriginalShoes_LoaferBase": {
       "maps": {
@@ -589,7 +590,8 @@
           "s": "0",
           "v": "1"
         }
-      }
+      },
+      "alpha_channel": "r"
     },
     "OriginalEyeSide_EyeReflection": {
       "maps": {
@@ -655,7 +657,8 @@
           "s": "0",
           "v": "1"
         }
-      }
+      },
+      "alpha_channel": "r"
     },
     "OriginalEyeBottom_EyeReflection": {
       "maps": {
@@ -721,7 +724,8 @@
           "s": "0",
           "v": "1"
         }
-      }
+      },
+      "alpha_channel": "r"
     },
     "OriginalEyeReflection_EyeReflection": {
       "maps": {
@@ -2052,5 +2056,12 @@
       "name": "Viseme Mouth Open",
       "value": "0.4140778"
     }
-  ]
+  ],
+  "appearance": {
+    "iris_color": "6b4028",
+    "blouse_fit": "continuous woven front, no under-bust contour",
+    "blouse_normal_strength": 0.08,
+    "blouse_roughness": 0.88,
+    "blouse_specular": 0.12
+  }
 }

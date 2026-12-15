@@ -12,6 +12,8 @@ sys.path.insert(0,str(ROOT/'tools'))
 from vam_heroine_assets import extract
 from custom_student_rig import create_rig,body_weights,bind
 from student_volume_hair import create_volume_hair
+from student_wardrobe_fit import fit_blouse
+from student_face_shapes import add_face_shapes
 BASE=ROOT/'assets/characters/scene03_custom'
 OUT=ROOT/'assets/characters/custom_student'
 OUT.mkdir(parents=True,exist_ok=True)
@@ -22,6 +24,9 @@ source_config=json.loads((OUT/'source_preset.json').read_text(encoding='utf-8-si
 assets=extract(source_config['vam_root'],OUT,source_config['preset_path'])
 original_clothes=assets['clothes']
 profile=json.loads((OUT/'material_profile.json').read_text(encoding='utf-8'))
+profile['appearance']=json.loads((OUT/'appearance_profile.json').read_text(encoding='utf-8'))
+iris_srgb=tuple(int(profile['appearance']['iris_color'][i:i+2],16)/255 for i in (0,2,4))
+iris_linear=tuple(c/12.92 if c<=.04045 else ((c+.055)/1.055)**2.4 for c in iris_srgb)
 shape=json.loads((OUT/'shape_profile.json').read_text(encoding='utf-8'))
 assert .9<=shape['width_scale']<=1.05 and .9<=shape['depth_scale']<=1.05
 
@@ -84,6 +89,7 @@ body_bvh=BVHTree.FromPolygons(body_points,body_triangles,all_triangles=True)
 body_group_names={g.index:g.name for g in custom.vertex_groups}
 source_weights=[{body_group_names[g.group]:g.weight for g in v.groups} for v in custom.data.vertices]
 wardrobe=[]
+wardrobe_fit={}
 for item in original_clothes:
     data=item['mesh']; points=[]
     for indices,projections in data['wrap'][:len(data['positions'])]:
@@ -136,6 +142,7 @@ for item in original_clothes:
     for polygon,(_,face_uv),(mat,face) in zip(mesh.polygons,data['uv_faces'],data['faces']):
         polygon.material_index=mat; polygon.use_smooth=True
         for loop,index in zip(polygon.loop_indices,face_uv): uv.data[loop].uv=data['uvs'][index]
+    if item['label']=='OriginalBlouse': wardrobe_fit=fit_blouse(mesh)
     vertex_groups={b.name:obj.vertex_groups.new(name=b.name) for b in rig.data.bones}
     for vertex in mesh.vertices:
         point,_,index,_=body_bvh.find_nearest(vertex.co)
@@ -208,7 +215,7 @@ for material in custom.data.materials:
         if normal_path: attach_normal(material,OUT/normal_path,.22)
     bsdf.inputs['Roughness'].default_value=.78
     if 'Specular IOR Level' in bsdf.inputs: bsdf.inputs['Specular IOR Level'].default_value=.2
-    if material.name.startswith('Irises'): bsdf.inputs['Base Color'].default_value=(.12,.22,.14,1)
+    if material.name.startswith('Irises'): bsdf.inputs['Base Color'].default_value=(*iris_linear,1)
     if material.name.startswith('Pupils'): bsdf.inputs['Base Color'].default_value=(.005,.003,.002,1)
     if material.name.startswith('Sclera'): bsdf.inputs['Base Color'].default_value=(.85,.85,.8,1)
     if any(material.name.startswith(s) for s in ['Gums','Tongue','InnerMouth']): bsdf.inputs['Base Color'].default_value=(.22,.055,.06,1)
@@ -221,6 +228,13 @@ for obj in (custom,next(o for o in wardrobe if o.name=='OriginalBlouse'),next(o 
     decimate=obj.modifiers.new('GameplayReduction','DECIMATE')
     decimate.ratio=.85 if obj==custom else .55
     decimate.use_collapse_triangulate=True
+# Apply reduction before adding morph targets; exported morphs and skin must
+# have identical topology. Never apply the armature modifier or change rests.
+for obj in runtime_meshes:
+    bpy.context.view_layer.objects.active=obj
+    for modifier in list(obj.modifiers):
+        if modifier.type=='DECIMATE': bpy.ops.object.modifier_apply(modifier=modifier.name)
+face_shapes=add_face_shapes(custom)
 rig['identity_id']='custom_student_01'
 rig['source_body']='femalecustom.obj'
 rig['independent_rig']=True
@@ -229,7 +243,7 @@ for obj in [rig]+runtime_meshes: obj.select_set(True)
 bpy.context.view_layer.objects.active=rig
 bpy.ops.file.pack_all()
 bpy.ops.wm.save_as_mainfile(filepath=str(OUT/'dcc/heroine_editable.blend'))
-bpy.ops.export_scene.gltf(filepath=str(OUT/'heroine_skinned.glb'),export_format='GLB',use_selection=True,export_animations=False,export_skins=True,export_all_influences=False,export_morph=False,export_yup=True,export_apply=True)
+bpy.ops.export_scene.gltf(filepath=str(OUT/'heroine_skinned.glb'),export_format='GLB',use_selection=True,export_animations=False,export_skins=True,export_all_influences=False,export_morph=True,export_yup=True,export_apply=False)
 # Keep source tint factors in the portable GLB as well as the Godot material.
 # Blender's direct image link otherwise exports a white factor for tinted cloth.
 glb_path=OUT/'heroine_skinned.glb'
@@ -243,6 +257,8 @@ for material in gltf.get('materials',[]):
         factor[:3]=tint
     if material.get('name','').startswith(('OriginalStockings','OriginalEye')):
         material['alphaMode']='BLEND'
+    if material.get('name','').startswith('Irises'):
+        material.setdefault('pbrMetallicRoughness',{})['baseColorFactor']=[*iris_linear,1]
 json_bytes=json.dumps(gltf,separators=(',',':')).encode('utf-8')
 json_bytes+=b' '*((-len(json_bytes))%4)
 tail=glb_bytes[20+json_size:]
@@ -255,10 +271,12 @@ report={'identity_id':'custom_student_01','independent_rig':True,'existing_chara
 'hair':'fresh volumetric shell, layered fringe, side lobes and four-lobe ponytail; no old groom geometry or VRM parts',
 'makeup':'original face diffuse plus independent alpha makeup texture in Godot',
 'source_preset':profile['preset'],'var_materials':True,'stockings':True,'eye_overlays':4,
-'head_fit_revision':5,'cap_ear_polygons':0,'side_hair_coverage':'new volume design with ear openings and layered side locks',
+'head_fit_revision':6,'cap_ear_polygons':0,'side_hair_coverage':'new volume design with ear openings and layered side locks',
 'loose_hair':{'nape':8,'rear_sweep':hair_physics['static_lobes'],'crown':0,'tail':4},'hair_physics':hair_physics,
 'shape_profile':shape,'max_fit_displacement_m':max_fit_displacement,
-'limits':['automatic weighting requires manual deformation polish','hands rigid to wrist; no independent finger deformation or facial animation','spring hair uses approximate head/ear/neck/chest colliders, without strand self-collision or cloth simulation','runtime covered skin removed; complete weighted base retained in blend','source Nanako package metadata CC BY-NC-SA; clothing CC BY; see provenance']}
+'wardrobe_fit':wardrobe_fit,'appearance':profile['appearance'],
+'face_shapes':face_shapes,
+'limits':['automatic weighting requires manual deformation polish','hands rigid to wrist; facial shapes are an initial pass without voice-based lipsync','spring hair uses approximate head/ear/neck/chest colliders, without strand self-collision or cloth simulation','runtime covered skin removed; complete weighted base retained in blend','source Nanako package metadata CC BY-NC-SA; clothing CC BY; see provenance']}
 (OUT/'build_report.json').write_text(json.dumps(report,indent=2))
 (OUT/'material_profile.json').write_text(json.dumps(profile,indent=2,ensure_ascii=False),encoding='utf-8')
 print('CUSTOM_STUDENT_BUILT',json.dumps(report))

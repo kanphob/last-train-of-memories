@@ -1,6 +1,6 @@
 # Custom Student 01 — independent character
 
-This separate character uses the user's OBJ/MTL and matching local VaM assets. It is not assigned to Scene 03, the player or the classmate. It contains no old VRM body, skeleton or hair. Its detailed VN sprites are separate assets linked to this identity; the earlier heroine's portrait stays with her.
+This character uses the user's OBJ/MTL and matching local VaM assets. **Debug mode now casts her as the courtyard classmate and Scene 03 heroine**, with her own VN portrait set. Main mode retains the original VRM cast; the male player is unchanged in both modes. It contains no old VRM body, skeleton or hair. Its detailed VN sprites remain separate assets linked to this identity.
 
 ## Assets and source look
 
@@ -40,6 +40,10 @@ The new preset is now the active wardrobe/skin/makeup/material source, selected 
 VaM groom guides/settings are retained, while the current authored volume hairstyle and Godot spring chains remain in use. The preset is not a native GLB/rig or a direct port of VaM's strand/cloth/skin renderer.
 
 ## Run and rebuild
+
+F5 opens the two-mode menu. Select **Debug → Scene 03** for the full new-character plot, **Debug Courtyard** to approach her and press E, **Portrait Preview** for her 3-pose conversation, or **Character Lab** for the independent rig/motion review. The lab has a Back to menu button. Diagnostics, story replay and the experimental inventory are shown only in Debug. Host mode is sent before joiners instantiate the world, so all players share the same cast.
+
+The browser now includes this runtime character too. A project-authored export plugin creates compressed, remapped Web-only textures (face/makeup 1024, other color/alpha 768, normal/gloss/specular 512 maximum dimension). Original images, 2K native imports, GLB, animation clips and spring simulation are unchanged; VN PNGs stay full size. This is a smaller browser art profile, not a source-art rewrite. Mobile/touch performance is not validated.
 
 Open `scenes/characters/custom_student.tscn` and press **F6**. Keys **1–8** select idle, walk, run, talk, kneel, pickup, crouch and jump. Right-drag orbits; wheel zooms. **E** opens the new portrait/dialogue preview; NPC lines show the portrait, player/narration lines and choices use ordinary screen text. This local art preview does not add a gameplay NPC. F5 starts the existing game.
 
@@ -91,6 +95,12 @@ Restoration checks archive hashes and destination paths before writing, refuses 
 
 ## Remaining art work
 
-Weights are an automatic first pass; finite bone/skin tests do not prove every pose is intersection-free. Fingers remain rigid to wrists. Hair has the spring-chain physics described above; cloth physics, facial expressions, lipsync and prop/foot IK remain absent. The 43 saved full-preset morph settings are preserved as data, not reapplied over the already shaped OBJ. VaM built-in iris/lash textures and exact SSS/strand rendering are not fully converted. Runtime maps are capped at 2K; this is not a validated ten-character performance budget.
+Dialogue now uses four small native blend shapes (Talk, Smile, Curious, Concern), independently of the unchanged 25 skeletal clips. The runtime crossfades expressions using portrait-expression keys and softly opens/closes the current speaker's mouth during text reveal. It is procedural motion without voice/phoneme matching; VN portraits remain still sprites. Brow/lip shapes are an initial pass for manual art review.
+
+Current fit revision 6 uses warm **brown** irises (`appearance_profile.json`, `6b4028`), a closer smoothly curved fringe and a continuous woven blouse front with an opaque inner lining. It removes the under-bust garment contour without changing the body profile or enlarging anatomy. The custom definition uses a 10 mm arm-clearance margin / 0.80 torso envelope; other character definitions retain their settings. Offline build scripts reproduce these changes; existing humanoid rest bones and all 25 authored clips remain compatible. The separate VN sprites already use brown eyes and are unchanged.
+
+Before-fit files are retained locally with hashes. Close Godot, run `./tools/restore_student_fit.ps1 -VerifyOnly`, then omit `-VerifyOnly` to restore the nine scoped source/runtime files. Reimport/restart afterward. Unknown later edits cause a refusal; new unreferenced helper/profile files are retained. This backup is local and is not included in Git or Pages.
+
+Weights are an automatic first pass; finite bone/skin tests do not prove every pose is intersection-free. Fingers remain rigid to wrists. Hair has the spring-chain physics described above; cloth physics, voice-based lipsync and prop/foot IK remain absent; the basic procedural facial shapes above are available. The 43 saved full-preset morph settings are preserved as data, not reapplied over the already shaped OBJ. VaM built-in iris/lash textures and exact SSS/strand rendering are not fully converted. Runtime maps are capped at 2K; this is not a validated ten-character performance budget.
 
 Package metadata declares Nanako textures/groom **CC BY-NC-SA**, and imported wardrobe/eye packages **CC BY**. Exact attribution is in the provenance manifest. Commercial distribution clearance is not claimed. No paid assets or new dependencies were installed.

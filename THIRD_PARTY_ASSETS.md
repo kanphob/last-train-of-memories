@@ -15,7 +15,7 @@ The independent custom character uses owner-supplied OBJ geometry, a newly autho
 - paledriver: eye reflection/shadow — **CC BY**, <https://www.patreon.com/paledriver>.
 - maru01: source school skirt set — **CC BY**.
 
-These license labels are retained as declared by the supplied packages; specific versions/legal terms must be checked before a separate commercial release. Raw VAR archives, source VAB/VAJ files and original OBJ/DCC source archives remain local. The custom runtime model uses Git LFS, and is excluded from the small main-game web export. Generated VN sprites are separate PNGs; exact prompts and user references are recorded beside the sprites.
+These license labels are retained as declared by the supplied packages; specific versions/legal terms must be checked before a separate commercial release. Raw VAR archives, source VAB/VAJ files and original OBJ/DCC source archives remain local. The custom runtime model uses Git LFS and ships in the Web Debug mode with reduced 3D texture resolution; Main retains the original cast. Generated VN sprites are separate PNGs; exact prompts and user references are recorded beside the sprites.
 
 ## Animation and environment sources
 
