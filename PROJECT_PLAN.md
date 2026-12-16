@@ -1,5 +1,9 @@
 # Project plan
 
+## Current blouse and groom polish — 2026-12-16
+
+Mengmeng's original short-sleeved blouse has a small bounded lift on its lower front surface and a slightly rounder chest fit. The source mesh/UVs and covered garment layers remain; no new front panel is introduced. Nanako's fringe is preserved while side, ponytail and nape source-guide layers are fuller, closing the visible rear split. Both named models and Godot wrappers were rebuilt. Character Lab, rig, hair-motion, Main/Debug mode and Web art tests passed locally. The browser pack remains below its existing size gate. Extreme poses and hair/cloth collisions still need manual art review; no push/deployment was performed.
+
 ## Current art fit and face priority — 2026-12-16
 
 Mengmeng's school outfit/body and hips have a narrower, continuous fit; the waist seam is closed with a body-derived white shirt layer. Her converted pink groom has denser, finer locks with the same spring-chain motion. Nanako retains her established look with subtle strand shading. Both have the source preset's two covered undergarment meshes. All four active character definitions now relax hanging upper arms inward within the existing torso clearance check; animation clips and networking remain unchanged. Windows uses source 4K lossless face base/makeup for both named characters. The browser profile uses 2K face base/makeup, smaller secondary facial/wardrobe maps, active-map filtering and one shared copy of identical underlayer textures. The Web pack remains below the existing 100 MiB gate. Hair/cloth weighting still needs artist polish; no ten-character art performance claim is made.

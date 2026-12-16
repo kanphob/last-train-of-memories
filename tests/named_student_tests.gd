@@ -80,6 +80,7 @@ func _run() -> void:
 		if index == 3:
 			_check(actor.model.find_child("OriginalChoker", true, false) != null and report["eye_overlays"] == 2 and exposed_arm_vertices > 100, "mengmeng_appearance_outfit_and_exposed_forearms")
 			_check(float(report["wardrobe_fit"]["waist_overlap_m"]) > .015, "mengmeng_original_blouse_hem_reaches_waistband")
+			_check(float(report["wardrobe_fit"]["max_front_displacement_m"]) > .01 and float(report["wardrobe_fit"]["max_front_displacement_m"]) < .025 and not report["wardrobe_fit"]["body_changed"], "mengmeng_original_blouse_front_lift_is_bounded")
 			_check(int(report["hair_physics"]["static_lobes"]) > 80 and int(report["hair_physics"]["moving_strands"]) > 650, "mengmeng_dense_guides_keep_spring_motion")
 		lab.playback.rest()
 		lab.yaw = 0.0; lab.distance = 3.6
@@ -88,6 +89,9 @@ func _run() -> void:
 		await _capture(lab, name+"_face")
 		lab.yaw = 1.25; lab.distance = 2.0
 		await _capture(lab, name+"_profile")
+		if index == 2:
+			lab.yaw = PI; lab.distance = 2.0
+			await _capture(lab, "nanako_rear")
 		lab.search.text = "Female Walk"
 		lab.search.text_changed.emit(lab.search.text)
 		lab.motions.item_selected.emit(0)

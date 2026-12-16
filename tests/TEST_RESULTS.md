@@ -1,5 +1,19 @@
 # Phase 1 test results
 
+## Mengmeng blouse lift and Nanako hair repair — 2026-12-16
+
+Rebuilt both named models with the original local OBJ/VAR inputs using Blender 5.3.1, then reimported and regenerated their Godot 4.8 wrappers. Mengmeng's original blouse has a bounded 18.29 mm maximum front-surface displacement across 4,276 vertices; no additional front panel or body mesh replacement. Her chest depth scale changed from 0.81 to 0.86. Nanako retains the source fringe and 11 spring chains, with 726 fixed and 735 moving source-derived hair strands. New interpolated nape locks fill the central gap visible in the rear capture. A scoped pre-change rollback is in ignored `.rollback/nanako_groom_mengmeng_blouse_20261216/`.
+
+| Local check | Result |
+| --- | --- |
+| Named students and new front/profile/rear captures | **33 rendered / 24 headless passes**, zero failures (`hair-blouse-named.log`, `hair-blouse-named-headless.log`) |
+| Character Lab model switching/playback | **32 passes**, zero failures (`hair-blouse-lab.log`) |
+| Nanako rig, source materials, all 31 authored clips and rendered actions | **56 rendered / 35 headless passes**, zero failures (`hair-blouse-rigged-rendered.log`, `hair-blouse-rigged.log`) |
+| Hair motion and Main/Debug mode regressions | **24 + 25 passes**, zero failures (`hair-blouse-hair-motion.log`, `hair-blouse-modes.log`) |
+| Local Web export and texture dimensions | **92,317,084-byte PCK**, under the unchanged 100 MiB gate; **6 Web art checks passed** (`hair-blouse-web-export.log`, `hair-blouse-web-art.log`) |
+
+Native front/profile/rear and idle/run images were inspected after the final build. The rear nape split is closed in the tested rest pose, and the ponytail/side layers are fuller while Nanako's fringe remains. Mengmeng's blouse front sits higher in the tested rest/profile view. Hair cards and automatic cloth weights may still intersect in unsampled extreme animation poses. No ten-player performance or WAN test was run; source changes do not alter networking. No Git push or Pages deployment was performed.
+
 ## Underlayer fit, hair detail and face-priority art — 2026-12-16
 
 Both named students now bind the two enabled YameteOuji undergarment VAB meshes beneath their school outfits. Mengmeng's source body/hip and short-sleeved blouse are fitted together, with a white body-derived waist surface closing the visible hem opening. Her pink groom uses 284 short fixed crown locks and 914 finer moving strands on the existing 11 spring chains. Nanako keeps her groom shape with subtle strand shading. All four active avatars now relax hanging arms inward within the existing bounded torso envelope. No network state or authored animation resources were changed.

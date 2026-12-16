@@ -61,7 +61,8 @@ func _run() -> void:
 				for role: String in ["base", "normal", "specular", "gloss", "alpha", "makeup"]:
 					if material.get_shader_parameter("use_" + role + "_texture") == true:
 						var texture := material.get_shader_parameter(role + "_texture") as Texture2D
-						if texture == null or texture.get_width() > 2048 or texture.get_height() > 2048:
+						var limit := 4096 if texture != null and (texture.resource_path.ends_with("/face_base.png") or texture.resource_path.ends_with("/face_makeup.png")) else 2048
+						if texture == null or texture.get_width() > limit or texture.get_height() > limit:
 							oversized += 1
 						pbr_maps += 1
 				if material.get_shader_parameter("use_normal_texture") == true:
@@ -83,7 +84,7 @@ func _run() -> void:
 					invalid += 1
 	_check(vertices > 15000 and invalid == 0, "all_exported_vertices_have_valid_normalized_skin")
 	_check(brown_irises > 0, "custom_student_has_brown_irises")
-	_check(originals.size() == 9 and originals.has("OriginalStockings") and eye_layers.size() == 4, "nine_original_var_clothing_and_eye_meshes")
+	_check(originals.size() == 11 and originals.has("OriginalStockings") and originals.has("OriginalBra") and originals.has("OriginalUnderwear") and eye_layers.size() == 4, "source_clothing_underlayers_and_eye_meshes")
 	var blouse := view.model.find_child("OriginalBlouse", true, false) as MeshInstance3D
 	var no_front_overlay := blouse != null
 	for surface in range(blouse.mesh.get_surface_count()):
@@ -102,7 +103,7 @@ func _run() -> void:
 		else:
 			eye_materials_ok = eye_materials_ok and material.get_shader_parameter("use_alpha_texture") == true
 	_check(eye_materials_ok, "combined_eye_materials_use_shadow_masks_and_thin_reflection")
-	_check(normal_materials.size() >= 10 and pbr_maps >= 35 and oversized == 0, "source_pbr_maps_bound_with_two_k_runtime_budget")
+	_check(normal_materials.size() >= 10 and pbr_maps >= 35 and oversized == 0, "source_pbr_maps_bound_with_face_priority_budget")
 	var source_config: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://assets/characters/custom_student/source_preset.json"))
 	_check(view.model.get_meta("source_preset", "") == source_config["preset_path"], "configured_full_preset_is_active_source")
 	var receipts: Dictionary = JSON.parse_string(FileAccess.get_file_as_string("res://assets/characters/custom_student/vam_source/manifest.json"))

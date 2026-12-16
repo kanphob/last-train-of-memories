@@ -66,7 +66,7 @@
   "runtime_meshes": {
     "StudentBody": {
       "source_vertices": 14870,
-      "source_triangles": 26328
+      "source_triangles": 26329
     },
     "NewGuideHair": {
       "source_vertices": 9344,
@@ -97,8 +97,8 @@
       "source_triangles": 1824
     },
     "OriginalBlouse": {
-      "source_vertices": 6950,
-      "source_triangles": 13419
+      "source_vertices": 6952,
+      "source_triangles": 13420
     },
     "OriginalSkirt": {
       "source_vertices": 4896,
@@ -258,7 +258,8 @@
     "description": "Fit the supplied body beneath its school outfit, with a narrower hip and natural shoulder width.",
     "width_scale": 0.95,
     "depth_scale": 0.94,
-    "chest_depth_scale": 0.81,
+    "chest_depth_scale": 0.86,
+    "blouse_front_lift_m": 0.018,
     "body_inner_width_scale": 0.96,
     "body_inner_depth_scale": 0.94,
     "hip_width_scale": 0.92,
@@ -276,14 +277,14 @@
     "depth_center_m": 0.005,
     "tuck_blouse": true
   },
-  "max_fit_displacement_m": 0.04081281058393207,
+  "max_fit_displacement_m": 0.034672083010299094,
   "wardrobe_fit": {
-    "front_vertices_fitted": 0,
-    "max_front_displacement_m": 0.0,
+    "front_vertices_fitted": 4276,
+    "max_front_displacement_m": 0.018289275546067973,
     "body_changed": false,
     "opaque_lining_faces": 0,
-    "fit": "source blouse with welded seams; no added front panel",
-    "hem_extension_m": 0.08150319576263428,
+    "fit": "source blouse with a bounded front-drape lift and welded seams; no added front panel",
+    "hem_extension_m": 0.08449904441833496,
     "waist_overlap_m": 0.04499995708465576
   },
   "appearance": {

@@ -180,7 +180,8 @@ for item in original_clothes:
     for polygon,(_,face_uv),(mat,face) in zip(mesh.polygons,data['uv_faces'],data['faces']):
         polygon.material_index=mat; polygon.use_smooth=True
         for loop,index in zip(polygon.loop_indices,face_uv): uv.data[loop].uv=data['uvs'][index]
-    if item['label']=='OriginalBlouse': wardrobe_fit=fit_blouse(mesh)
+    if item['label']=='OriginalBlouse':
+        wardrobe_fit=fit_blouse(mesh, shape.get('blouse_front_lift_m', 0.0))
     vertex_groups={b.name:obj.vertex_groups.new(name=b.name) for b in rig.data.bones}
     for vertex in mesh.vertices:
         point,_,index,_=body_bvh.find_nearest(vertex.co)

@@ -115,18 +115,18 @@ def _classify_nanako(guides, feet, transform_fn):
         'Nape-1': [], 'Nape1': [],
     }
     moving_items = []
+    nape_paths = []
     for g in guides:
         sid = g['source_id']
         raw = g['strands']
         if 'Lateral horsetail' in sid:
-            for s in raw[::2]:
+            for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
                 if pts is None:
                     continue
-                # Skip strands whose body crosses right over the ear pinna.
-                if any(abs(p.x) > 0.072 and _ear_distance(p) < 0.0 for p in pts[1:]):
-                    continue
-                static_strands.append((_resample(pts, 9), 0.0056))
+                # Bend source strands around the ear instead of dropping an
+                # entire lock and leaving a visible hole behind the temple.
+                static_strands.append((_resample(_deflect_ear(pts), 12), 0.0052))
         elif 'Bangs_029' in sid or 'Bangs_030' in sid:
             for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
@@ -144,15 +144,35 @@ def _classify_nanako(guides, feet, transform_fn):
                 pts = _deflect_ear(pts)
                 cid = 'Side1' if pts[0].x >= 0 else 'Side-1'
                 groups[cid].append(pts)
-                moving_items.append((_resample(pts, 10), 0.0046, cid))
+                moving_items.append((_resample(pts, 12), 0.0060, cid))
+                side = 1.0 if pts[0].x >= 0 else -1.0
+                layered = [p + Vector((side * 0.004 * i / max(1, len(pts) - 1),
+                                       0.002 * i / max(1, len(pts) - 1), 0.0))
+                           for i, p in enumerate(pts)]
+                moving_items.append((_resample(layered, 12), 0.0046, cid))
         elif 'Excess hair' in sid:
             for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
                 if pts is None:
                     continue
+                tip = pts[-1]
+                edge = 1.52 + 0.022 * min(1.0, abs(tip.x) / 0.078)
+                if tip.z > edge:
+                    end = Vector((tip.x + (tip.x - pts[0].x) * 0.18,
+                                  max(tip.y, 0.07) + 0.008, edge))
+                    pts = pts + [tip.lerp(end, t) for t in (0.33, 0.66, 1.0)]
                 cid = 'Nape1' if pts[0].x >= 0 else 'Nape-1'
                 groups[cid].append(pts)
-                moving_items.append((_resample(pts, 9), 0.0042, cid))
+                source_path = _resample(pts, 16)
+                nape_paths.append(source_path)
+                moving_items.append((source_path, 0.0054, cid))
+                # Keep layered depth around the longer source-derived bob.
+                for side in (-1.0, 1.0):
+                    layered = [p + Vector((side * 0.003 * (i / max(1, len(pts) - 1)),
+                                           0.002 * (i / max(1, len(pts) - 1)),
+                                           -0.004 * (i / max(1, len(pts) - 1)) ** 2))
+                               for i, p in enumerate(pts)]
+                    moving_items.append((_resample(layered, 16), 0.0045, cid))
         elif 'MW_02' in sid:
             for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
@@ -164,13 +184,30 @@ def _classify_nanako(guides, feet, transform_fn):
                 bucket = int(((ang + math.pi) / math.tau) * 4.0) % 4
                 cid = f'Tail{bucket}'
                 groups[cid].append(pts)
-                moving_items.append((_resample(pts, 12), 0.0072, cid))
+                moving_items.append((_resample(pts, 15), 0.0080, cid))
+                for side in (-1.0, 1.0):
+                    layered = [p + Vector((side * 0.014 * i / max(1, len(pts) - 1),
+                                           0.002 * i / max(1, len(pts) - 1), 0.0))
+                               for i, p in enumerate(pts)]
+                    moving_items.append((_resample(layered, 15), 0.0055, cid))
         else:
-            for s in raw[::2]:
+            for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
                 if pts is None:
                     continue
-                static_strands.append((_resample(pts, 9), 0.0050))
+                static_strands.append((_resample(_deflect_ear(pts), 12), 0.0046))
+    # Interpolate only between real source nape paths where their tips leave a
+    # visible gap. This closes the central rear split without a new hair cap.
+    nape_paths.sort(key=lambda path: path[-1].x)
+    for left, right in zip(nape_paths, nape_paths[1:]):
+        gap = right[-1].x - left[-1].x
+        count = max(0, min(4, math.ceil(gap / 0.006) - 1))
+        for step in range(1, count + 1):
+            fraction = step / (count + 1)
+            joined = [a.lerp(b, fraction) for a, b in zip(left, right)]
+            cid = 'Nape1' if joined[0].x >= 0 else 'Nape-1'
+            groups[cid].append(joined)
+            moving_items.append((joined, 0.0048, cid))
     return static_strands, moving_items, groups
 
 

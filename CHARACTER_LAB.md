@@ -23,7 +23,7 @@ Both models have fresh 97-joint rigs (54 humanoid mappings plus spring-hair join
 
 Quality priority: Windows loads each named character's original 4096px face base and makeup maps losslessly; other native maps retain the 2K VRAM-compressed profile. Web uses 2048px face base/makeup, 768px face normal and smaller secondary maps. Hair is geometry and shader based, not a reduced hair texture; Mengmeng's denser converted guides are the active groom. VN portraits remain separate full-size images.
 
-Mengmeng's converted pink guides now keep 284 short static crown locks plus 914 moving strands, finer ribbon cross sections and strand-level shading. Nanako shares the subtle strand shader detail. Both keep their existing local spring chains. All four gameplay character definitions use bounded inward relaxation for hanging upper arms and the existing clearance envelope for collision avoidance; raised poses retain their authored motion. This is visual pose correction, not mesh-level cloth collision.
+Mengmeng's converted pink guides keep 284 short static crown locks plus 914 moving strands, finer ribbon cross sections and strand-level shading. Her original blouse surface has a bounded 18 mm lower-front lift and slightly rounder chest fit; it keeps the source topology/UVs and adds no overlay panel. Nanako keeps her fringe but now uses all valid source crown guides, fuller side/tail layers, and source-interpolated nape locks to close the rear gap. The latest build has 726 fixed and 735 moving Nanako strands on the existing local spring chains. All four gameplay character definitions use bounded inward relaxation for hanging upper arms and the existing clearance envelope for collision avoidance; raised poses retain their authored motion. This is visual pose correction, not mesh-level cloth collision.
 
 ## Rebuild and checks
 
@@ -32,9 +32,10 @@ From the repository root with the original OBJ inputs and local VaM dependencies
 Keep `YameteOuji.Under_BraPanty_SetA01_P.2.var` in the ignored `assets/library/var/source/` folder for offline rebuilding. The committed `.scn` files do not need VaM or this source archive at runtime.
 
 ```powershell
+# Rebuild Nanako from the original OBJ export and selected source preset.
+& 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe' --background --python-exit-code 1 --python tools/build_custom_student.py -- --source-root assets/characters/scene03_custom --output assets/characters/custom_student --identity custom_student_01 --raw-obj --asset-name nanako
 # Rebuild Mengmeng from her copied four OBJ/MTL inputs and configured appearance.
 & 'C:/Program Files/Blender Foundation/Blender 5.3/blender.exe' --background --python-exit-code 1 --python tools/build_custom_student.py -- --source-root assets/characters/imported_student_02 --output assets/characters/imported_student_02 --identity custom_student_02 --raw-obj --asset-name mengmeng
-# Default builder output/source remain Nanako; see her source_preset.json.
 godot --headless --editor --path . --import
 ./tools/configure_student_textures.ps1 -TargetDir assets/characters/imported_student_02
 godot --headless --editor --path . --import
@@ -48,4 +49,4 @@ godot --path . --script tests/named_student_tests.gd
 
 Limits: automatic skin/skirt weights and ribbon hair need artist polish. Approximate local spring collisions are not VaM physics, cloth simulation or strand self-collision. OBJ bodies already contain their exported shape; arbitrary VaM VMB morph stacks, saved pose, plugins and render effects are not replayed. Built-in VaM iris patterns are approximated with the configured color. Paired animations preview a single actor, without props, partner alignment or gameplay mechanics; the Lab explicitly labels them. The custom models' fingers currently follow the wrist. Finite-pose archive tests do not establish perfect foot/contact/cloth quality for every take. Portraits remain separate assets; no portrait from another identity is assigned to Mengmeng.
 
-A scoped pre-fit snapshot is under `.rollback/mengmeng_hair_fit_20261216/`; the earlier pre-integration snapshot is under `.rollback/var_character_integration_20261216/`. Restore matching GLB, SCN, profile and builder code together, then reimport. Earlier fit/fall snapshots remain unchanged and predate the named file mapping. No push/deployment is part of this work.
+A scoped pre-change snapshot for the current hair/blouse pass is under `.rollback/nanako_groom_mengmeng_blouse_20261216/`; the prior fit snapshot is under `.rollback/mengmeng_hair_fit_20261216/`. Restore matching GLB, SCN, profile and builder code together, then reimport. Earlier fit/fall snapshots remain unchanged and predate the named file mapping. No push/deployment is part of this work.
