@@ -146,6 +146,7 @@ func _install_arm_clearance() -> void:
 	correction.margin = definition.arm_clearance_margin
 	correction.arm_radius = definition.arm_radius
 	correction.width_ratio = definition.torso_width_ratio
+	correction.relax_degrees = definition.arm_relax_degrees
 	skeletons[0].add_child(correction)
 
 func _find_animator(node: Node) -> AnimationPlayer:

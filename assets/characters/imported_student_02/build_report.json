@@ -65,20 +65,28 @@
   "hair_guides_rebuilt": 4,
   "runtime_meshes": {
     "StudentBody": {
-      "source_vertices": 14873,
-      "source_triangles": 26335
+      "source_vertices": 14870,
+      "source_triangles": 26328
     },
     "NewGuideHair": {
-      "source_vertices": 833,
-      "source_triangles": 1316
+      "source_vertices": 9344,
+      "source_triangles": 11540
     },
     "NewLooseHair": {
-      "source_vertices": 20769,
-      "source_triangles": 25144
+      "source_vertices": 40629,
+      "source_triangles": 50516
     },
     "OriginalShoes": {
       "source_vertices": 3276,
       "source_triangles": 6052
+    },
+    "OriginalBra": {
+      "source_vertices": 3314,
+      "source_triangles": 6124
+    },
+    "OriginalUnderwear": {
+      "source_vertices": 1583,
+      "source_triangles": 2858
     },
     "OriginalChoker": {
       "source_vertices": 96,
@@ -122,7 +130,7 @@
   "side_hair_coverage": "VaM VAB scalp, bangs, side locks and tail guides",
   "loose_hair": {
     "nape": 8,
-    "rear_sweep": 3,
+    "rear_sweep": 284,
     "crown": 0,
     "tail": 4
   },
@@ -238,8 +246,8 @@
         "kind": "nape"
       }
     ],
-    "static_lobes": 3,
-    "moving_strands": 637,
+    "static_lobes": 284,
+    "moving_strands": 914,
     "primary_hair_id": "Dnaddr:Bangs_0141",
     "design": "converted VaM VAB hair guides with fitted SpringHair chains",
     "forehead_clearance_m": 0.008,
@@ -247,9 +255,14 @@
   },
   "shape_profile": {
     "id": "mengmeng_original_01",
-    "description": "Preserve Mengmeng's original OBJ proportions with matching school uniform.",
-    "width_scale": 1.0,
-    "depth_scale": 1.0,
+    "description": "Fit the supplied body beneath its school outfit, with a narrower hip and natural shoulder width.",
+    "width_scale": 0.95,
+    "depth_scale": 0.94,
+    "chest_depth_scale": 0.81,
+    "body_inner_width_scale": 0.96,
+    "body_inner_depth_scale": 0.94,
+    "hip_width_scale": 0.92,
+    "hip_depth_scale": 0.96,
     "full_region_half_width_m": 0.2,
     "unchanged_arm_start_m": 0.34,
     "lower_fade_m": [
@@ -263,7 +276,7 @@
     "depth_center_m": 0.005,
     "tuck_blouse": true
   },
-  "max_fit_displacement_m": 0.0,
+  "max_fit_displacement_m": 0.04081281058393207,
   "wardrobe_fit": {
     "front_vertices_fitted": 0,
     "max_front_displacement_m": 0.0,

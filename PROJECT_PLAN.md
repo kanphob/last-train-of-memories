@@ -1,5 +1,9 @@
 # Project plan
 
+## Current art fit and face priority — 2026-12-16
+
+Mengmeng's school outfit/body and hips have a narrower, continuous fit; the waist seam is closed with a body-derived white shirt layer. Her converted pink groom has denser, finer locks with the same spring-chain motion. Nanako retains her established look with subtle strand shading. Both have the source preset's two covered undergarment meshes. All four active character definitions now relax hanging upper arms inward within the existing torso clearance check; animation clips and networking remain unchanged. Windows uses source 4K lossless face base/makeup for both named characters. The browser profile uses 2K face base/makeup, smaller secondary facial/wardrobe maps, active-map filtering and one shared copy of identical underlayer textures. The Web pack remains below the existing 100 MiB gate. Hair/cloth weighting still needs artist polish; no ten-character art performance claim is made.
+
 ## Current authorized follow-up — Character Lab and named VAR characters
 
 Implemented a four-character local Lab with all 150 archived FBX takes plus each model's 36 game-ready entries, search/categories, timeline/frame steps, reverse/speed/loop, expressions, orbit/zoom and hair review. The new OBJ body is a separate rig. Nanako now uses the explicitly selected Nanako VAR; Mengmeng uses the supplied appearance and Mengmeng VAR with matching visible school clothes. Named definitions/wrappers preserve stable IDs and Debug's existing casting. Main/ENet authority, story logic and production cast remain unchanged. See [Character Lab](CHARACTER_LAB.md) and [executed checks](tests/TEST_RESULTS.md). Manual deformation/strand polish and a dedicated Mengmeng story/portrait remain content work.

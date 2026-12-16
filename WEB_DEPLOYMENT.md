@@ -1,12 +1,14 @@
 # Browser build and GitHub Pages
 
-## Current local Character Lab build — 2026-12-16
+## Current local Character Lab and face-priority build — 2026-12-16
 
 Main/Debug includes the four-character Lab, all 150 compact archived takes, Nanako's selected VAR look and Mengmeng's separate supplied appearance. Debug Courtyard contains Nanako plus a labelled, idle Mengmeng art showcase. Character definitions and compressed native scenes have named filenames; raw GLB/legacy wrapper duplicates and VAR/DCC inputs are excluded. The old wrappers are retained locally for rollback context.
 
-Final local payload: **100,912,272 bytes PCK (96.24 MiB)** and **32,012,415 bytes WASM** before HTTP compression. The existing Web-only texture compiler now handles both custom characters: Nanako retains 768px color/512px detail limits; Mengmeng uses 512px color/384px detail, while face base/makeup remain up to 1024px for both. Native imports retain the 2K budget and source images are unchanged. The 100 MiB guard remains enabled. Source OBJ/MTL, VAR/VAB, Blender files and source FBX are not required by the exported game.
+Final local payload: **91,313,372 bytes PCK (87.08 MiB)** and **32,012,415 bytes WASM** before HTTP compression. The Web texture compiler gives both named students **2048px face base/makeup**, **768px face normals**, **384px face specular/gloss and mouth/tongue**, **384px other color maps** and **256px other detail maps**. Underlayer maps remain 384/256px because they sit beneath opaque clothes. It skips unused old source maps and omits Mengmeng's duplicate underlayer copies; her packed materials use the identical Nanako source images. Windows imports the original **4096px face base/makeup losslessly** and other maps at 2K. Source images are unchanged. The 100 MiB guard remains enabled. Source OBJ/MTL, VAR/VAB, Blender files and source FBX are not required by the exported game.
 
 Windows/native, localhost three-process ENet and browser smoke checks are recorded in `tests/TEST_RESULTS.md`. This is a local build/checkpoint; it has not been pushed or deployed to Pages. Browser play remains solo; native ENet remains the co-op transport. Rebuilds and source limitations are in [Character Lab](CHARACTER_LAB.md).
+
+`tests/web_character_art_tests.gd` checks the actual compiled ImageTexture resources after export; the Pages workflow runs it after the unchanged pack-size gate. The workflow update has not yet run on GitHub because this checkpoint is local.
 
 
 Current Main/Debug, custom-student and facial update is verified locally but **not yet published**. The pending upload was cancelled at the user's request to accumulate larger progress before pushing. The public site still runs commit `989f9bb`; test the current local export at <http://127.0.0.1:8765/> while the local server is running.

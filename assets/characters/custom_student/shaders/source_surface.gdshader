@@ -20,6 +20,7 @@ uniform bool use_hair_colors = false;
 uniform vec4 hair_root : source_color = vec4(0.008, 0.008, 0.01, 1.0);
 uniform vec4 hair_tip : source_color = vec4(0.03, 0.03, 0.035, 1.0);
 uniform float hair_rolloff = 1.0;
+uniform float hair_fiber_detail : hint_range(0.0, 1.0) = 0.0;
 
 void fragment() {
 	vec4 base = base_color;
@@ -29,6 +30,12 @@ void fragment() {
 		float t = clamp(UV.y, 0.0, 1.0);
 		float blend = hair_rolloff > 1.01 ? (1.0 - pow(1.0 - t, hair_rolloff)) : smoothstep(0.0, 1.0, t);
 		ALBEDO = mix(hair_root.rgb, hair_tip.rgb, blend);
+		if (hair_fiber_detail > 0.0) {
+			float ridge = pow(max(0.0, 1.0 - abs(UV.x - 0.5) * 2.0), 1.4);
+			float fibers = 0.5 + 0.5 * sin(UV.x * 24.0 + UV.y * 3.2 + UV2.x * 15.0);
+			float strand = mix(0.89, 1.07, UV2.x);
+			ALBEDO *= mix(1.0, (0.90 + ridge * 0.12 + fibers * 0.045) * strand, hair_fiber_detail);
+		}
 	}
 	if (use_makeup_texture) {
 		vec4 makeup = texture(makeup_texture, UV);

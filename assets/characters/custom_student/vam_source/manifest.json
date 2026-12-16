@@ -7,6 +7,11 @@
       "license": "CC BY-NC-SA",
       "promotional_link": ""
     },
+    "YameteOuji.Under_BraPanty_SetA01_P.2": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://yameteouji.wixsite.com/store"
+    },
     "YameteOuji.Under_PantyhoseWaistReinforced.1": {
       "creator": "YameteOuji",
       "license": "CC BY",
@@ -145,6 +150,97 @@
       "role": "iris normal"
     },
     {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/Under_BraLowA.vab",
+      "file": "vam_source\\OriginalBra.vab",
+      "sha256": "30f7262acb9654d7e8ac0cc0b8b4a050b498354948f479c69ccf81b4277fc090",
+      "role": "OriginalBra"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/Under_BraLowA.vaj",
+      "file": "vam_source\\OriginalBra.vaj",
+      "sha256": "c1e893866e1d76f6adbea1ade52cb3236f72feb5258b12011f52b451d3245243",
+      "role": "OriginalBra"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/YameteOuji_Under_BraLowA_Whi_tex_diffuse.png",
+      "file": "textures\\OriginalBra_Base_diffuse.png",
+      "sha256": "1d547c1feafd2c3f8a9f6ea55f2b4b39644f263e48d86604f7fe652d7116daf1",
+      "role": "OriginalBra diffuse"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/YameteOuji_Under_BraLowA_tex_normal.png",
+      "file": "textures\\OriginalBra_Base_normal.png",
+      "sha256": "1159f91c9f2091e0d212b56deb3316ad031bdcce8030f8e2e87cde425b73e1ca",
+      "role": "OriginalBra normal"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/YameteOuji_Under_BraLowA_tex_specular.png",
+      "file": "textures\\OriginalBra_Base_specular.png",
+      "sha256": "e1768c929c2589893d8cb382a184c4a8f44b51e0d74ff8bccc9c9c750a3cc0a7",
+      "role": "OriginalBra specular"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/YameteOuji_Under_BraLowA_tex_gloss.png",
+      "file": "textures\\OriginalBra_Base_gloss.png",
+      "sha256": "7452e57ee9844b9a49c16b74b66ced932d046133a9c3cb4c50d9bdefb95c660c",
+      "role": "OriginalBra gloss"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_BraLowA/YameteOuji_Under_BraLowA_tex_alpha.png",
+      "file": "textures\\OriginalBra_Base_alpha.png",
+      "sha256": "7df9f35951056104526dac8ee06b50dcb0295f287b7ff9759e858e97f2236306",
+      "role": "OriginalBra alpha"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/Under_PantyA.vab",
+      "file": "vam_source\\OriginalUnderwear.vab",
+      "sha256": "dee6277b4905bb8f5c10f90239ba3ddf371c92aa0068776e4d187db9b6255c99",
+      "role": "OriginalUnderwear"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/Under_PantyA.vaj",
+      "file": "vam_source\\OriginalUnderwear.vaj",
+      "sha256": "139586f9151433e00a91d13d3527213cfcd41d7b5c4cad3361c6623872f5a7a5",
+      "role": "OriginalUnderwear"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/YameteOuji_Under_PantyA_tex_diffuse_Whi.png",
+      "file": "textures\\OriginalUnderwear_Base_diffuse.png",
+      "sha256": "198970b76f1cdc232b122da6102f33278d2441505b5339a6a36b0f82978ea981",
+      "role": "OriginalUnderwear diffuse"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/YameteOuji_Under_PantyA_tex_normal.png",
+      "file": "textures\\OriginalUnderwear_Base_normal.png",
+      "sha256": "bf8b0214b52c8515e5f1b4b08a13fcd2b6d0176596d76b5dda10c3669619a94d",
+      "role": "OriginalUnderwear normal"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/YameteOuji_Under_PantyA_tex_specular.png",
+      "file": "textures\\OriginalUnderwear_Base_specular.png",
+      "sha256": "8847a969eadf0b4ce02315eaa5e569be5ae97277be3ee9591381f3ef762a7e04",
+      "role": "OriginalUnderwear specular"
+    },
+    {
+      "package": "YameteOuji.Under_BraPanty_SetA01_P.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyA/YameteOuji_Under_PantyA_tex_alpha.png",
+      "file": "textures\\OriginalUnderwear_Base_alpha.png",
+      "sha256": "f62940c7aedfac3b6b5243958bd166901fef36a5a3fc9aa687a520fdabc6dc08",
+      "role": "OriginalUnderwear alpha"
+    },
+    {
       "package": "YameteOuji.Under_PantyhoseWaistReinforced.1",
       "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/Under_PantyhoseWaistReinforced.vab",
       "file": "vam_source\\OriginalStockings.vab",
@@ -178,13 +274,6 @@
       "file": "textures\\OriginalStockings_Pantyhose_mat.002_specular.png",
       "sha256": "24ff4e58f75dca6551a06a3707cd02dbcb1e0536318ea9c36f27081f01002e4d",
       "role": "OriginalStockings specular"
-    },
-    {
-      "package": "YameteOuji.Under_PantyhoseWaistReinforced.1",
-      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaist_tex_roughness.png",
-      "file": "textures\\OriginalStockings_Pantyhose_mat.002_gloss.png",
-      "sha256": "24ff4e58f75dca6551a06a3707cd02dbcb1e0536318ea9c36f27081f01002e4d",
-      "role": "OriginalStockings gloss"
     },
     {
       "package": "YameteOuji.Under_PantyhoseWaistReinforced.1",
@@ -241,34 +330,6 @@
       "file": "textures\\OriginalShoes_LoaferBase_alpha.png",
       "sha256": "0826fc3a72b64abedfd2148dc1faeaa914514b0f360cf4bdaecccbe3cd5bb8f4",
       "role": "OriginalShoes alpha"
-    },
-    {
-      "package": "YameteOuji.Shoes_LoaferA10.2",
-      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/YmO_Shoes_LoaferA10_tex_diffuse_bro.png",
-      "file": "textures\\OriginalShoes_LoaferSole_diffuse.png",
-      "sha256": "c1c81b6f492cfc09ed1bb935102f42caea866430bb6946c5762b2cfac928d050",
-      "role": "OriginalShoes diffuse"
-    },
-    {
-      "package": "YameteOuji.Shoes_LoaferA10.2",
-      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/YmO_Shoes_LoaferA10_tex_normal.png",
-      "file": "textures\\OriginalShoes_LoaferSole_normal.png",
-      "sha256": "2317b84ad3fb7f01dfda97476c6032d23c8f11db5219cce15a6637dab927c249",
-      "role": "OriginalShoes normal"
-    },
-    {
-      "package": "YameteOuji.Shoes_LoaferA10.2",
-      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/YmO_Shoes_LoaferA10_tex_specular.png",
-      "file": "textures\\OriginalShoes_LoaferSole_specular.png",
-      "sha256": "7a5aa97e0fbb37fa0fdb990f1b71f1a80ac609693fd6e027a370763f7146009d",
-      "role": "OriginalShoes specular"
-    },
-    {
-      "package": "YameteOuji.Shoes_LoaferA10.2",
-      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_LoaferA10/YmO_Shoes_LoaferA10_tex_gloss.png",
-      "file": "textures\\OriginalShoes_LoaferSole_gloss.png",
-      "sha256": "8f57e872a2c8dcd069df27976fd6e0750fce0f9eded6f87bac6ef35948eba3fc",
-      "role": "OriginalShoes gloss"
     },
     {
       "package": "YameteOuji.U01_BowA.2",
@@ -474,20 +535,6 @@
       "role": "OriginalSkirt normal"
     },
     {
-      "package": "maru01.sgirl_sailor04set.3",
-      "entry": "Custom/Clothing/Female/maru01/skirt01m2/scskc1.png",
-      "file": "textures\\OriginalSkirt_mat1_diffuse.png",
-      "sha256": "bc49903abb59c018d313b559a1baf4d573fcdd2aaca6703c23ecef1cc5daac29",
-      "role": "OriginalSkirt diffuse"
-    },
-    {
-      "package": "maru01.sgirl_sailor04set.3",
-      "entry": "Custom/Clothing/Female/maru01/skirt01m2/skbn1.jpg",
-      "file": "textures\\OriginalSkirt_mat1_normal.jpg",
-      "sha256": "6d6c1bb2686db54edb5847df8563014ca370467b9dbd1aad92992eff034c5427",
-      "role": "OriginalSkirt normal"
-    },
-    {
       "package": "Dnaddr.Nanako_v2_P_26_6_30.1",
       "entry": "Custom/Hair/Female/Dnaddr/Corrine01/Corrine_temples04.vab",
       "file": "vam_source\\HairGuide_0.vab",
@@ -628,5 +675,5 @@
       "role": "HairGuide_9"
     }
   ],
-  "scope": "visible outer clothes, stockings, four eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed"
+  "scope": "selected clothing including underlayers, stockings, eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed"
 }

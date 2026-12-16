@@ -12,6 +12,8 @@ UNIFORM_CHOSEN = {
     'YameteOuji:Skirt_Lo01Pl': 'OriginalSkirt',
     'YameteOuji:Shoes_SneakerEgregious': 'OriginalShoes',
     'YameteOuji:Neck_ChokerLaceA2': 'OriginalChoker',
+    'YameteOuji:Under_BraLowA': 'OriginalBra',
+    'YameteOuji:Under_PantyA': 'OriginalUnderwear',
     'VirtaArtieMitchel:Vampyr_stockings': 'OriginalStockings',
     'YameteOuji:U01_BowA': 'OriginalRibbon',
     'maru01:skirt01m2': 'OriginalSkirt',
@@ -205,7 +207,9 @@ def extract(vam, base, preset_path, self_package=None, use_workspace_uniform=Fal
         # Fall back to archived workspace uniform/textures when external clothing VARs are not in library/var.
         if fallback_manifest:
             for rec in fallback_manifest.get('files', []):
-                if rec.get('entry') == entry and rec.get('package') == package:
+                same_package = rec.get('package') == package
+                latest_package = package.endswith('.latest') and rec.get('package', '').startswith(package[:-7] + '.')
+                if rec.get('entry') == entry and (same_package or latest_package):
                     src = uniform_root / rec['file'].replace('\\', '/')
                     if src.is_file():
                         value = src.read_bytes()
@@ -265,6 +269,7 @@ def extract(vam, base, preset_path, self_package=None, use_workspace_uniform=Fal
 
     geometry = table['geometry']
     clothes = []
+    texture_cache = {}
     if use_workspace_uniform:
         uniform_profile = json.loads((uniform_root / 'material_profile.json').read_text(encoding='utf-8'))
         uniform_manifest = fallback_manifest or {'files': [], 'packages': {}}
@@ -330,9 +335,14 @@ def extract(vam, base, preset_path, self_package=None, use_workspace_uniform=Fal
                             texture_package = package
                     else:
                         texture_package, texture_entry = package, str(Path(entry).parent / filename).replace('\\', '/')
-                    safe = re.sub(r'[^a-zA-Z0-9_.-]', '_', material)
-                    destination = textures / (label + '_' + safe + '_' + role + Path(filename).suffix)
-                    get(texture_package, texture_entry, label + ' ' + role, destination)
+                    key = (texture_package, texture_entry)
+                    if key in texture_cache:
+                        destination = texture_cache[key]
+                    else:
+                        safe = re.sub(r'[^a-zA-Z0-9_.-]', '_', material)
+                        destination = textures / (label + '_' + safe + '_' + role + Path(filename).suffix)
+                        get(texture_package, texture_entry, label + ' ' + role, destination)
+                        texture_cache[key] = destination
                     merged['maps'][role] = 'textures/' + destination.name
                     merged['local_' + role] = str(destination)
                 material_settings.append(merged)
@@ -368,7 +378,7 @@ def extract(vam, base, preset_path, self_package=None, use_workspace_uniform=Fal
         'preset_sha256': hashlib.sha256(preset_bytes).hexdigest(),
         'packages': packages,
         'files': receipts,
-        'scope': 'visible outer clothes, stockings, four eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed',
+        'scope': 'selected clothing including underlayers, stockings, eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed',
     }
     (raw / 'manifest.json').write_text(json.dumps(manifest, indent=2, ensure_ascii=False), encoding='utf-8')
     return {'clothes': clothes, 'hair': hair}

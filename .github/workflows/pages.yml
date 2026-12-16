@@ -64,8 +64,12 @@ jobs:
           grep -q 'CHARACTER_LAB_TESTS_COMPLETE checks=27 failures=0' test-results/lab-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/lab-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/named_student_tests.gd --quit-after 1800 2>&1 | tee test-results/named-ci.log
-          grep -q 'NAMED_STUDENT_TESTS_COMPLETE checks=18 failures=0' test-results/named-ci.log
+          grep -q 'NAMED_STUDENT_TESTS_COMPLETE checks=23 failures=0' test-results/named-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/named-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/arm_clearance_tests.gd --quit-after 1800 2>&1 | tee test-results/arms-ci.log
+          grep -q 'ARM_TESTS_COMPLETE failures=0' test-results/arms-ci.log
+          test "$(grep -c '^TEST_PASS' test-results/arms-ci.log)" -eq 29
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/arms-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/lab_archive_tests.gd --quit-after 1800 2>&1 | tee test-results/archive-ci.log
           grep -q 'LAB_ARCHIVE_TESTS_COMPLETE checks=7 failures=0 retargets=600' test-results/archive-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/archive-ci.log
@@ -85,6 +89,9 @@ jobs:
           mkdir -p build/web
           .tools/godot/linux/godot --headless --path . --export-release Web build/web/index.html
           python tools/verify_web_build.py
+          .tools/godot/linux/godot --headless --path . --script tests/web_character_art_tests.gd --quit-after 1800 2>&1 | tee test-results/web-art-ci.log
+          grep -q 'WEB_CHARACTER_ART_TESTS_COMPLETE checks=6' test-results/web-art-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/web-art-ci.log
           touch build/web/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:

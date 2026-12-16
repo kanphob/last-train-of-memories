@@ -123,4 +123,4 @@ Raw packages are in source/ behind .gdignore and kept locally outside Git. catal
 
 ## Named character packages — 2026-12-16
 
-The local library also contains the selected Dnaddr Nanako and Mengmeng VAR packages. Their sizes, SHA256, CC BY-NC-SA declarations and scene entries are recorded in `character_packages_20261216.json`, separately from the original 114-package environment batch. Only selected skin/makeup, scalp guides and appearance wardrobe are converted. No VaM or Unity plugin is executed. See [Character Lab](../../../CHARACTER_LAB.md).
+The local library also contains the selected Dnaddr Nanako and Mengmeng VAR packages and `YameteOuji.Under_BraPanty_SetA01_P.2.var`. Their sizes, SHA256, declared licenses and scene entries are recorded in `character_packages_20261216.json`, separately from the original 114-package environment batch. Selected skin/makeup, scalp guides, appearance wardrobe and covered undergarment layers are converted. No VaM or Unity plugin is executed. See [Character Lab](../../../CHARACTER_LAB.md).

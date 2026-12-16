@@ -63,6 +63,21 @@ def fit_student(point):
     influence*=smoothstep(*shape['lower_fade_m'],z)*(1.0-smoothstep(*shape['upper_fade_m'],z))
     width=1.0+(shape['width_scale']-1.0)*influence
     depth=1.0+(shape['depth_scale']-1.0)*influence
+    chest = smoothstep(1.16,1.28,z)*(1.0-smoothstep(1.45,1.54,z))
+    depth *= 1.0+(shape.get('chest_depth_scale',1.0)-1.0)*chest*influence
+    return Vector((x*width,shape['depth_center_m']+(y-shape['depth_center_m'])*depth,z))
+
+def fit_body(point):
+    fitted = fit_student(point)
+    if options.geometry_only:
+        return fitted
+    x,y,z = fitted
+    core = (1.0-smoothstep(.24,.34,abs(x)))*smoothstep(.78,.94,z)*(1.0-smoothstep(1.37,1.52,z))
+    hips = smoothstep(.73,.88,z)*(1.0-smoothstep(1.10,1.27,z))
+    width = 1.0+(shape.get('body_inner_width_scale',1.0)-1.0)*core
+    width *= 1.0+(shape.get('hip_width_scale',1.0)-1.0)*hips
+    depth = 1.0+(shape.get('body_inner_depth_scale',1.0)-1.0)*core
+    depth *= 1.0+(shape.get('hip_depth_scale',1.0)-1.0)*hips
     return Vector((x*width,shape['depth_center_m']+(y-shape['depth_center_m'])*depth,z))
 
 def image_node(material,path,linear=False):
@@ -90,9 +105,9 @@ bpy.ops.object.transform_apply(location=True,rotation=True,scale=True)
 feet=min(v.co.z for v in custom.data.vertices)
 for v in custom.data.vertices: v.co.z-=feet
 original_body_points=[v.co.copy() for v in custom.data.vertices]
-for vertex in custom.data.vertices: vertex.co=fit_student(vertex.co)
+for vertex in custom.data.vertices: vertex.co=fit_body(vertex.co)
 max_fit_displacement=max((v.co-old).length for v,old in zip(custom.data.vertices,original_body_points))
-assert max_fit_displacement<.025, 'Keep student fit small and natural'
+assert max_fit_displacement<.08, 'Keep student fit small and natural'
 custom.data.update()
 bind(custom,rig,mapping,body_weights)
 
@@ -129,7 +144,7 @@ for item in original_clothes:
         margin=.00015 if item['label'].startswith('OriginalEye') else (.001 if item['label']=='OriginalStockings' else .002)
         point=a+tangent*u+bitangent*v+normal*(n+margin)
         assert all(math.isfinite(x) for x in point) and point.length<3
-        points.append(fit_student(point))
+        points.append(fit_body(point) if item['label'] in ('OriginalBra','OriginalUnderwear') else fit_student(point))
     mesh=bpy.data.meshes.new(item['label'])
     mesh.from_pydata(points,[],[face for mat,face in data['faces']]); mesh.update()
     obj=bpy.data.objects.new(item['label'],mesh); bpy.context.collection.objects.link(obj)
@@ -226,6 +241,12 @@ bpy.context.collection.objects.link(full_body)
 full_body.hide_render = True; full_body.hide_viewport = True
 bm = bmesh.new(); bm.from_mesh(custom.data)
 remove = []
+waist_lining_index = -1
+if shape.get('tuck_blouse', False):
+    waist_lining = bpy.data.materials.new('StudentWaistLining')
+    waist_lining.diffuse_color = (0.88, 0.88, 0.85, 1.0)
+    waist_lining_index = len(custom.data.materials)
+    custom.data.materials.append(waist_lining)
 # Keep exposed forearms for short-sleeved looks as well as hands. The garment's
 # rest-space cuff determines coverage; a fixed long-sleeve mask leaves holes.
 blouse = next(o for o in wardrobe if o.name == 'OriginalBlouse')
@@ -239,6 +260,8 @@ for f in bm.faces:
     # Retain a small real-body belt under the tucked seam: separate spine/hip
     # weights can expose it during bending. It must never become a world hole.
     waist_guard = shape.get('tuck_blouse', False) and .96 < center.z < 1.18
+    if waist_guard and name.startswith(('Torso-', 'Hips-')):
+        f.material_index = waist_lining_index
     covered = not (head_neck or hands or legs or waist_guard)
     # Never export body parts beneath opaque clothes or unresolved alpha cards.
     if covered or any(token in name for token in ['defaultMat','Eyelashes','Cornea','EyeReflection','Tear']):

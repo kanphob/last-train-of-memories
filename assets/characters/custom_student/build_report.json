@@ -76,6 +76,14 @@
       "source_vertices": 11274,
       "source_triangles": 13588
     },
+    "OriginalBra": {
+      "source_vertices": 3314,
+      "source_triangles": 6124
+    },
+    "OriginalUnderwear": {
+      "source_vertices": 1583,
+      "source_triangles": 2858
+    },
     "OriginalStockings": {
       "source_vertices": 3615,
       "source_triangles": 7006
@@ -114,7 +122,7 @@
     }
   },
   "max_influences": 4,
-  "clothing": "original preset blouse, ribbon, skirt and loafers from VAB geometry/UV/wrap data",
+  "clothing": "selected appearance outer school clothes, footwear and accessories from VAB geometry/UV/wrap data",
   "hair": "converted VaM VAB hair guides with SpringHair chains",
   "makeup": "original face diffuse plus independent alpha makeup texture in Godot",
   "source_preset": "Dnaddr.Nanako_v2_P_26_6_30.1.var:/Saves/scene/Nanako_v2_P_26.6.30.json",

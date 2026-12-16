@@ -7,6 +7,7 @@ var bone_names: Dictionary = {}
 var margin: float = 0.018
 var arm_radius: float = 0.035
 var width_ratio: float = 0.85
+var relax_degrees: float = 9.0
 var last_angles: Vector2 = Vector2.ZERO
 
 func _process_modification_with_delta(_delta: float) -> void:
@@ -39,9 +40,20 @@ func _process_modification_with_delta(_delta: float) -> void:
 		var wrist := skeleton.get_bone_global_pose(hand).origin
 		var points: Array[Vector3] = [shoulder.lerp(elbow, 0.6), elbow, elbow.lerp(wrist, 0.5), wrist]
 		var sign_side: float = 1.0 if side == 0 else -1.0
+		# Only relax arms that are hanging beside the torso. Raised arms and
+		# gestures retain their authored motion. The existing torso envelope
+		# still decides whether an inward candidate is safe.
+		var length := shoulder.distance_to(elbow)
+		var down := -((elbow - shoulder).dot(axis_up) / maxf(length, 0.001))
+		var lateral := sign_side * (elbow - shoulder).dot(axis_left) / maxf(length, 0.001)
+		var wrist_down := (shoulder - wrist).dot(axis_up)
+		var relaxation := smoothstep(0.32, 0.72, down) * smoothstep(0.08, 0.28, lateral)
+		if wrist_down < 0.04:
+			relaxation = 0.0
+		var start := -deg_to_rad(relax_degrees) * relaxation
 		var chosen: float = 0.0
-		for step in range(31):
-			chosen = minf(MAX_ANGLE, deg_to_rad(float(step)))
+		for step in range(46):
+			chosen = minf(MAX_ANGLE, start + deg_to_rad(float(step)))
 			var rotation := Quaternion(axis_front, sign_side * chosen)
 			var safe: bool = true
 			for point: Vector3 in points:
@@ -60,7 +72,7 @@ func _process_modification_with_delta(_delta: float) -> void:
 			if safe:
 				break
 		last_angles[side] = chosen
-		if chosen > 0.0:
+		if absf(chosen) > 0.00001:
 			var parent := skeleton.get_bone_parent(upper)
 			var parent_rotation := skeleton.get_bone_global_pose(parent).basis.get_rotation_quaternion()
 			var pose_rotation := skeleton.get_bone_global_pose(upper).basis.get_rotation_quaternion()

@@ -193,14 +193,21 @@ def _classify_mengmeng(guides, feet, transform_fn):
                     continue
                 # Lower rear/nape strands go to Nape chains; crown/side go to static base.
                 if pts[-1].z < 1.60 and abs(pts[-1].x) < 0.09 and pts[-1].y > 0.01:
+                    cid = 'Nape1' if pts[-1].x >= 0 else 'Nape-1'
+                    groups[cid].append(pts)
+                    moving_items.append((_resample(pts, 14), 0.0034, cid))
                     if i % 2 == 0:
-                        cid = 'Nape1' if pts[-1].x >= 0 else 'Nape-1'
-                        groups[cid].append(pts)
-                        moving_items.append((_resample(pts, 10), 0.0052, cid))
-                elif i % 2 == 0:
+                        # Keep a short crown layer attached to the scalp while
+                        # the lower portion follows the spring chain. Without
+                        # it, nearly this entire groom becomes a thin moving
+                        # curtain and the rear head shows through.
+                        crown = pts[:max(4, int(len(pts) * 0.55))]
+                        crown = [p + (p-Vector((0.0, 0.01, 1.68))).normalized() * 0.0012 for p in crown]
+                        static_strands.append((_resample(crown, 10), 0.0031))
+                else:
                     if any(abs(p.x) > 0.072 and _ear_distance(p) < 0.0 for p in pts[1:]):
                         pts = _deflect_ear(pts)
-                    static_strands.append((_resample(pts, 11), 0.0062))
+                    static_strands.append((_resample(pts, 15), 0.0038))
         elif 'bangs_02' in sid or 'bangs_03' in sid:
             for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
@@ -216,7 +223,7 @@ def _classify_mengmeng(guides, feet, transform_fn):
                     mid_x = pts[len(pts) // 2].x
                     cid = 'Fringe0' if mid_x < -0.02 else ('Fringe2' if mid_x > 0.02 else 'Fringe1')
                 groups[cid].append(pts)
-                moving_items.append((_resample(pts, 11), 0.0044, cid))
+                moving_items.append((_resample(pts, 15), 0.0036, cid))
         elif 'Bangs_0165' in sid:
             for s in raw:
                 pts = _convert_strand(s, feet, transform_fn)
@@ -230,20 +237,20 @@ def _classify_mengmeng(guides, feet, transform_fn):
                 else:
                     cid = 'Tail2' if tip.y >= 0.11 else 'Tail3'
                 groups[cid].append(pts)
-                moving_items.append((_resample(pts, 12), 0.0064, cid))
+                moving_items.append((_resample(pts, 17), 0.0052, cid))
         else:
             for s in raw[::2]:
                 pts = _convert_strand(s, feet, transform_fn)
                 if pts is None:
                     continue
-                static_strands.append((_resample(pts, 10), 0.0052))
+                static_strands.append((_resample(pts, 14), 0.0038))
     return static_strands, moving_items, groups
 
 
 def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primary_hair_id=''):
     head_center = Vector((0.0, 0.01, 1.68))
-    static_verts, static_faces, static_uvs, static_weights = [], [], [], []
-    moving_verts, moving_faces, moving_uvs, moving_weights = [], [], [], []
+    static_verts, static_faces, static_uvs, static_weights, static_seeds = [], [], [], [], []
+    moving_verts, moving_faces, moving_uvs, moving_weights, moving_seeds = [], [], [], [], []
 
     # 1. Build clean scalp cap strictly from Head-/Face- polygons, excluding ears.
     used = {}
@@ -267,6 +274,7 @@ def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primar
                 static_verts.append(p)
                 static_uvs.append((0.5, uvy))
                 static_weights.append({mapping['head']: 1.0})
+                static_seeds.append(0.0)
             face.append(used[key])
         static_faces.append(face)
 
@@ -317,8 +325,8 @@ def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primar
     rig.select_set(False)
 
     # 4. Loft smooth 3-point V-profile ribbons for strands.
-    def add_ribbon(target, pts, base_width, bones=None):
-        verts, faces, uvs, weights = target
+    def add_ribbon(target, pts, base_width, strand_seed, bones=None):
+        verts, faces, uvs, weights, seeds = target
         start = len(verts)
         steps = len(pts)
         for i, p in enumerate(pts):
@@ -347,26 +355,29 @@ def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primar
             verts.extend([p - sideways * width, p + outward * ridge, p + sideways * width])
             uvs.extend([(0.0, t), (0.5, t), (1.0, t)])
             weights.extend([blend.copy(), blend.copy(), blend.copy()])
+            seeds.extend([strand_seed, strand_seed, strand_seed])
             if i:
                 a = start + (i - 1) * 3
                 b = start + i * 3
                 faces.extend([(a, b, b + 1, a + 1), (a + 1, b + 1, b + 2, a + 2)])
 
-    static_target = (static_verts, static_faces, static_uvs, static_weights)
-    moving_target = (moving_verts, moving_faces, moving_uvs, moving_weights)
-    for pts, width in static_strands:
-        add_ribbon(static_target, pts, width, bones=None)
-    for pts, width, cid in moving_items:
-        add_ribbon(moving_target, pts, width, bones=chain_bones[cid])
+    static_target = (static_verts, static_faces, static_uvs, static_weights, static_seeds)
+    moving_target = (moving_verts, moving_faces, moving_uvs, moving_weights, moving_seeds)
+    for i, (pts, width) in enumerate(static_strands):
+        add_ribbon(static_target, pts, width, (i * 0.61803398875) % 1.0, bones=None)
+    for i, (pts, width, cid) in enumerate(moving_items):
+        add_ribbon(moving_target, pts, width, ((i + len(static_strands)) * 0.61803398875) % 1.0, bones=chain_bones[cid])
 
     def build_obj(name, data):
-        verts, faces, uvs, weights = data
+        verts, faces, uvs, weights, seeds = data
         mesh = bpy.data.meshes.new(name)
         mesh.from_pydata(verts, [], faces)
         mesh.update()
         uv = mesh.uv_layers.new(name='UVMap')
+        detail_uv = mesh.uv_layers.new(name='StrandDetail')
         for loop in mesh.loops:
             uv.data[loop.index].uv = uvs[loop.vertex_index]
+            detail_uv.data[loop.index].uv = (seeds[loop.vertex_index], 0.0)
         obj = bpy.data.objects.new(name, mesh)
         bpy.context.collection.objects.link(obj)
         material = bpy.data.materials.new('StudentHair_Volume_' + name)

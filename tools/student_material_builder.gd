@@ -6,7 +6,7 @@ const OVERLAY = preload("res://assets/characters/custom_student/shaders/source_o
 
 static func build(source: StandardMaterial3D, mesh_name: String, profile: Dictionary, base_dir: String = BASE) -> ShaderMaterial:
 	var label := source.resource_name
-	var skin := mesh_name.begins_with("StudentBody") or mesh_name.begins_with("femalecustom")
+	var skin := (mesh_name.begins_with("StudentBody") or mesh_name.begins_with("femalecustom")) and label != "StudentWaistLining"
 	var hair := mesh_name in ["NewGuideHair", "NewLooseHair"]
 	var overlay := mesh_name == "OriginalStockings" or mesh_name.begins_with("OriginalEye")
 	var material := ShaderMaterial.new()
@@ -68,11 +68,14 @@ static func build(source: StandardMaterial3D, mesh_name: String, profile: Dictio
 		var tip_color := _color(hair_settings.get("tipColor", {}), Color("16161a"))
 		if tip_color.v > 0.35 and root_color.v < 0.05:
 			root_color = root_color.lerp(tip_color, 0.28)
+		if base_dir.begins_with("res://assets/characters/imported_student_02/"):
+			root_color = root_color.darkened(0.12)
 		var rolloff := clampf(float(hair_settings.get("colorRolloff", "1.0")), 1.0, 6.0)
 		material.set_shader_parameter("use_hair_colors", true)
 		material.set_shader_parameter("hair_root", root_color)
 		material.set_shader_parameter("hair_tip", tip_color)
 		material.set_shader_parameter("hair_rolloff", rolloff)
+		material.set_shader_parameter("hair_fiber_detail", 0.8 if base_dir.begins_with("res://assets/characters/imported_student_02/") else 0.65)
 		material.set_shader_parameter("surface_roughness", 0.68)
 		material.set_shader_parameter("surface_specular", 0.28)
 	for role: String in maps:

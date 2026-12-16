@@ -24,6 +24,7 @@ extends Resource
 @export_range(0.0, 0.08, 0.001) var arm_clearance_margin: float = 0.018
 @export_range(0.01, 0.08, 0.001) var arm_radius: float = 0.035
 @export_range(0.5, 1.1, 0.01) var torso_width_ratio: float = 0.85
+@export_range(0.0, 15.0, 0.5) var arm_relax_degrees: float = 9.0
 ## Surface material names containing these tokens receive the corresponding preset.
 @export var skin_token: String = "skin"
 @export var hair_token: String = "hair"

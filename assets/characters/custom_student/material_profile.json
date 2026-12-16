@@ -115,12 +115,288 @@
     }
   },
   "materials": {
+    "OriginalBra_Base": {
+      "maps": {
+        "diffuse": "textures/OriginalBra_Base_diffuse.png",
+        "normal": "textures/OriginalBra_Base_normal.png",
+        "specular": "textures/OriginalBra_Base_specular.png",
+        "gloss": "textures/OriginalBra_Base_gloss.png",
+        "alpha": "textures/OriginalBra_Base_alpha.png"
+      },
+      "settings": {
+        "id": "YameteOuji:Under_BraLowAMaterialBase",
+        "renderQueue": "2400",
+        "Specular Texture Offset": "0",
+        "Specular Intensity": "1",
+        "Gloss": "3.206673",
+        "Specular Fresnel": "0.5",
+        "Gloss Texture Offset": "0",
+        "Global Illumination Filter": "0",
+        "Alpha Adjust": "0",
+        "Diffuse Texture Offset": "0",
+        "Diffuse Bumpiness": "1",
+        "Specular Bumpiness": "1",
+        "customTexture1TileX": "1",
+        "customTexture1TileY": "1",
+        "customTexture1OffsetX": "0",
+        "customTexture1OffsetY": "0",
+        "customTexture2TileX": "1",
+        "customTexture2TileY": "1",
+        "customTexture2OffsetX": "0",
+        "customTexture2OffsetY": "0",
+        "customTexture3TileX": "1",
+        "customTexture3TileY": "1",
+        "customTexture3OffsetX": "0",
+        "customTexture3OffsetY": "0",
+        "customTexture4TileX": "1",
+        "customTexture4TileY": "1",
+        "customTexture4OffsetX": "0",
+        "customTexture4OffsetY": "0",
+        "customTexture5TileX": "1",
+        "customTexture5TileY": "1",
+        "customTexture5OffsetX": "0",
+        "customTexture5OffsetY": "0",
+        "customTexture6TileX": "1",
+        "customTexture6TileY": "1",
+        "customTexture6OffsetX": "0",
+        "customTexture6OffsetY": "0",
+        "customTexture_MainTex": "YameteOuji_Under_BraLowA_Whi_tex_diffuse.png",
+        "customTexture_SpecTex": "YameteOuji_Under_BraLowA_tex_specular.png",
+        "customTexture_GlossTex": "YameteOuji_Under_BraLowA_tex_gloss.png",
+        "customTexture_AlphaTex": "YameteOuji_Under_BraLowA_tex_alpha.png",
+        "customTexture_BumpMap": "YameteOuji_Under_BraLowA_tex_normal.png",
+        "customTexture_DecalTex": "",
+        "simTexture": "",
+        "Diffuse Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        },
+        "Specular Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        },
+        "Subsurface Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        }
+      }
+    },
+    "OriginalBra_Bow": {
+      "maps": {
+        "diffuse": "textures/OriginalBra_Base_diffuse.png",
+        "normal": "textures/OriginalBra_Base_normal.png",
+        "specular": "textures/OriginalBra_Base_specular.png",
+        "gloss": "textures/OriginalBra_Base_gloss.png",
+        "alpha": "textures/OriginalBra_Base_alpha.png"
+      },
+      "settings": {
+        "id": "YameteOuji:Under_BraLowAMaterialBow",
+        "renderQueue": "2420",
+        "Specular Texture Offset": "0",
+        "Specular Intensity": "1",
+        "Gloss": "3.99203",
+        "Specular Fresnel": "0.3194712",
+        "Gloss Texture Offset": "0",
+        "Global Illumination Filter": "0",
+        "Alpha Adjust": "0",
+        "Diffuse Texture Offset": "0",
+        "Diffuse Bumpiness": "0.7021155",
+        "Specular Bumpiness": "1",
+        "customTexture1TileX": "1",
+        "customTexture1TileY": "1",
+        "customTexture1OffsetX": "0",
+        "customTexture1OffsetY": "0",
+        "customTexture2TileX": "1",
+        "customTexture2TileY": "1",
+        "customTexture2OffsetX": "0",
+        "customTexture2OffsetY": "0",
+        "customTexture3TileX": "1",
+        "customTexture3TileY": "1",
+        "customTexture3OffsetX": "0",
+        "customTexture3OffsetY": "0",
+        "customTexture4TileX": "1",
+        "customTexture4TileY": "1",
+        "customTexture4OffsetX": "0",
+        "customTexture4OffsetY": "0",
+        "customTexture5TileX": "1",
+        "customTexture5TileY": "1",
+        "customTexture5OffsetX": "0",
+        "customTexture5OffsetY": "0",
+        "customTexture6TileX": "1",
+        "customTexture6TileY": "1",
+        "customTexture6OffsetX": "0",
+        "customTexture6OffsetY": "0",
+        "customTexture_MainTex": "YameteOuji_Under_BraLowA_Whi_tex_diffuse.png",
+        "customTexture_SpecTex": "YameteOuji_Under_BraLowA_tex_specular.png",
+        "customTexture_GlossTex": "YameteOuji_Under_BraLowA_tex_gloss.png",
+        "customTexture_AlphaTex": "YameteOuji_Under_BraLowA_tex_alpha.png",
+        "customTexture_BumpMap": "YameteOuji_Under_BraLowA_tex_normal.png",
+        "customTexture_DecalTex": "",
+        "simTexture": "",
+        "Diffuse Color": {
+          "h": "0.9232026",
+          "s": "0",
+          "v": "1"
+        },
+        "Specular Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        },
+        "Subsurface Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        }
+      }
+    },
+    "OriginalUnderwear_Base": {
+      "maps": {
+        "diffuse": "textures/OriginalUnderwear_Base_diffuse.png",
+        "normal": "textures/OriginalUnderwear_Base_normal.png",
+        "specular": "textures/OriginalUnderwear_Base_specular.png",
+        "gloss": "textures/OriginalUnderwear_Base_specular.png",
+        "alpha": "textures/OriginalUnderwear_Base_alpha.png"
+      },
+      "settings": {
+        "id": "YameteOuji:Under_PantyAMaterialBase",
+        "renderQueue": "2360",
+        "Specular Texture Offset": "0",
+        "Specular Intensity": "1",
+        "Gloss": "3.206687",
+        "Specular Fresnel": "0.5",
+        "Gloss Texture Offset": "0",
+        "Global Illumination Filter": "0",
+        "Alpha Adjust": "-0.01805472",
+        "Diffuse Texture Offset": "0.07221341",
+        "Diffuse Bumpiness": "0.7652639",
+        "Specular Bumpiness": "1",
+        "customTexture1TileX": "1",
+        "customTexture1TileY": "1",
+        "customTexture1OffsetX": "0",
+        "customTexture1OffsetY": "0",
+        "customTexture2TileX": "1",
+        "customTexture2TileY": "1",
+        "customTexture2OffsetX": "0",
+        "customTexture2OffsetY": "0",
+        "customTexture3TileX": "1",
+        "customTexture3TileY": "1",
+        "customTexture3OffsetX": "0",
+        "customTexture3OffsetY": "0",
+        "customTexture4TileX": "1",
+        "customTexture4TileY": "1",
+        "customTexture4OffsetX": "0",
+        "customTexture4OffsetY": "0",
+        "customTexture5TileX": "1",
+        "customTexture5TileY": "1",
+        "customTexture5OffsetX": "0",
+        "customTexture5OffsetY": "0",
+        "customTexture6TileX": "1",
+        "customTexture6TileY": "1",
+        "customTexture6OffsetX": "0",
+        "customTexture6OffsetY": "0",
+        "customTexture_MainTex": "YameteOuji_Under_PantyA_tex_diffuse_Whi.png",
+        "customTexture_SpecTex": "YameteOuji_Under_PantyA_tex_specular.png",
+        "customTexture_GlossTex": "YameteOuji_Under_PantyA_tex_specular.png",
+        "customTexture_AlphaTex": "YameteOuji_Under_PantyA_tex_alpha.png",
+        "customTexture_BumpMap": "YameteOuji_Under_PantyA_tex_normal.png",
+        "customTexture_DecalTex": "",
+        "simTexture": "",
+        "Diffuse Color": {
+          "h": "0.09037928",
+          "s": "0.03566857",
+          "v": "1"
+        },
+        "Specular Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        },
+        "Subsurface Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        }
+      }
+    },
+    "OriginalUnderwear_Bow": {
+      "maps": {
+        "diffuse": "textures/OriginalUnderwear_Base_diffuse.png",
+        "normal": "textures/OriginalUnderwear_Base_normal.png",
+        "specular": "textures/OriginalUnderwear_Base_specular.png",
+        "gloss": "textures/OriginalUnderwear_Base_specular.png",
+        "alpha": "textures/OriginalUnderwear_Base_alpha.png"
+      },
+      "settings": {
+        "id": "YameteOuji:Under_PantyAMaterialBow",
+        "renderQueue": "2380",
+        "Specular Texture Offset": "0",
+        "Specular Intensity": "1",
+        "Gloss": "3.457131",
+        "Specular Fresnel": "0.3510546",
+        "Gloss Texture Offset": "0",
+        "Global Illumination Filter": "0",
+        "Alpha Adjust": "0",
+        "Diffuse Texture Offset": "0",
+        "Diffuse Bumpiness": "1",
+        "Specular Bumpiness": "1",
+        "customTexture1TileX": "1",
+        "customTexture1TileY": "1",
+        "customTexture1OffsetX": "0",
+        "customTexture1OffsetY": "0",
+        "customTexture2TileX": "1",
+        "customTexture2TileY": "1",
+        "customTexture2OffsetX": "0",
+        "customTexture2OffsetY": "0",
+        "customTexture3TileX": "1",
+        "customTexture3TileY": "1",
+        "customTexture3OffsetX": "0",
+        "customTexture3OffsetY": "0",
+        "customTexture4TileX": "1",
+        "customTexture4TileY": "1",
+        "customTexture4OffsetX": "0",
+        "customTexture4OffsetY": "0",
+        "customTexture5TileX": "1",
+        "customTexture5TileY": "1",
+        "customTexture5OffsetX": "0",
+        "customTexture5OffsetY": "0",
+        "customTexture6TileX": "1",
+        "customTexture6TileY": "1",
+        "customTexture6OffsetX": "0",
+        "customTexture6OffsetY": "0",
+        "customTexture_MainTex": "YameteOuji_Under_PantyA_tex_diffuse_Whi.png",
+        "customTexture_SpecTex": "YameteOuji_Under_PantyA_tex_specular.png",
+        "customTexture_GlossTex": "YameteOuji_Under_PantyA_tex_specular.png",
+        "customTexture_AlphaTex": "YameteOuji_Under_PantyA_tex_alpha.png",
+        "customTexture_BumpMap": "YameteOuji_Under_PantyA_tex_normal.png",
+        "customTexture_DecalTex": "",
+        "simTexture": "",
+        "Diffuse Color": {
+          "h": "0.9232026",
+          "s": "0",
+          "v": "1"
+        },
+        "Specular Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        },
+        "Subsurface Color": {
+          "h": "0",
+          "s": "0",
+          "v": "1"
+        }
+      }
+    },
     "OriginalStockings_Pantyhose_mat.002": {
       "maps": {
         "diffuse": "textures/OriginalStockings_Pantyhose_mat.002_diffuse.png",
         "normal": "textures/OriginalStockings_Pantyhose_mat.002_normal.png",
         "specular": "textures/OriginalStockings_Pantyhose_mat.002_specular.png",
-        "gloss": "textures/OriginalStockings_Pantyhose_mat.002_gloss.png",
+        "gloss": "textures/OriginalStockings_Pantyhose_mat.002_specular.png",
         "alpha": "textures/OriginalStockings_Pantyhose_mat.002_alpha.png"
       },
       "settings": {
@@ -256,10 +532,10 @@
     },
     "OriginalShoes_LoaferSole": {
       "maps": {
-        "diffuse": "textures/OriginalShoes_LoaferSole_diffuse.png",
-        "normal": "textures/OriginalShoes_LoaferSole_normal.png",
-        "specular": "textures/OriginalShoes_LoaferSole_specular.png",
-        "gloss": "textures/OriginalShoes_LoaferSole_gloss.png"
+        "diffuse": "textures/OriginalShoes_LoaferBase_diffuse.png",
+        "normal": "textures/OriginalShoes_LoaferBase_normal.png",
+        "specular": "textures/OriginalShoes_LoaferBase_specular.png",
+        "gloss": "textures/OriginalShoes_LoaferBase_gloss.png"
       },
       "settings": {
         "id": "YameteOuji:Shoes_LoaferA10MaterialLoaferSole",
@@ -862,8 +1138,8 @@
     },
     "OriginalSkirt_mat1": {
       "maps": {
-        "diffuse": "textures/OriginalSkirt_mat1_diffuse.png",
-        "normal": "textures/OriginalSkirt_mat1_normal.jpg"
+        "diffuse": "textures/OriginalSkirt_mat2_diffuse.png",
+        "normal": "textures/OriginalSkirt_mat2_normal.jpg"
       },
       "settings": {
         "id": "maru01:skirt01m2Materialmat1",

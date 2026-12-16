@@ -23,6 +23,16 @@
       "scene_presets": [
         "Saves/scene/Mengmeng_P_25.5.26.json"
       ]
+    },
+    {
+      "name": "YameteOuji.Under_BraPanty_SetA01_P.2.var",
+      "archive": "source/YameteOuji.Under_BraPanty_SetA01_P.2.var",
+      "sha256": "98946acf1cd1b7e50aa22ff5af33d2d7f46d9217ba8ed032b8d474d2bbb43304",
+      "bytes": 24122781,
+      "creator": "YameteOuji",
+      "declared_license": "CC BY",
+      "scope": "two original undergarment meshes and source maps, converted as covered uniform layers for Nanako and Mengmeng",
+      "scene_presets": []
     }
   ],
   "executed_plugins": false

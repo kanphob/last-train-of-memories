@@ -1,5 +1,26 @@
 # Phase 1 test results
 
+## Underlayer fit, hair detail and face-priority art — 2026-12-16
+
+Both named students now bind the two enabled YameteOuji undergarment VAB meshes beneath their school outfits. Mengmeng's source body/hip and short-sleeved blouse are fitted together, with a white body-derived waist surface closing the visible hem opening. Her pink groom uses 284 short fixed crown locks and 914 finer moving strands on the existing 11 spring chains. Nanako keeps her groom shape with subtle strand shading. All four active avatars now relax hanging arms inward within the existing bounded torso envelope. No network state or authored animation resources were changed.
+
+Windows Godot 4.8 / Forward+ D3D12 on RTX 4060:
+
+| Check | Result |
+| --- | --- |
+| Named students, actual underlayers, source receipts, weights, face import size and rendered front/face/profile/walk | **31 checks passed**, zero failures (`face-priority-named-tests.log`) |
+| Character Lab playback/switching and rendered samples | **32 checks passed**, zero failures (`final-lab.log`) |
+| Arm correction across original female/male, Nanako and Mengmeng, 61 samples per state and rendered poses | **33 checks passed**, zero failures (`final-arms.log`) |
+| Native debug ENet host + client + late observer | **all three processes passed** on localhost (`underlayer-network-tests.log`) |
+| Local Web export / size guard | **91,313,372-byte PCK**, **32,012,415-byte WASM**; existing under-100 MiB gate passed, no export script errors (`face-priority-web-export.log`) |
+| Compiled Web texture dimensions | **6 checks passed**: face base/makeup 2048 × 2048 and torso base 384 × 384 for both named characters (`web-character-art-tests.log`) |
+
+The matching headless suites passed **23 named-character** and **29 arm-correction** checks locally. The Pages workflow now expects those counts and checks the six compiled Web textures after export; remote CI has not run because this work was not pushed.
+
+The native material test loaded both face base and makeup maps at **4096 × 4096**. The Web compiler resizes those two maps to 2048px while reducing secondary facial, wardrobe and covered underlayer maps. The final local browser build loaded Main → Debug → Character Lab with Mengmeng rendered and no browser console errors; the page was reloaded after the final export. Captured native images show a closed waist seam, a narrower body/hip and fuller pink hair. Underwear is present as covered garment geometry; these tests do not attempt to display it separately. The Web browser uses Compatibility rendering, so it remains less detailed than native Forward+.
+
+Limits: automatic skin and garment weights can still intersect in unsampled extreme clips; VaM strand, cloth and makeup rendering are approximated by Godot materials. The approximate arm envelope is not exact mesh collision. No 10-player render-performance or WAN test was run. Pre-change GLB/SCN/profiles/builders are retained in ignored `.rollback/mengmeng_hair_fit_20261216/`. The updated assets are local; no Git push or Pages deployment was performed.
+
 ## Character Lab, Nanako and Mengmeng — 2026-12-16
 
 Implemented the actual four-avatar Lab (original male/female, Nanako and Mengmeng): 150 shared FBX takes + 36 native entries per model, search/categories, private non-mutating playback, timeline/frame stepping, reverse/speed/loop, true imported rest pose, expression/hair controls and a head-focused zoom. Nanako's named native wrapper binds the requested Nanako VAR. Mengmeng's named wrapper binds appearance 1797365316 with Mengmeng skin/makeup/pink grooms and its school blouse/bow/choker/skirt/sneakers/stockings. The source filenames remain in copied-input receipts; no donor VRM body/rig is merged. Stable IDs remain unchanged. Debug Courtyard also shows an idle labelled Mengmeng art display; it has no conversation or schedule. Main cast/story/network rules remain intact.

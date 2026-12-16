@@ -1,8 +1,13 @@
 {
   "id": "mengmeng_original_01",
-  "description": "Preserve Mengmeng's original OBJ proportions with matching school uniform.",
-  "width_scale": 1.0,
-  "depth_scale": 1.0,
+  "description": "Fit the supplied body beneath its school outfit, with a narrower hip and natural shoulder width.",
+  "width_scale": 0.95,
+  "depth_scale": 0.94,
+  "chest_depth_scale": 0.81,
+  "body_inner_width_scale": 0.96,
+  "body_inner_depth_scale": 0.94,
+  "hip_width_scale": 0.92,
+  "hip_depth_scale": 0.96,
   "full_region_half_width_m": 0.2,
   "unchanged_arm_start_m": 0.34,
   "lower_fade_m": [
