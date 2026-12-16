@@ -116,6 +116,13 @@ def _classify_nanako(guides, feet, transform_fn):
     }
     moving_items = []
     nape_paths = []
+    tail_roots = []
+    for guide in guides:
+        if 'MW_02' in guide['source_id']:
+            for raw_strand in guide['strands']:
+                strand = _convert_strand(raw_strand, feet, transform_fn)
+                if strand is not None and strand[0].y > 0.025:
+                    tail_roots.append(strand[0])
     for g in guides:
         sid = g['source_id']
         raw = g['strands']
@@ -208,6 +215,20 @@ def _classify_nanako(guides, feet, transform_fn):
             cid = 'Nape1' if joined[0].x >= 0 else 'Nape-1'
             groups[cid].append(joined)
             moving_items.append((joined, 0.0048, cid))
+    if tail_roots and nape_paths:
+        # Three straight source-anchored locks cover the remaining lower slit
+        # beside the side ponytail without a dense knot of crossing ribbons.
+        for target_x in (0.05, 0.06, 0.07):
+            path = min(nape_paths, key=lambda candidate: abs(candidate[0].x - target_x)
+                       if candidate[0].x > 0.0 else 100.0)
+            root = min(tail_roots, key=lambda candidate: (candidate - path[0]).length_squared)
+            edge_x = max(root.x, path[0].x) + 0.004
+            edge_y = max(root.y, path[0].y) + 0.012
+            lock = [root, Vector((edge_x, edge_y, 1.64)),
+                    Vector((edge_x + 0.001, edge_y + 0.005, 1.59)),
+                    path[-1] + Vector((0.008, 0.012, 0.0))]
+            moving_items.append((_resample(lock, 15), 0.0085, 'Nape1'))
+            static_strands.append((_resample(lock[:3], 9), 0.0070))
     return static_strands, moving_items, groups
 
 
@@ -286,17 +307,31 @@ def _classify_mengmeng(guides, feet, transform_fn):
 
 def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primary_hair_id=''):
     head_center = Vector((0.0, 0.01, 1.68))
+    is_mengmeng = any('Bangs_0165' in g['source_id'] or 'bangs_02' in g['source_id'] for g in guides)
     static_verts, static_faces, static_uvs, static_weights, static_seeds = [], [], [], [], []
     moving_verts, moving_faces, moving_uvs, moving_weights, moving_seeds = [], [], [], [], []
 
     # 1. Build clean scalp cap strictly from Head-/Face- polygons, excluding ears.
+    def cap_hairline(point):
+        distance = _hairline_distance(point)
+        if not is_mengmeng:
+            # Nanako's rear nape shows skin through the seam between the cap
+            # and imported locks. Extend the cap only at the measured rear
+            # side band; the forehead and excluded ear stay untouched.
+            rear = max(0.0, min(1.0, (point.y - 0.005) / 0.020))
+            rear = rear * rear * (3.0 - 2.0 * rear)
+            side = max(0.0, min(1.0, (abs(point.x) - 0.010) / 0.015))
+            side *= 1.0 - max(0.0, min(1.0, (abs(point.x) - 0.080) / 0.020))
+            distance += 0.105 * rear * side
+        return distance
+
     used = {}
     for polygon in body.data.polygons:
         mat_name = body.data.materials[polygon.material_index].name
         if not mat_name.startswith(('Head-', 'Face-')):
             continue
         samples = [(body.data.vertices[i].co.copy(), body.data.vertices[i].normal.copy(), 0.22) for i in polygon.vertices]
-        clipped = _clip_polygon(samples, _hairline_distance)
+        clipped = _clip_polygon(samples, cap_hairline)
         if len(clipped) < 3:
             continue
         clipped = _clip_polygon(clipped, _ear_distance)
@@ -305,6 +340,15 @@ def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primar
         face = []
         for pos, nrm, uvy in clipped:
             p = pos + nrm * 0.0018
+            if not is_mengmeng:
+                # Widen the existing rear scalp surface into the side-tail
+                # attachment. The smooth falloffs keep the ear and crown shape.
+                side = max(0.0, min(1.0, (p.x - 0.025) / 0.030))
+                side *= 1.0 - max(0.0, min(1.0, (p.x - 0.090) / 0.020))
+                rear = max(0.0, min(1.0, (p.y - 0.020) / 0.035))
+                lower = max(0.0, min(1.0, (p.z - 1.55) / 0.055))
+                upper = 1.0 - max(0.0, min(1.0, (p.z - 1.66) / 0.060))
+                p += Vector((0.030, 0.005, 0.0)) * side * rear * lower * upper
             key = tuple(round(v, 7) for v in p)
             if key not in used:
                 used[key] = len(static_verts)
@@ -316,7 +360,6 @@ def create_vam_hair(body, rig, mapping, bind, guides, feet, transform_fn, primar
         static_faces.append(face)
 
     # 2. Classify strands into static base vs SpringHair-driven moving locks.
-    is_mengmeng = any('Bangs_0165' in g['source_id'] or 'bangs_02' in g['source_id'] for g in guides)
     if is_mengmeng:
         static_strands, moving_items, groups = _classify_mengmeng(guides, feet, transform_fn)
     else:

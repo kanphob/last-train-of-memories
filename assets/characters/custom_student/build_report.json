@@ -69,12 +69,12 @@
       "source_triangles": 22435
     },
     "NewGuideHair": {
-      "source_vertices": 26842,
-      "source_triangles": 33072
+      "source_vertices": 26968,
+      "source_triangles": 33244
     },
     "NewLooseHair": {
-      "source_vertices": 30090,
-      "source_triangles": 37180
+      "source_vertices": 30225,
+      "source_triangles": 37348
     },
     "OriginalBra": {
       "source_vertices": 3314,
@@ -134,7 +134,7 @@
   "side_hair_coverage": "VaM VAB scalp, bangs, side locks and tail guides",
   "loose_hair": {
     "nape": 8,
-    "rear_sweep": 726,
+    "rear_sweep": 729,
     "crown": 0,
     "tail": 4
   },
@@ -250,8 +250,8 @@
         "kind": "nape"
       }
     ],
-    "static_lobes": 726,
-    "moving_strands": 735,
+    "static_lobes": 729,
+    "moving_strands": 738,
     "primary_hair_id": "Dnaddr:Lateral horsetail_01",
     "design": "converted VaM VAB hair guides with fitted SpringHair chains",
     "forehead_clearance_m": 0.008,

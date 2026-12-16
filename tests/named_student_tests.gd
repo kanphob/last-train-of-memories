@@ -92,6 +92,8 @@ func _run() -> void:
 		if index == 2:
 			lab.yaw = PI; lab.distance = 2.0
 			await _capture(lab, "nanako_rear")
+			lab.yaw = PI - .35; lab.distance = .75
+			await _capture(lab, "nanako_hair_root")
 		lab.search.text = "Female Walk"
 		lab.search.text_changed.emit(lab.search.text)
 		lab.motions.item_selected.emit(0)

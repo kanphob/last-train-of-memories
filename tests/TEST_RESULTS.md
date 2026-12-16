@@ -1,5 +1,11 @@
 # Phase 1 test results
 
+## Nanako rear hairline — 2026-12-16
+
+The user-provided close-up exposed a gap beside Nanako's ponytail root. The source-derived rear scalp surface now overlaps that attachment, and three short source-anchored locks cover the lower join. The forehead, ear exclusion, Mengmeng model and VN portraits were left unchanged. A pre-change local rollback is in ignored `.rollback/nanako_hair_root_20261216/`.
+
+Godot 4.8 native Character Lab **34 rendered checks passed**, including the new `nanako_hair_root.png` close-up (`nanako-root-named.log`). Hair motion **24 checks passed** (`nanako-root-hair-motion.log`). The final local Web export passed the existing size guard at **92,323,708 bytes PCK** (`nanako-root-web-export.log`). The close-up and front face were visually inspected after the final build. Extreme unsampled poses may still reveal card intersections; no 10-player performance test or remote Pages deployment was run.
+
 ## Mengmeng blouse lift and Nanako hair repair — 2026-12-16
 
 Rebuilt both named models with the original local OBJ/VAR inputs using Blender 5.3.1, then reimported and regenerated their Godot 4.8 wrappers. Mengmeng's original blouse has a bounded 18.29 mm maximum front-surface displacement across 4,276 vertices; no additional front panel or body mesh replacement. Her chest depth scale changed from 0.81 to 0.86. Nanako retains the source fringe and 11 spring chains, with 726 fixed and 735 moving source-derived hair strands. New interpolated nape locks fill the central gap visible in the rear capture. A scoped pre-change rollback is in ignored `.rollback/nanako_groom_mengmeng_blouse_20261216/`.

@@ -2,6 +2,8 @@
 
 Active definition/model files are **nanako.tres**, **nanako.glb** and **nanako.scn**; stable identity remains `custom_student_01`. Debug courtyard/Scene 03 and the original F6 review now reference `nanako.tres`. The requested **Dnaddr.Nanako_v2_P_26_6_30.1.var** supplies skin/makeup and scalp grooms; native spring chains replace VaM simulation. The original `OriginalBra` and `OriginalUnderwear` from **YameteOuji.Under_BraPanty_SetA01_P.2** are fitted under the opaque uniform. Brown eyes and the separate black-haired VN portraits remain. The latest source-guide conversion keeps her fringe, increases side/tail volume and fills the rear nape gap with locks interpolated between the source guides. It retains the same 11 local spring chains. Old `heroine_*` files and older instructions below are retained for rollback context; active regeneration uses `tools/prepare_named_students.gd` (legacy prepare commands delegate to it). See [Character Lab](../../../CHARACTER_LAB.md) for current controls, rebuilding, source limits and tests.
 
+The current hairline pass adds a smooth overlap to the rear scalp beside the side ponytail and three short source-anchored locks beneath it. The close-up capture is `test-results/nanako_hair_root.png`; the face and separate VN portraits remain unchanged.
+
 # Custom Student 01 — independent character
 
 This character uses the user's OBJ/MTL and matching local VaM assets. **Debug mode now casts her as the courtyard classmate and Scene 03 heroine**, with her own VN portrait set. Main mode retains the original VRM cast; the male player is unchanged in both modes. It contains no old VRM body, skeleton or hair. Its detailed VN sprites remain separate assets linked to this identity.
