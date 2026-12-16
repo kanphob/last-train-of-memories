@@ -1,12 +1,21 @@
 # Browser build and GitHub Pages
 
+## Current local Character Lab build — 2026-12-16
+
+Main/Debug includes the four-character Lab, all 150 compact archived takes, Nanako's selected VAR look and Mengmeng's separate supplied appearance. Debug Courtyard contains Nanako plus a labelled, idle Mengmeng art showcase. Character definitions and compressed native scenes have named filenames; raw GLB/legacy wrapper duplicates and VAR/DCC inputs are excluded. The old wrappers are retained locally for rollback context.
+
+Final local payload: **100,912,272 bytes PCK (96.24 MiB)** and **32,012,415 bytes WASM** before HTTP compression. The existing Web-only texture compiler now handles both custom characters: Nanako retains 768px color/512px detail limits; Mengmeng uses 512px color/384px detail, while face base/makeup remain up to 1024px for both. Native imports retain the 2K budget and source images are unchanged. The 100 MiB guard remains enabled. Source OBJ/MTL, VAR/VAB, Blender files and source FBX are not required by the exported game.
+
+Windows/native, localhost three-process ENet and browser smoke checks are recorded in `tests/TEST_RESULTS.md`. This is a local build/checkpoint; it has not been pushed or deployed to Pages. Browser play remains solo; native ENet remains the co-op transport. Rebuilds and source limitations are in [Character Lab](CHARACTER_LAB.md).
+
+
 Current Main/Debug, custom-student and facial update is verified locally but **not yet published**. The pending upload was cancelled at the user's request to accumulate larger progress before pushing. The public site still runs commit `989f9bb`; test the current local export at <http://127.0.0.1:8765/> while the local server is running.
 
 Target: <https://kanphob.github.io/last-train-of-memories/>. Publishing source: `main`, GitHub Actions workflow `.github/workflows/pages.yml`. GitHub repository Settings → Pages must use **GitHub Actions** as its source. The workflow builds and uploads the actual Godot export; a successful `deploy` job supplies the live URL.
 
 ## Scope
 
-Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's new student has brown irises, closer bangs and a continuous opaque blouse front. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **98,950,772 bytes (94.37 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
+Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's Nanako keeps brown irises and uses source garments without an added chest panel. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **98,950,772 bytes (94.37 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
 
 The browser offers **Main** and **Debug** tabs. Main runs the normal courtyard and original VRM cast. Debug exposes the Scene 03 prototype, new-character courtyard/E conversation, 3-pose portrait preview, animation/hair Character Lab and experimental inventory/diagnostics. Debug uses the actual `custom_student_01` 3D rig as classmate and story heroine, with matching black-haired portraits; the protagonist stays male. Planned farming/school/housing are explicitly marked unimplemented. Leave a session to choose another mode.
 

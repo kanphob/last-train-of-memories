@@ -11,7 +11,7 @@ const RECOVERY: Dictionary[String, Dictionary] = {
 }
 
 func _run() -> void:
-	for file: String in ["res://assets/characters/male_student.tres", "res://assets/characters/female_student.tres", "res://assets/characters/custom_student/heroine_definition.tres"]:
+	for file: String in ["res://assets/characters/male_student.tres", "res://assets/characters/female_student.tres", "res://assets/characters/custom_student/nanako.tres"]:
 		var definition := load(file) as CharacterDefinition
 		var target := definition.gameplay_model.instantiate() as Node3D
 		root.add_child(target)

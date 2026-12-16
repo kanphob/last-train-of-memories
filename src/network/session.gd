@@ -122,6 +122,7 @@ func _create_world() -> void:
 	if debug_mode:
 		var visual := world.get_node("Classmate/Visual") as CharacterPresentation
 		visual.definition = DebugContent.student()
+		DebugContent.add_showcase(world)
 	add_child(world)
 
 func _spawn_point(slot: int) -> Vector3:

@@ -1,5 +1,5 @@
 extends SceneTree
-const DEFINITION: String = "res://assets/characters/custom_student/heroine_definition.tres"
+const DEFINITION: String = "res://assets/characters/custom_student/nanako.tres"
 var failures: int = 0
 
 func _initialize() -> void:

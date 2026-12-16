@@ -1,0 +1,22 @@
+[
+  {
+    "file": "femalecustom.obj",
+    "sha256": "0417C75E02B6809E4AA217D9ABC15D4B9838801282A72F615C1A2B1B0D3CDBF6",
+    "bytes": 4647434
+  },
+  {
+    "file": "femalecustom_skinned.obj",
+    "sha256": "BA719B1E10123013757453E4A7D54E84F8B0C21382154EF5106E7B30E13AAD00",
+    "bytes": 4647155
+  },
+  {
+    "file": "femalecustom.mtl",
+    "sha256": "B7AE07BD2D9CCE36089ADA2A36B7454A7DB45EAFE812518BECA623BD80F957D7",
+    "bytes": 2164
+  },
+  {
+    "file": "femalecustom_skinned.mtl",
+    "sha256": "B7AE07BD2D9CCE36089ADA2A36B7454A7DB45EAFE812518BECA623BD80F957D7",
+    "bytes": 2164
+  }
+]

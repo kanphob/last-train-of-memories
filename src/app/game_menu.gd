@@ -38,7 +38,7 @@ func _ready() -> void:
 	_button(debug, "Scene 03 — เนื้อเรื่อง + นางเอกใหม่", func() -> void: play_requested.emit(true, true))
 	_button(debug, "Debug Courtyard — ทดสอบคุยกับตัวละครใหม่", func() -> void: play_requested.emit(true, false))
 	_button(debug, "Portrait Preview — 3 ท่าทาง", func() -> void: portraits_requested.emit())
-	_button(debug, "Character Lab — แอนิเมชัน / สปริงผม", func() -> void: review_requested.emit())
+	_button(debug, "Character Lab — สลับตัว / ทุกแอนิเมชัน", func() -> void: review_requested.emit())
 	_note(debug, "ยังไม่มีระบบเล่น: Farming · School simulation · House building")
 	address = LineEdit.new()
 	address.text = "127.0.0.1"

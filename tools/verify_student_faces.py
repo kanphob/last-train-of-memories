@@ -7,7 +7,7 @@ from pathlib import Path
 
 def verify():
     root = Path(__file__).resolve().parents[1]
-    data = (root/'assets/characters/custom_student/heroine_skinned.glb').read_bytes()
+    data = (root/'assets/characters/custom_student/nanako.glb').read_bytes()
     length = struct.unpack_from('<I', data, 12)[0]
     document = json.loads(data[20:20+length])
     mesh = next(m for m in document['meshes'] if m.get('extras', {}).get('targetNames') == ['Talk', 'Smile', 'Curious', 'Concern'])

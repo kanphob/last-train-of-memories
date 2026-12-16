@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="CharacterRoster" load_steps=7 format=3]
+[ext_resource type="Script" path="res://src/lab/character_roster.gd" id="1"]
+[ext_resource type="Resource" path="res://assets/characters/male_student.tres" id="2"]
+[ext_resource type="Resource" path="res://assets/characters/female_student.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/characters/custom_student/nanako.tres" id="4"]
+[ext_resource type="Resource" path="res://assets/characters/imported_student_02/mengmeng.tres" id="5"]
+[ext_resource type="Script" path="res://src/character/character_definition.gd" id="6"]
+[resource]
+script = ExtResource("1")
+characters = Array[ExtResource("6")]([ExtResource("2"), ExtResource("3"), ExtResource("4"), ExtResource("5")])

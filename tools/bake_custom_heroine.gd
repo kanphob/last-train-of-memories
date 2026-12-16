@@ -2,7 +2,7 @@ extends "res://tools/bake_walk_animations.gd"
 ## Reuse all original motion takes, retargeted to the fitted OBJ skeleton.
 
 func _run() -> void:
-	var target := load("res://assets/characters/custom_student/heroine_runtime.tscn").instantiate() as Node3D
+	var target := load("res://assets/characters/custom_student/nanako.scn").instantiate() as Node3D
 	root.add_child(target)
 	var skeleton := target.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
 	var mapping: Dictionary = target.get_meta("humanoid_bones")

@@ -19,12 +19,17 @@ uniform float surface_specular : hint_range(0.0, 1.0) = 0.25;
 uniform bool use_hair_colors = false;
 uniform vec4 hair_root : source_color = vec4(0.008, 0.008, 0.01, 1.0);
 uniform vec4 hair_tip : source_color = vec4(0.03, 0.03, 0.035, 1.0);
+uniform float hair_rolloff = 1.0;
 
 void fragment() {
 	vec4 base = base_color;
 	if (use_base_texture) { base *= texture(base_texture, UV); }
 	ALBEDO = base.rgb;
-	if (use_hair_colors) { ALBEDO = mix(hair_root.rgb, hair_tip.rgb, smoothstep(0.0, 1.0, UV.y)); }
+	if (use_hair_colors) {
+		float t = clamp(UV.y, 0.0, 1.0);
+		float blend = hair_rolloff > 1.01 ? (1.0 - pow(1.0 - t, hair_rolloff)) : smoothstep(0.0, 1.0, t);
+		ALBEDO = mix(hair_root.rgb, hair_tip.rgb, blend);
+	}
 	if (use_makeup_texture) {
 		vec4 makeup = texture(makeup_texture, UV);
 		ALBEDO = mix(ALBEDO, makeup.rgb, makeup.a * makeup_strength);

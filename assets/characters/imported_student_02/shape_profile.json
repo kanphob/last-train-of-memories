@@ -1,0 +1,18 @@
+{
+  "id": "mengmeng_original_01",
+  "description": "Preserve Mengmeng's original OBJ proportions with matching school uniform.",
+  "width_scale": 1.0,
+  "depth_scale": 1.0,
+  "full_region_half_width_m": 0.2,
+  "unchanged_arm_start_m": 0.34,
+  "lower_fade_m": [
+    0.1,
+    0.26
+  ],
+  "upper_fade_m": [
+    1.4,
+    1.54
+  ],
+  "depth_center_m": 0.005,
+  "tuck_blouse": true
+}

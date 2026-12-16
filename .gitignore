@@ -7,6 +7,14 @@ test-results/
 assets/library/var/source/
 assets/characters/custom_student/dcc/*.blend1
 tools/__pycache__/
+assets/characters/imported_student_02/source/
+assets/characters/imported_student_02/dcc/
+assets/characters/imported_student_02/vam_source/*.vab
+assets/characters/imported_student_02/vam_source/*.vaj
+assets/characters/imported_student_02/vam_source/full_preset.json
+assets/characters/imported_student_02/heroine_skinned*
+assets/characters/imported_student_02/student_runtime.scn
+assets/characters/imported_student_02/definition.tres
 
 # Local source archives and generated builds.
 build/

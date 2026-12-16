@@ -41,6 +41,8 @@ func _run() -> void:
 	npc = session.world.get_node("Classmate/Visual")
 	_check(session.debug_mode and main.menu.modes.current_tab == 1, "debug_launch_sets_session_mode")
 	_check(npc.definition.identity_id == &"custom_student_01" and npc.model.get_meta("independent_rig", false), "debug_world_has_actual_new_rig")
+	var showcase := session.world.get_node("MengmengShowcase/Visual") as CharacterPresentation
+	_check(showcase.definition.identity_id == &"custom_student_02" and not showcase.is_fallback, "debug_courtyard_contains_mengmeng_art_showcase")
 	_check(main.debug_label.visible and main.debug_story_button.visible and main.debug_inventory_button.visible, "debug_shows_diagnostics_and_prototypes")
 	var definition := DebugContent.student()
 	session.local_player().position = session.world.get_node("Classmate").position + Vector3(0, 0.06, 2.2)

@@ -1,10 +1,15 @@
 class_name DebugContent
 extends RefCounted
 ## Optional experimental casting. Never mutates the production definitions/story.
-const STUDENT_PATH: String = "res://assets/characters/custom_student/heroine_definition.tres"
+const STUDENT_PATH: String = "res://assets/characters/custom_student/nanako.tres"
 
 static func student() -> CharacterDefinition:
 	return load(STUDENT_PATH) as CharacterDefinition
+
+static func add_showcase(world: Node3D) -> void:
+	# Static art review, instantiated equally on each Debug peer. No NPC service,
+	# dialogue ownership, replicated state or production-world casting changes.
+	world.add_child(load("res://scenes/characters/mengmeng_showcase.tscn").instantiate())
 
 static func story(base: DialogueConversation) -> DialogueConversation:
 	var result := base.duplicate(true) as DialogueConversation

@@ -3,6 +3,7 @@
   "independent_rig": true,
   "existing_character_dependencies": [],
   "body_source": "femalecustom.obj",
+  "source_body_sha256": "7bb57338cc528b02d22f0bf531bab70020a49a0cc872ef933dfc10c6660b1332",
   "rigging": "54 mapped humanoid bones plus spring hair chains; normalized anatomical weights and barycentric garment transfer",
   "humanoid_bones": {
     "hips": "Student_hips",
@@ -61,19 +62,19 @@
     "rightLittleDistal": "Student_rightLittleDistal"
   },
   "bones": 97,
-  "hair_guides_rebuilt": 0,
+  "hair_guides_rebuilt": 8,
   "runtime_meshes": {
     "StudentBody": {
       "source_vertices": 12793,
       "source_triangles": 22435
     },
     "NewGuideHair": {
-      "source_vertices": 4518,
-      "source_triangles": 8828
+      "source_vertices": 10210,
+      "source_triangles": 12392
     },
     "NewLooseHair": {
-      "source_vertices": 6620,
-      "source_triangles": 13120
+      "source_vertices": 11274,
+      "source_triangles": 13588
     },
     "OriginalStockings": {
       "source_vertices": 3615,
@@ -114,18 +115,18 @@
   },
   "max_influences": 4,
   "clothing": "original preset blouse, ribbon, skirt and loafers from VAB geometry/UV/wrap data",
-  "hair": "fresh volumetric shell, layered fringe, side lobes and four-lobe ponytail; no old groom geometry or VRM parts",
+  "hair": "converted VaM VAB hair guides with SpringHair chains",
   "makeup": "original face diffuse plus independent alpha makeup texture in Godot",
-  "source_preset": "Saves/Person/full/1797353704.json",
+  "source_preset": "Dnaddr.Nanako_v2_P_26_6_30.1.var:/Saves/scene/Nanako_v2_P_26.6.30.json",
   "var_materials": true,
   "stockings": true,
   "eye_overlays": 4,
-  "head_fit_revision": 6,
+  "head_fit_revision": 7,
   "cap_ear_polygons": 0,
-  "side_hair_coverage": "new volume design with ear openings and layered side locks",
+  "side_hair_coverage": "VaM VAB scalp, bangs, side locks and tail guides",
   "loose_hair": {
     "nape": 8,
-    "rear_sweep": 16,
+    "rear_sweep": 352,
     "crown": 0,
     "tail": 4
   },
@@ -241,10 +242,12 @@
         "kind": "nape"
       }
     ],
-    "static_lobes": 16,
-    "design": "fresh volume shell, forehead-fitted fringe and four-lobe side ponytail",
+    "static_lobes": 352,
+    "moving_strands": 361,
+    "primary_hair_id": "Dnaddr:Lateral horsetail_01",
+    "design": "converted VaM VAB hair guides with fitted SpringHair chains",
     "forehead_clearance_m": 0.008,
-    "fringe_max_inset_m": 0.053
+    "fringe_max_inset_m": 0.0
   },
   "shape_profile": {
     "id": "student_slender_01",
@@ -273,6 +276,7 @@
   },
   "appearance": {
     "iris_color": "6b4028",
+    "primary_hair_id": "Dnaddr:Lateral horsetail_01",
     "blouse_fit": "source blouse; no added front panel or lining",
     "blouse_normal_strength": 0.08,
     "blouse_roughness": 0.88,
@@ -289,6 +293,6 @@
     "hands rigid to wrist; facial shapes are an initial pass without voice-based lipsync",
     "spring hair uses approximate head/ear/neck/chest colliders, without strand self-collision or cloth simulation",
     "runtime covered skin removed; complete weighted base retained in blend",
-    "source Nanako package metadata CC BY-NC-SA; clothing CC BY; see provenance"
+    "source VAR package metadata retained in manifest"
   ]
 }

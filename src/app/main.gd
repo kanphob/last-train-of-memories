@@ -229,12 +229,13 @@ func _launch_portraits() -> void:
 func _launch_lab() -> void:
 	if session.active or is_instance_valid(character_lab):
 		return
-	character_lab = load("res://scenes/characters/custom_student.tscn").instantiate() as Node3D
+	character_lab = load("res://scenes/characters/character_lab.tscn").instantiate() as Node3D
 	add_child(character_lab)
 	menu.hide(); menu_backdrop.hide()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	var back := _button(character_lab.get_node("CanvasLayer"), "กลับเมนู / Back to menu", _close_lab)
-	back.position = Vector2(24, 142)
+	back.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	back.offset_left = -210; back.offset_top = 18; back.offset_right = -18; back.offset_bottom = 56
 
 func _close_lab() -> void:
 	if not is_instance_valid(character_lab):

@@ -23,7 +23,7 @@ func _hip_y(animation: Animation, time: float) -> float:
 
 func _run() -> void:
 	root.size = Vector2i(1280, 720)
-	for file: String in ["res://assets/characters/male_student.tres", "res://assets/characters/female_student.tres", "res://assets/characters/custom_student/heroine_definition.tres"]:
+	for file: String in ["res://assets/characters/male_student.tres", "res://assets/characters/female_student.tres", "res://assets/characters/custom_student/nanako.tres"]:
 		var definition := load(file) as CharacterDefinition
 		var library := definition.authored_animations
 		var fall := library.get_animation("FallForward")

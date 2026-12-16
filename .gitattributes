@@ -3,3 +3,4 @@
 assets/characters/custom_student/heroine_skinned.glb filter=lfs diff=lfs merge=lfs -text
 assets/characters/custom_student/textures/face_normal.png filter=lfs diff=lfs merge=lfs -text
 assets/characters/custom_student/heroine_skinned_face_normal.png filter=lfs diff=lfs merge=lfs -text
+assets/characters/imported_student_02/textures/torso_base.png filter=lfs diff=lfs merge=lfs -text

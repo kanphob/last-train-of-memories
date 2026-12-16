@@ -1,7 +1,7 @@
 [gd_scene load_steps=6 format=3]
 [ext_resource type="Script" path="res://src/character/custom_student_preview.gd" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/characters/humanoid.tscn" id="2"]
-[ext_resource type="Resource" path="res://assets/characters/custom_student/heroine_definition.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/characters/custom_student/nanako.tres" id="3"]
 [sub_resource type="Environment" id="Environment"]
 background_mode = 1
 background_color = Color(0.55, 0.65, 0.70, 1)

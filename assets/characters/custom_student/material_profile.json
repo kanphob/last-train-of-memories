@@ -1,5 +1,5 @@
 {
-  "preset": "Saves/Person/full/1797353704.json",
+  "preset": "Dnaddr.Nanako_v2_P_26_6_30.1.var:/Saves/scene/Nanako_v2_P_26.6.30.json",
   "body_maps": {
     "faceDiffuseUrl": "textures/face_base.png",
     "faceDecalUrl": "textures/face_makeup.png",
@@ -49,7 +49,7 @@
       "Global Illumination Filter": "0.101611",
       "Specular Bumpiness": "1.117954",
       "Irises": "Color 47",
-      "customTexture_BumpMap": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/！！！！！！！！美瞳+睫毛+化妆+阴毛+舌头/！！美瞳makeup/Normals/d_eyes-Dummy-01_N.jpg",
+      "customTexture_BumpMap": "SELF:/Custom/Atom/Person/Textures/！！！！！！！！美瞳+睫毛+化妆+阴毛+舌头/！！美瞳makeup/Normals/d_eyes-Dummy-01_N.jpg",
       "Diffuse Color": {
         "h": "0.3365833",
         "s": "0.4400881",
@@ -86,7 +86,7 @@
     },
     "mouth": {
       "id": "mouth",
-      "customTexture_MainTex": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/Tongue map.jpg"
+      "customTexture_MainTex": "SELF:/Custom/Atom/Person/Textures/Fei_HD_1.14/Tongue map.jpg"
     },
     "tongue": {
       "id": "tongue",
@@ -96,8 +96,8 @@
       "Global Illumination Filter": "0.4831478",
       "Diffuse Bumpiness": "0.5875614",
       "Specular Bumpiness": "0.3119139",
-      "customTexture_MainTex": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthD3.jpg",
-      "customTexture_BumpMap": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthDisplace.jpg",
+      "customTexture_MainTex": "SELF:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthD3.jpg",
+      "customTexture_BumpMap": "SELF:/Custom/Atom/Person/Textures/Fei_HD_1.14/mouthDisplace.jpg",
       "Diffuse Color": {
         "h": "0.08021466",
         "s": "0",
@@ -160,11 +160,11 @@
         "customTexture6TileY": "1",
         "customTexture6OffsetX": "0",
         "customTexture6OffsetY": "0",
-        "customTexture_MainTex": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_diffuse_gre.png",
+        "customTexture_MainTex": "YameteOuji.Under_PantyhoseWaistReinforced.latest:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_diffuse_gre.png",
         "customTexture_SpecTex": "YameteOuji_Under_PantyhoseWaist_tex_roughness.png",
         "customTexture_GlossTex": "YameteOuji_Under_PantyhoseWaist_tex_roughness.png",
-        "customTexture_AlphaTex": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_alpha2.png",
-        "customTexture_BumpMap": "YameteOuji.Under_PantyhoseWaistReinforced.1:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_normal.png",
+        "customTexture_AlphaTex": "YameteOuji.Under_PantyhoseWaistReinforced.latest:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_alpha2.png",
+        "customTexture_BumpMap": "YameteOuji.Under_PantyhoseWaistReinforced.latest:/Custom/Clothing/Female/YameteOuji/YameteOuji_Under_PantyhoseWaistReinforced01/YameteOuji_Under_PantyhoseWaistReinforced02_tex_normal.png",
         "customTexture_DecalTex": "",
         "simTexture": "",
         "Diffuse Color": {
@@ -999,9 +999,9 @@
       "spreadMidpoint": "0.8000503",
       "spreadCurvePower": "1",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1090,9 +1090,9 @@
       "spreadMidpoint": "0.1364722",
       "spreadCurvePower": "1.631242",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1181,9 +1181,9 @@
       "spreadMidpoint": "0.6770537",
       "spreadCurvePower": "1",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1200,97 +1200,6 @@
         "h": "0",
         "s": "0",
         "v": "0.0620879"
-      }
-    },
-    "Dnaddr:YM-KJL-07": {
-      "id": "Dnaddr:YM-KJL-07Sim",
-      "styleModeAllowControlOtherNodes": "false",
-      "styleModeShowCurls": "false",
-      "styleModeShowTool1": "true",
-      "styleModeShowTool2": "true",
-      "styleModeShowTool3": "false",
-      "styleModeShowTool4": "false",
-      "simulationEnabled": "false",
-      "collisionEnabled": "false",
-      "usePaintedRigidity": "false",
-      "curlAllowReverse": "false",
-      "curlAllowFlipAxis": "true",
-      "styleJointsSearchDistance": "0.01",
-      "styleModeCollisionRadius": "0.004",
-      "styleModeCollisionRadiusRoot": "0.002",
-      "styleModeGravityMultiplier": "0.792856",
-      "styleModeUpHairPullStrength": "0.2",
-      "collisionRadius": "0.008",
-      "collisionRadiusRoot": "0.004",
-      "drag": "0.1",
-      "rootRigidity": "0.2",
-      "mainRigidity": "0.01",
-      "tipRigidity": "0",
-      "rigidityRolloffPower": "8",
-      "friction": "0.2",
-      "gravityMultiplier": "1",
-      "weight": "1.5",
-      "iterations": "1",
-      "cling": "0.5",
-      "clingRolloff": "1",
-      "snap": "0.2",
-      "bendResistance": "0.2",
-      "colorRolloff": "0",
-      "diffuseSoftness": "0.1",
-      "primarySpecularSharpness": "160",
-      "secondarySpecularSharpness": "64",
-      "specularShift": "0.9674215",
-      "fresnelPower": "8",
-      "fresnelAttenuation": "0.2",
-      "randomColorPower": "2",
-      "randomColorOffset": "0.3",
-      "IBLFactor": "0.5",
-      "normalRandomize": "0",
-      "curlX": "0.1850281",
-      "curlY": "0.151765",
-      "curlZ": "0.1268738",
-      "curlScale": "0.06098645",
-      "curlScaleRandomness": "1.311176",
-      "curlFrequency": "8.843388",
-      "curlFrequencyRandomness": "0.6730515",
-      "curlNormalAdjust": "-0.01313156",
-      "curlRoot": "0",
-      "curlMid": "0.3907987",
-      "curlTip": "0.531766",
-      "curlMidpoint": "0.5",
-      "curlCurvePower": "1",
-      "length1": "0.5335279",
-      "length2": "0.5548448",
-      "length3": "0.4748544",
-      "width": "6.060899E-05",
-      "curveDensity": "38",
-      "hairMultiplier": "7",
-      "maxSpread": "0.025",
-      "spreadRoot": "0.8884428",
-      "spreadMid": "1",
-      "spreadTip": "1",
-      "spreadMidpoint": "0.5",
-      "spreadCurvePower": "1",
-      "wind": [
-        "0",
-        "0",
-        "0"
-      ],
-      "shaderType": "Quality",
-      "rootColor": {
-        "h": "0.02257549",
-        "s": "0.634712",
-        "v": "0.0661273"
-      },
-      "tipColor": {
-        "h": "0.08013621",
-        "s": "0.3616325",
-        "v": "0.1175067"
-      },
-      "specularColor": {
-        "h": "0",
-        "s": "0",
-        "v": "0.5057929"
       }
     },
     "Dnaddr:BF-01": {
@@ -1454,9 +1363,9 @@
       "spreadMidpoint": "0.6130946",
       "spreadCurvePower": "1.559033",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1473,97 +1382,6 @@
         "h": "0",
         "s": "0",
         "v": "0.1187943"
-      }
-    },
-    "Dnaddr:tp022": {
-      "id": "Dnaddr:tp022Sim",
-      "styleModeAllowControlOtherNodes": "false",
-      "styleModeShowCurls": "false",
-      "styleModeShowTool1": "true",
-      "styleModeShowTool2": "false",
-      "styleModeShowTool3": "false",
-      "styleModeShowTool4": "false",
-      "simulationEnabled": "true",
-      "collisionEnabled": "true",
-      "usePaintedRigidity": "true",
-      "curlAllowReverse": "false",
-      "curlAllowFlipAxis": "false",
-      "styleJointsSearchDistance": "0.01",
-      "styleModeCollisionRadius": "0.004",
-      "styleModeCollisionRadiusRoot": "0.002",
-      "styleModeGravityMultiplier": "0",
-      "styleModeUpHairPullStrength": "0.2",
-      "collisionRadius": "0.01243743",
-      "collisionRadiusRoot": "0.001",
-      "drag": "0.07730588",
-      "rootRigidity": "0.9139285",
-      "mainRigidity": "0.1597136",
-      "tipRigidity": "1",
-      "rigidityRolloffPower": "9.156207",
-      "friction": "0.2",
-      "gravityMultiplier": "1",
-      "weight": "0.9694591",
-      "iterations": "1.605218",
-      "cling": "0",
-      "clingRolloff": "0.1995929",
-      "snap": "0.2492645",
-      "bendResistance": "0.2",
-      "colorRolloff": "1.657905",
-      "diffuseSoftness": "0.1",
-      "primarySpecularSharpness": "35.10741",
-      "secondarySpecularSharpness": "27.71624",
-      "specularShift": "0.4",
-      "fresnelPower": "8",
-      "fresnelAttenuation": "0.2",
-      "randomColorPower": "2.525716",
-      "randomColorOffset": "0.3",
-      "IBLFactor": "0.5",
-      "normalRandomize": "0.01294918",
-      "curlX": "0.05935894",
-      "curlY": "0.05941433",
-      "curlZ": "0.07043359",
-      "curlScale": "0.3588384",
-      "curlScaleRandomness": "1",
-      "curlFrequency": "0.3923746",
-      "curlFrequencyRandomness": "0.9014347",
-      "curlNormalAdjust": "-0.0001441296",
-      "curlRoot": "0",
-      "curlMid": "0.3964776",
-      "curlTip": "0.4617348",
-      "curlMidpoint": "0.5648664",
-      "curlCurvePower": "0.7550991",
-      "length1": "1",
-      "length2": "1",
-      "length3": "1",
-      "width": "8.94398E-05",
-      "curveDensity": "20",
-      "hairMultiplier": "16",
-      "maxSpread": "0.02490972",
-      "spreadRoot": "1",
-      "spreadMid": "0.6465453",
-      "spreadTip": "0.2722849",
-      "spreadMidpoint": "0.3403545",
-      "spreadCurvePower": "1.609657",
-      "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
-      ],
-      "shaderType": "Quality",
-      "rootColor": {
-        "h": "0.07936508",
-        "s": "0.6889396",
-        "v": "0.02669501"
-      },
-      "tipColor": {
-        "h": "0.083097",
-        "s": "0.4902395",
-        "v": "0.3805701"
-      },
-      "specularColor": {
-        "h": "0.07041564",
-        "s": "0.6387291",
-        "v": "1"
       }
     },
     "Dnaddr:Bangs_029-2": {
@@ -1636,9 +1454,9 @@
       "spreadMidpoint": "0.5266407",
       "spreadCurvePower": "4.142853",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1727,9 +1545,9 @@
       "spreadMidpoint": "0.8484276",
       "spreadCurvePower": "9.150164",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1818,9 +1636,9 @@
       "spreadMidpoint": "1",
       "spreadCurvePower": "1.631242",
       "wind": [
-        "1.41092",
-        "0.1110882",
-        "-1.55829"
+        "2.746448",
+        "-0.5852494",
+        "-3.630203"
       ],
       "shaderType": "Quality",
       "rootColor": {
@@ -1842,82 +1660,82 @@
   },
   "morphs": [
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_base_wth.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_base_wth.vmi",
       "name": "0phm_tongue_base_wth",
       "value": "-0.6096792"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_bend_b.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_bend_b.vmi",
       "name": "0phm_tongue_bend_b",
       "value": "0.0181601"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_D.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_D.vmi",
       "name": "0phm_tongue_D",
       "value": "0.5790102"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_E.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_E.vmi",
       "name": "0phm_tongue_E",
       "value": "0.5204154"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_i.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_i.vmi",
       "name": "0phm_tongue_i",
       "value": "-0.08228445"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_in.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_in.vmi",
       "name": "0phm_tongue_in",
       "value": "0.7966769"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_K.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_K.vmi",
       "name": "0phm_tongue_K",
       "value": "0.3960643"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_long.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_long.vmi",
       "name": "0phm_tongue_long",
       "value": "0.2705053"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_T.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_T.vmi",
       "name": "0phm_tongue_T",
       "value": "0.02774715"
     },
     {
-      "uid": "VL_13.Morph_Phonemes2.1:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_tip_a.vmi",
+      "uid": "VL_13.Morph_Phonemes2.latest:/Custom/Atom/Person/Morphs/female/VL_13/phm/0phm_tongue_tip_a.vmi",
       "name": "0phm_tongue_tip_a",
       "value": "-0.2736357"
     },
     {
-      "uid": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Reach L Hand.vmi",
+      "uid": "ascorad.asco_HandMorphs.latest:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Reach L Hand.vmi",
       "name": "asco - Reach L Hand",
       "value": "1"
     },
     {
-      "uid": "ascorad.asco_HandMorphs.3:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Relaxed R Hand.vmi",
+      "uid": "ascorad.asco_HandMorphs.latest:/Custom/Atom/Person/Morphs/female/asco - Hand Morphs/asco - Relaxed R Hand.vmi",
       "name": "asco - Relaxed R Hand",
       "value": "1"
     },
     {
-      "uid": "AshAuryn.Expressions.6:/Custom/Atom/Person/Morphs/female/ASHAURYN OFFICIAL/LEGACY/EXPRESSIONS/AshAuryn_tongue1.vmi",
+      "uid": "AshAuryn.Expressions.latest:/Custom/Atom/Person/Morphs/female/ASHAURYN OFFICIAL/LEGACY/EXPRESSIONS/AshAuryn_tongue1.vmi",
       "name": "AA_L - Tongue 1",
       "value": "0.03670431"
     },
     {
-      "uid": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Body-2026-01-7--17_00_21.169.vmi",
+      "uid": "SELF:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Body-2026-01-7--17_00_21.169.vmi",
       "name": "Dnaddr_Nanako_v2.1_26.6-Body",
       "value": "1"
     },
     {
-      "uid": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Head-2026-01-7--17_00_21.169.vmi",
+      "uid": "SELF:/Custom/Atom/Person/Morphs/female/Dnaddr_Nanako_v2.1_26.6-Head-2026-01-7--17_00_21.169.vmi",
       "name": "Dnaddr_Nanako_v2.1_26.6-Head",
       "value": "1"
     },
     {
-      "uid": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female_genitalia/Dnaddr_Nanako_v2_26.6-2026-01-7--16_56_05.240-Genital.vmi",
+      "uid": "SELF:/Custom/Atom/Person/Morphs/female_genitalia/Dnaddr_Nanako_v2_26.6-2026-01-7--16_56_05.240-Genital.vmi",
       "name": "Dnaddr_Nanako_v2_26.6 Genital",
       "value": "1"
     },
@@ -1929,12 +1747,12 @@
     {
       "uid": "Breast Impact Front1 Left",
       "name": "Breast Impact Front1 Left",
-      "value": "0.02981842"
+      "value": "0.08267927"
     },
     {
       "uid": "Breast Impact Front1 Right",
       "name": "Breast Impact Front1 Right",
-      "value": "0.0429759"
+      "value": "0.05553854"
     },
     {
       "uid": "Left Fingers Fist",
@@ -1982,29 +1800,34 @@
       "value": "0.02313957"
     },
     {
-      "uid": "Dnaddr.Nanako_v2_P_26_6_30.1:/Custom/Atom/Person/Morphs/female/Cute smile 01-ce1d05ac.vmi",
+      "uid": "SELF:/Custom/Atom/Person/Morphs/female/Cute smile 01-ce1d05ac.vmi",
       "name": "Cute smile 01",
       "value": "0.08544183"
     },
     {
+      "uid": "Smile Full Face",
+      "name": "Smile Full Face",
+      "value": "0.2490703"
+    },
+    {
       "uid": "Eyelids Bottom Up Left",
       "name": "Eyelids Bottom Up Left",
-      "value": "0.06661566"
+      "value": "0.07140906"
     },
     {
       "uid": "Eyelids Bottom Up Right",
       "name": "Eyelids Bottom Up Right",
-      "value": "0.06649604"
+      "value": "0.07129347"
     },
     {
       "uid": "Eyelids Top Up Left",
       "name": "Eyelids Top Up Left",
-      "value": "0.199847"
+      "value": "0.2142272"
     },
     {
       "uid": "Eyelids Top Up Right",
       "name": "Eyelids Top Up Right",
-      "value": "0.1994881"
+      "value": "0.2138804"
     },
     {
       "uid": "Eyes Closed Left",
@@ -2059,6 +1882,7 @@
   ],
   "appearance": {
     "iris_color": "6b4028",
+    "primary_hair_id": "Dnaddr:Lateral horsetail_01",
     "blouse_fit": "source blouse; no added front panel or lining",
     "blouse_normal_strength": 0.08,
     "blouse_roughness": 0.88,

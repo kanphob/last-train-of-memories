@@ -1,6 +1,6 @@
 {
-  "preset": "Saves/Person/full/1797353704.json",
-  "preset_sha256": "c07bea24bc841a9a9a00b47b9ae5c6c2237f4915e651eba6d4a7ef605ed26aa7",
+  "preset": "Dnaddr.Nanako_v2_P_26_6_30.1.var:/Saves/scene/Nanako_v2_P_26.6.30.json",
+  "preset_sha256": "44fd882e4a649b4e243b928b22426ac3b93cfd6481247778c40e19e745103144",
   "packages": {
     "Dnaddr.Nanako_v2_P_26_6_30.1": {
       "creator": "",
@@ -628,5 +628,5 @@
       "role": "HairGuide_9"
     }
   ],
-  "scope": "visible outer clothes, stockings, four eye overlays, skin/makeup/PBR maps and groom data from full preset; no plugin code or physics executed"
+  "scope": "visible outer clothes, stockings, four eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed"
 }

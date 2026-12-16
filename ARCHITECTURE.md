@@ -1,5 +1,11 @@
 # Architecture
 
+## Character Lab and named look pipeline
+
+`scenes/characters/character_lab.tscn` composes the original review studio, `CharacterLab`, `CharacterRoster`, `LabPlayback`, `LabMotion` and `LabRetargeter`. The roster references immutable CharacterDefinitions. Playback owns a manual local clock/private library and bounded per-avatar cache; compact rest-relative motion is compiled only for the selected rig. GUI, orbit camera, expressions and hair remain local. Main opens/closes the Lab without starting a Session. Game libraries and network state are not mutated.
+
+Offline OBJ/VAB conversion builds separate bodies/rigs and actual source wardrobe/hair. Named `nanako.glb` / `mengmeng.glb` hold geometry, rig and facial targets; `prepare_named_students.gd` binds explicit source maps, springs and fallback motions into compressed native `.scn` files. Asset receipts preserve package/preset provenance. Body/texture identity is never inferred from a common filename; missing source textures fail preparation. The short-sleeved appearance derives its forearm skin coverage from its garment cuff, and an optional continuous hem fit closes the waist seam. Stable IDs remain `custom_student_01/02`; active definitions use character names as filenames. Raw archives, plugins, full VaM morph/physics state and high-quality VN art stay outside gameplay presentation. See [the Lab guide](CHARACTER_LAB.md).
+
 ## Speaker framing and custom-student fit
 
 `CharacterFace` discovers supported morph targets on each actor instance. The custom student exports Talk/Smile/Curious/Concern targets; original VRMs reuse their existing mouth/brow/smile targets. `DialogueView.facial_cue` carries the authored expression key to requester-local live/cinematic actors. The existing talk/idle state selects bounded procedural mouth motion, so only the current speaker moves their lips. A 2.2–8 second local speech budget keeps short lines performing after the text appears and the camera arrives; expiration, skipping, choices or narration stop the mouth. A bounded 0.1 second step prevents an upload hitch from consuming the whole beat. Expression weights crossfade independently. No morph data, camera transforms or per-frame animation weights are sent over the network. Mouth motion is a subtle visual approximation, not voice/phoneme synchronization.

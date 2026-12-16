@@ -1,0 +1,1206 @@
+{
+	"clips": [
+		{
+			"category": "Movement and dialogue",
+			"duration": 9.93333333333333,
+			"id": "Breathing Idle",
+			"label": "Breathing Idle",
+			"path": "res://assets/animations/lab/motions/5aa6f1685d8d220d.res",
+			"sha256": "8fd741c2bda8377b0eca7e7d0597796122087b5fa91cba09351d2eba09cb2dac"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 4.33333333333333,
+			"id": "Cheering While Sitting",
+			"label": "Cheering While Sitting",
+			"path": "res://assets/animations/lab/motions/9270ec27ddc5712c.res",
+			"sha256": "c804930b9c501d814a6ad1f5fc24e6d993c8b314c17107542ab356deec75d83f"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.03333333333333,
+			"id": "Crouched Walking",
+			"label": "Crouched Walking",
+			"path": "res://assets/animations/lab/motions/50b85fd9303ba027.res",
+			"sha256": "c2fbd4e148f572727f77db4ffe93d809e407b35bddf8493033372f9997e4ac65"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 2.5,
+			"id": "Crouching Idle",
+			"label": "Crouching Idle",
+			"path": "res://assets/animations/lab/motions/74f70de913d7dfcd.res",
+			"sha256": "0b227263b825d9886f413699014ba6865870ad658535a81167942b980ffb11f9"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.86666666666667,
+			"id": "Female Start Walking",
+			"label": "Female Start Walking",
+			"path": "res://assets/animations/lab/motions/0f2ca353b6f52332.res",
+			"sha256": "484e6fc2c4cad76adfc05767703c0491a217501a19ed25997930224e27a1d0fb"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 3.73333333333333,
+			"id": "Female Stop And Start Walking",
+			"label": "Female Stop And Start Walking",
+			"path": "res://assets/animations/lab/motions/a946963acb2a7ca6.res",
+			"sha256": "4490d441d563036197f663cb96aad2c33c074e6c4070c70ac20bf8d2d21c3757"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.53333333333333,
+			"id": "Female Stop Walking",
+			"label": "Female Stop Walking",
+			"path": "res://assets/animations/lab/motions/3674a5c7b04b8e13.res",
+			"sha256": "8801bacf119139f2c8044513bac83f114bb0bbc926098d9b87f98cb564348cd8"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.16666666666667,
+			"id": "Female Walk",
+			"label": "Female Walk",
+			"path": "res://assets/animations/lab/motions/1cd5160f746e77a4.res",
+			"sha256": "7876911c1c781bc030ba18c6e4f082221a1e83b144f00b979cd3acd54999ebca"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 16.6333333333333,
+			"id": "Female-Idle",
+			"label": "Female-Idle",
+			"path": "res://assets/animations/lab/motions/3ba2c49c7cfa4bad.res",
+			"sha256": "4da2f6b25fa9a8a85aa91f2f97369bbd04c3192e64e98cf060bc9ec41bee6684"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.1,
+			"id": "Happy Walk",
+			"label": "Happy Walk",
+			"path": "res://assets/animations/lab/motions/a1cfb73d5b5ec261.res",
+			"sha256": "842ac3b136fa2747383a6919d9b1c41405d946268390bc5c9a9c6fc34b31ad84"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.9,
+			"id": "Jump-Idle",
+			"label": "Jump-Idle",
+			"path": "res://assets/animations/lab/motions/22520b097f873899.res",
+			"sha256": "7e1c0b769b16c7bc0f0fd8b5b98a7c15dc00fecc721a7b636f414caee022ad11"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.0,
+			"id": "Jump-Run",
+			"label": "Jump-Run",
+			"path": "res://assets/animations/lab/motions/fa3f9c2ed2c2ccd1.res",
+			"sha256": "f194127a1edf19c2c868e96eb6b28e0e509b59ac5c4ed6a1b83a81f41d78739e"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.13333333333333,
+			"id": "Left Turn W_ Briefcase",
+			"label": "Left Turn W_ Briefcase",
+			"path": "res://assets/animations/lab/motions/7fa5084486e9ccbb.res",
+			"sha256": "1bc875ae84b36db2c4fe7f21be3c53b1ed4a2797a76fe98f8f35adf936366ed0"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 0.833333333333333,
+			"id": "Running",
+			"label": "Running",
+			"path": "res://assets/animations/lab/motions/f4ccae29e1bb0c20.res",
+			"sha256": "c6a291024a8c97d9402a19aa9becce46bcc91b362e03bdd127c67fe8a9f196c4"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 44.0666666666667,
+			"id": "Sitting Talking",
+			"label": "Sitting Talking",
+			"path": "res://assets/animations/lab/motions/0ff0b0030d1b9f79.res",
+			"sha256": "068edec252f2d21793060a95b3de1e7807fc23df67b2baeea9bb505eb13263f6"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.66666666666667,
+			"id": "Sneaking Forward",
+			"label": "Sneaking Forward",
+			"path": "res://assets/animations/lab/motions/a414750b745dc3aa.res",
+			"sha256": "0f06886404dd119a28ee4890fae1aeb48297daec21b9eeb9c57f81459c043c81"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.16666666666667,
+			"id": "Standard Walk",
+			"label": "Standard Walk",
+			"path": "res://assets/animations/lab/motions/32d12e581d7179bd.res",
+			"sha256": "ff5c93ef29394f57a3e3df604ee9364acce37c8deb8cba60f6bee9fd3395cd22"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 4.8,
+			"id": "Talking (1)",
+			"label": "Talking (1)",
+			"path": "res://assets/animations/lab/motions/266ff00787a2213e.res",
+			"sha256": "a549d8e6fec9d441893e0ec9001f6a9524ddc61230a96bf928b1ac2fc23f8312"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 3.93333333333333,
+			"id": "Talking (2)",
+			"label": "Talking (2)",
+			"path": "res://assets/animations/lab/motions/304db12a21e6ed36.res",
+			"sha256": "781d0f3f0eaca09b16b3e96252bec7f4106b1dc55a1899c0abd264a1ebdd0622"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 5.16666666666667,
+			"id": "Talking (3)",
+			"label": "Talking (3)",
+			"path": "res://assets/animations/lab/motions/390f4d98726a99b8.res",
+			"sha256": "1f896a016688033e72b42b46d53b4a5bf318784ac3f11e2602a0ce0a66042822"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 10.2666666666667,
+			"id": "Talking (4)",
+			"label": "Talking (4)",
+			"path": "res://assets/animations/lab/motions/0664544cea2b15c3.res",
+			"sha256": "ba92c63c6ae3bce9befb9034cccb459bf6f1c8ef702cb44d6f6ecbf217bf4250"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 5.0,
+			"id": "Talking (5)",
+			"label": "Talking (5)",
+			"path": "res://assets/animations/lab/motions/352d6b406415d52f.res",
+			"sha256": "4a6149cfca7a8552180dd083785060b324f89887e2422359d9fa05c97003740f"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 5.93333333333333,
+			"id": "Talking",
+			"label": "Talking",
+			"path": "res://assets/animations/lab/motions/5316afd24ff48371.res",
+			"sha256": "c632ec489af4d5a78cadda9a943ad48c16bb65656f25b70817fb944ff7ba348a"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 2.76666666666667,
+			"id": "Tripping",
+			"label": "Tripping",
+			"path": "res://assets/animations/lab/motions/c758c7427d3426a5.res",
+			"sha256": "865062e27a93a72c40daa8e715ec8624a5f77efd16d37a38abec832352c8e9b3"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 1.03333333333333,
+			"id": "Walk With Briefcase",
+			"label": "Walk With Briefcase",
+			"path": "res://assets/animations/lab/motions/a4da7d09afd31534.res",
+			"sha256": "6c04901aae72f2178e66b0acf6103102108091de947a3ed794d987fd3af6aaa6"
+		},
+		{
+			"category": "Movement and dialogue",
+			"duration": 4.0,
+			"id": "Walking While Texting",
+			"label": "Walking While Texting",
+			"path": "res://assets/animations/lab/motions/ba6c1d254cfcd37b.res",
+			"sha256": "536bc32b9f9fd51f034cf7a4cd4d74ce503eb1f255973c57212d6fad250f8e9a"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 1.93333333333333,
+			"id": "school_life/Acknowledging",
+			"label": "Acknowledging",
+			"path": "res://assets/animations/lab/motions/db8f37e6f28eb57f.res",
+			"sha256": "8b13140d38c9a279f2551febd644d14b900edaeea8640858a45b7b8d4d82b0e8"
+		},
+		{
+			"category": "Action",
+			"duration": 1.0,
+			"id": "school_life/Action Idle To Fight Idle",
+			"label": "Action Idle To Fight Idle",
+			"path": "res://assets/animations/lab/motions/979e3a4358ae188e.res",
+			"sha256": "bf6507d12e560ea255af530a4ee75e447bfd9bc2a8e565e3bcc17fd7d6eb344f"
+		},
+		{
+			"category": "Paired assistance",
+			"duration": 8.63333333333333,
+			"id": "school_life/Administering Cpr",
+			"label": "Administering Cpr",
+			"path": "res://assets/animations/lab/motions/31310ed2037f4605.res",
+			"sha256": "20927bc39bcfb6298f255478124f01f4a722f770c94362bc664379647379e671"
+		},
+		{
+			"category": "Fitness",
+			"duration": 1.86666666666667,
+			"id": "school_life/Air Squat",
+			"label": "Air Squat",
+			"path": "res://assets/animations/lab/motions/c7313d048753b3fb.res",
+			"sha256": "30f1ed542eec03affbe06799473666094dff14033cf091b3b40e551501ece29c"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 3.4,
+			"id": "school_life/Arm Gesture",
+			"label": "Arm Gesture",
+			"path": "res://assets/animations/lab/motions/dd38c3bb9da3d59d.res",
+			"sha256": "9a2783cf2bd11379d20a0ce12fce3e11c8377acab76022889876dbe2aa627d58"
+		},
+		{
+			"category": "Fitness",
+			"duration": 8.86666666666667,
+			"id": "school_life/Arm Stretching",
+			"label": "Arm Stretching",
+			"path": "res://assets/animations/lab/motions/deb03eae383b930f.res",
+			"sha256": "ef9441c7ec14c4b1db6b03501efe354a37841a7a139715b2a25ef110e3d1dd87"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 5.83333333333333,
+			"id": "school_life/Asking Question",
+			"label": "Asking Question",
+			"path": "res://assets/animations/lab/motions/823c4e0c65e208e9.res",
+			"sha256": "b1b237acee48aa667d3e74e53365d2f3459cf9a443f2256f4c9c8e9002e19a94"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 11.0,
+			"id": "school_life/Bashful",
+			"label": "Bashful",
+			"path": "res://assets/animations/lab/motions/6d7a3aecb28fa9bc.res",
+			"sha256": "3277d07341e3e6104df7ca4b45d8a98de3e878f21ef79be753f5e3e7aae238b3"
+		},
+		{
+			"category": "Paired assistance",
+			"duration": 5.23333333333333,
+			"id": "school_life/Being Carried (1)",
+			"label": "Being Carried (1)",
+			"path": "res://assets/animations/lab/motions/661fece50c5ce7fb.res",
+			"sha256": "0e99ba03d7e3625e0aadeb6a46016db94aec35c7da2d3c3425eb9c364b7d975e"
+		},
+		{
+			"category": "Paired assistance",
+			"duration": 3.63333333333333,
+			"id": "school_life/Being Carried (2)",
+			"label": "Being Carried (2)",
+			"path": "res://assets/animations/lab/motions/457d66bf7e854ed1.res",
+			"sha256": "5b63e1d4d5ae94ae5ed50ce34803a8f98573c6edfb8f75e6a5c83b680523470e"
+		},
+		{
+			"category": "Paired assistance",
+			"duration": 10.1666666666667,
+			"id": "school_life/Being Carried",
+			"label": "Being Carried",
+			"path": "res://assets/animations/lab/motions/8eb2c30bc5e21945.res",
+			"sha256": "b57fb0aa69059c2bcee172c5825e799e609d200a874464fe16d2b2171ad2e16a"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 10.6666666666667,
+			"id": "school_life/Bored",
+			"label": "Bored",
+			"path": "res://assets/animations/lab/motions/a7bed4d81d75d3e8.res",
+			"sha256": "f75e634006cbcd1deb8e258894d9e31965f70d27f31204675a839260a9b89b96"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 1.53333333333333,
+			"id": "school_life/Box Turn",
+			"label": "Box Turn",
+			"path": "res://assets/animations/lab/motions/ef78cd8e89df3a21.res",
+			"sha256": "84e407eef72e6f975f4a69ca6cf8c40b6dd5c4d025fb6471890c420a581b9533"
+		},
+		{
+			"category": "Prop carrying",
+			"duration": 10.0,
+			"id": "school_life/Carrying (1)",
+			"label": "Carrying (1)",
+			"path": "res://assets/animations/lab/motions/70a4dcac8178cd01.res",
+			"sha256": "bb69b9551e452f2d8fe5ad45dc23a472f1ac2564cddfdae03404250334530f4b"
+		},
+		{
+			"category": "Prop carrying",
+			"duration": 3.86666666666667,
+			"id": "school_life/Carrying Turn",
+			"label": "Carrying Turn",
+			"path": "res://assets/animations/lab/motions/ddacf3aef1665ba6.res",
+			"sha256": "7ec5ec6bed3ec35537dbf5ac9825aa9808ebf5f68ea26438ed9811eb806cb0d1"
+		},
+		{
+			"category": "Prop carrying",
+			"duration": 10.0,
+			"id": "school_life/Carrying",
+			"label": "Carrying",
+			"path": "res://assets/animations/lab/motions/f742d4bb1863926f.res",
+			"sha256": "6f909fe8201e2fc5bf0827e2493def1c663233d40f8e823e1f1fab0c48279093"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 2.26666666666667,
+			"id": "school_life/Climbing",
+			"label": "Climbing",
+			"path": "res://assets/animations/lab/motions/d3a0004af97bd6ac.res",
+			"sha256": "849bde3cb5874b2b0d69e733ff96cd4ac1a352be11dc58cba8d45787ca321f07"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 2.53333333333333,
+			"id": "school_life/Cocky Head Turn",
+			"label": "Cocky Head Turn",
+			"path": "res://assets/animations/lab/motions/6b423886d875140a.res",
+			"sha256": "b57edbe227038787f4844359f0db45cc7f8a83932b37d8dc6442c18a040d8534"
+		},
+		{
+			"category": "Action",
+			"duration": 2.56666666666667,
+			"id": "school_life/Cover Idle",
+			"label": "Cover Idle",
+			"path": "res://assets/animations/lab/motions/31789ff4288b778d.res",
+			"sha256": "7a7b8e0e167de26adc37210a66142cb033ce5a9e2279ef0e3418aa521929e2e6"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 5.0,
+			"id": "school_life/Crazy Gesture",
+			"label": "Crazy Gesture",
+			"path": "res://assets/animations/lab/motions/da2999374f9b53c4.res",
+			"sha256": "3709873552ee5e441d6496fb457d23b34ae6eb89d1adfaffb2f0389d91723c0f"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 6.26666666666667,
+			"id": "school_life/Crying",
+			"label": "Crying",
+			"path": "res://assets/animations/lab/motions/df4e1e2e0f4bc9e4.res",
+			"sha256": "34f0d96aa05b0b47f9c959c17ca3b339c4de7aeccd1fe81969c87255a9ce300a"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 0.4,
+			"id": "school_life/Descending Stairs",
+			"label": "Descending Stairs",
+			"path": "res://assets/animations/lab/motions/75dd25d4a967c52e.res",
+			"sha256": "a9076b913b1bd0ace02c069755a9b80bef0e41a223663533ce32b290e88a31ed"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 2.23333333333333,
+			"id": "school_life/Dismissing Gesture",
+			"label": "Dismissing Gesture",
+			"path": "res://assets/animations/lab/motions/999b7b10150f8db8.res",
+			"sha256": "92598e972b6999c5a673869312e3f80770a6d07c81e67eb5ed5528a9fb131745"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 1.73333333333333,
+			"id": "school_life/Dribble",
+			"label": "Dribble",
+			"path": "res://assets/animations/lab/motions/69ca9a368d02d2db.res",
+			"sha256": "20a038b867dfe5025abbfd36d9c6791e090a2542eee07e91f351622ea89d4b55"
+		},
+		{
+			"category": "School activities",
+			"duration": 8.86666666666667,
+			"id": "school_life/Drinking",
+			"label": "Drinking",
+			"path": "res://assets/animations/lab/motions/560d81844601204d.res",
+			"sha256": "923a169a2c450c38e0ac1d6bcdf658ee33c6419f745015978d1ba150ebd88dcd"
+		},
+		{
+			"category": "Vehicle",
+			"duration": 5.0,
+			"id": "school_life/Driving",
+			"label": "Driving",
+			"path": "res://assets/animations/lab/motions/0b82c26edcbb533c.res",
+			"sha256": "6a6d7ea3b8a71890fc053795669f7375b3c68f45d2c222e956541c0280754de5"
+		},
+		{
+			"category": "Water",
+			"duration": 2.26666666666667,
+			"id": "school_life/Falling Into Pool",
+			"label": "Falling Into Pool",
+			"path": "res://assets/animations/lab/motions/123109a9959a10fa.res",
+			"sha256": "94cdceb190afaebff361431a5e9fea5f81c4eeb625c067f66ac5704e30930d03"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 1.06666666666667,
+			"id": "school_life/Falling To Landing",
+			"label": "Falling To Landing",
+			"path": "res://assets/animations/lab/motions/f1a10999ff7b3c94.res",
+			"sha256": "91a566ca2cb357e33a3836bc2f78f089284b10895129b2a2cc82ad66b7e7139b"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Laying Pose",
+			"label": "Female Laying Pose",
+			"path": "res://assets/animations/lab/motions/b531841b901c9441.res",
+			"sha256": "657cfb8a61c1efc50dd0d7ea1b55f2e253f0644de7d546befa2c654c37eac437"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Sitting Pose",
+			"label": "Female Sitting Pose",
+			"path": "res://assets/animations/lab/motions/b0d483edf7b111c2.res",
+			"sha256": "a3982091c9e454858d0f9eda4be3483490d747b3a8b184f593eab7b5108806c5"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Standing Pose (1)",
+			"label": "Female Standing Pose (1)",
+			"path": "res://assets/animations/lab/motions/7590338957ee72df.res",
+			"sha256": "17a1adb108c6e5d995843603b041f2f2199f0c35b66d3bc5deea0e42702f0a27"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Standing Pose (2)",
+			"label": "Female Standing Pose (2)",
+			"path": "res://assets/animations/lab/motions/c960da60a3d60558.res",
+			"sha256": "edc0d61a4f7e35c62c68b34cd4c34b5dd639b4328e96be8d759da2251a32ee2d"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Standing Pose (3)",
+			"label": "Female Standing Pose (3)",
+			"path": "res://assets/animations/lab/motions/e1fdca3c787478ee.res",
+			"sha256": "32373ce9267861af536f0f6327ae411c61420d360f0fec0c1b915c4f56d187b0"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Female Standing Pose",
+			"label": "Female Standing Pose",
+			"path": "res://assets/animations/lab/motions/b04942db969fdd67.res",
+			"sha256": "9eff623b05ef170ad07eeaf33f26561505d299ac49c3140106e6487b3c702608"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 1.53333333333333,
+			"id": "school_life/Female Stop Walking (1)",
+			"label": "Female Stop Walking (1)",
+			"path": "res://assets/animations/lab/motions/1ca196d870e57970.res",
+			"sha256": "3c45ed6feabda4bb7109fac822bfe7aa5e037e3c13f41e1a28b9cbbbddce8b63"
+		},
+		{
+			"category": "School activities",
+			"duration": 5.03333333333333,
+			"id": "school_life/Gaming",
+			"label": "Gaming",
+			"path": "res://assets/animations/lab/motions/e33990ebdc076701.res",
+			"sha256": "780ae221f818767382db63482a8bacab587df55e54772e9c51386ef83aa2627d"
+		},
+		{
+			"category": "School activities",
+			"duration": 4.06666666666667,
+			"id": "school_life/Hand Raising",
+			"label": "Hand Raising",
+			"path": "res://assets/animations/lab/motions/39ae29becd39525a.res",
+			"sha256": "a0d63afd0ce89c15acc14a48e9b0d6bc1722afcd360fec97b6dcf86977910b4c"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 3.1,
+			"id": "school_life/Hands Forward Gesture",
+			"label": "Hands Forward Gesture",
+			"path": "res://assets/animations/lab/motions/722c436feb188fbc.res",
+			"sha256": "730158e765486e83f71f76e5a755236fc7b2b494748edd717bdac556670478a1"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 2.5,
+			"id": "school_life/Hard Landing",
+			"label": "Hard Landing",
+			"path": "res://assets/animations/lab/motions/dc8c6b36f8010ba5.res",
+			"sha256": "54a8e5966b39865fcd27a207aa95afbd00bb57a18fb6f0403f693c98be5a3444"
+		},
+		{
+			"category": "Farming",
+			"duration": 2.4,
+			"id": "school_life/Harvesting",
+			"label": "Harvesting",
+			"path": "res://assets/animations/lab/motions/3899728a4534b2c5.res",
+			"sha256": "6dfd35e0402708a09c0dd2fa8f1b9fff116bbc4f876a081d76b0371b3dbeb7fa"
+		},
+		{
+			"category": "School activities",
+			"duration": 46.6666666666667,
+			"id": "school_life/Having A Meeting, Female",
+			"label": "Having A Meeting, Female",
+			"path": "res://assets/animations/lab/motions/7c5cb053c6a78226.res",
+			"sha256": "7b519b60f4c06c6b70025e956d594e0d55ae5a6133c488e2a44a38e2a4f06b09"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 4.83333333333333,
+			"id": "school_life/Hit By Car",
+			"label": "Hit By Car",
+			"path": "res://assets/animations/lab/motions/d33fa59b933dc2c5.res",
+			"sha256": "a100efcd97e537816b56eb3bdc1471bf5a743a30ecacb701b98648590be839d6"
+		},
+		{
+			"category": "Fitness",
+			"duration": 2.6,
+			"id": "school_life/Idle To Push Up",
+			"label": "Idle To Push Up",
+			"path": "res://assets/animations/lab/motions/ac0bc6b02c58a991.res",
+			"sha256": "0ab2d459b85c2e134eb64a344f6e5002d12439a6980000c79a264e8de533a943"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 0.633333333333333,
+			"id": "school_life/Injured Run",
+			"label": "Injured Run",
+			"path": "res://assets/animations/lab/motions/9dae9dcb50464a1f.res",
+			"sha256": "cd259f1ab65951b50eb15f6838090d0060fb076fcbde3fac5c98d2d8b30d4965"
+		},
+		{
+			"category": "Action",
+			"duration": 2.13333333333333,
+			"id": "school_life/Jab Cross",
+			"label": "Jab Cross",
+			"path": "res://assets/animations/lab/motions/a87131686dfe0459.res",
+			"sha256": "6664b6af61fbba976d66bfe266342441cee5dc128453d0a3e95a00cb8605f3c2"
+		},
+		{
+			"category": "Action",
+			"duration": 3.46666666666667,
+			"id": "school_life/Kick To The Groin",
+			"label": "Kick To The Groin",
+			"path": "res://assets/animations/lab/motions/fd30ce5e510045ce.res",
+			"sha256": "1598cd18bb9bb393c8cb34537955bb42a6cc0c3e751add240b4a1692c9261615"
+		},
+		{
+			"category": "Action",
+			"duration": 1.5,
+			"id": "school_life/Kicking",
+			"label": "Kicking",
+			"path": "res://assets/animations/lab/motions/ca89ff41e853b0ab.res",
+			"sha256": "81ec84ef1681ce50ee3c0504a82a2751de096707aa9a6c29e935c238a872ddb5"
+		},
+		{
+			"category": "Paired social",
+			"duration": 3.73333333333333,
+			"id": "school_life/Kiss (1)",
+			"label": "Kiss (1)",
+			"path": "res://assets/animations/lab/motions/cc92423ba1d15800.res",
+			"sha256": "402b18d828e9efdde0dd11e969870bcadb27d7515e52ee1db694d8aadf7acf69"
+		},
+		{
+			"category": "Paired social",
+			"duration": 7.06666666666667,
+			"id": "school_life/Kiss (2)",
+			"label": "Kiss (2)",
+			"path": "res://assets/animations/lab/motions/f3737394e1f8317b.res",
+			"sha256": "dba04035dcc23f57b81bbd4b0ecdcac3dc2b0b81f3b9aad1bdc601d0cd4555fb"
+		},
+		{
+			"category": "Paired social",
+			"duration": 3.73333333333333,
+			"id": "school_life/Kiss (3)",
+			"label": "Kiss (3)",
+			"path": "res://assets/animations/lab/motions/7aba5ced19580c41.res",
+			"sha256": "aa168ffafa8edd149597d1d48fb8effaa7717e7467d40199f1b3593d418eede7"
+		},
+		{
+			"category": "Paired social",
+			"duration": 7.06666666666667,
+			"id": "school_life/Kiss (4)",
+			"label": "Kiss (4)",
+			"path": "res://assets/animations/lab/motions/f9ad6b8f6cad3c19.res",
+			"sha256": "e12242f5b22fabb1c72acb52b5d5ebe2286f30606b6dada28af71c8f0a419fc2"
+		},
+		{
+			"category": "Paired social",
+			"duration": 7.06666666666667,
+			"id": "school_life/Kiss",
+			"label": "Kiss",
+			"path": "res://assets/animations/lab/motions/aef862dd32e9c62d.res",
+			"sha256": "38a13195dfa849f23c6ee8a4d5a836789eff5fe7cf388af77dfd779dee865ff4"
+		},
+		{
+			"category": "Posture",
+			"duration": 2.76666666666667,
+			"id": "school_life/Kneeling Down",
+			"label": "Kneeling Down",
+			"path": "res://assets/animations/lab/motions/1df41b1678ba6db7.res",
+			"sha256": "fdc92701c4b954b47d015d4e17c74d698cea8eecc15293f4285bf45173f2d64a"
+		},
+		{
+			"category": "Posture",
+			"duration": 4.26666666666667,
+			"id": "school_life/Kneeling Idle",
+			"label": "Kneeling Idle",
+			"path": "res://assets/animations/lab/motions/63cead6b82b51f3b.res",
+			"sha256": "081be9b6cd03ad05cffda6bc927b5e9b8c490b17a5f75630b72fff0fb69ca748"
+		},
+		{
+			"category": "Posture",
+			"duration": 12.5,
+			"id": "school_life/Laying Idle",
+			"label": "Laying Idle",
+			"path": "res://assets/animations/lab/motions/69f7a04f874d30a3.res",
+			"sha256": "9997161c431a3e60054a5d0477baa4fa82b6fc0caa7e8d614871f6611342b079"
+		},
+		{
+			"category": "Action",
+			"duration": 0.766666666666667,
+			"id": "school_life/Light Hit To Head",
+			"label": "Light Hit To Head",
+			"path": "res://assets/animations/lab/motions/19bb0d5ccb31a69c.res",
+			"sha256": "5cbc706fb00708fc3579796c3034f8ca1bb47d3d37835173a1f70d232250afa5"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 4.46666666666667,
+			"id": "school_life/Look Around",
+			"label": "Look Around",
+			"path": "res://assets/animations/lab/motions/f5e9a002dda3dfa4.res",
+			"sha256": "485d3fdd7350cc582f0c74a3faffe617569c87819656d41d2d2ef02c0557162e"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 2.33333333333333,
+			"id": "school_life/Look Away Gesture",
+			"label": "Look Away Gesture",
+			"path": "res://assets/animations/lab/motions/79ca6c15058eb383.res",
+			"sha256": "f7a2d6298910d18a9946390ac0a5347eae8f6d6b045b23186d0ffd790a565d1c"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 4.03333333333333,
+			"id": "school_life/Looking Behind",
+			"label": "Looking Behind",
+			"path": "res://assets/animations/lab/motions/d6d085713c688e0c.res",
+			"sha256": "e9f3df09a28568c8be42619b1902b912dfd128c41758b252f0610bac5ff48c5e"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 14.4,
+			"id": "school_life/Looking Through Files Low",
+			"label": "Looking Through Files Low",
+			"path": "res://assets/animations/lab/motions/07c09e9939fc6330.res",
+			"sha256": "ff597a862273b871c0d9c62ba1f45e7feafb2d460eda1531581b68242dbbddc5"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 2.33333333333333,
+			"id": "school_life/Low Crawl",
+			"label": "Low Crawl",
+			"path": "res://assets/animations/lab/motions/64170d2b1ba3762f.res",
+			"sha256": "dbcf02dad6f2c5529323ae666f41bd708dd992c38df2436a2df3b603df21eada"
+		},
+		{
+			"category": "Posture",
+			"duration": 5.73333333333333,
+			"id": "school_life/Lying Down",
+			"label": "Lying Down",
+			"path": "res://assets/animations/lab/motions/047275f459a362bb.res",
+			"sha256": "67e8b6cd6aa2e014618f8f653495023ea773a1a694e7d8fad540a8c4badb2187"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Laying Pose (1)",
+			"label": "Male Laying Pose (1)",
+			"path": "res://assets/animations/lab/motions/3cb9e05a4bef1a26.res",
+			"sha256": "31b98382ebaf9a734bc56e4ba8672fac986b667de2e220ac98f23be8cff21672"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Laying Pose",
+			"label": "Male Laying Pose",
+			"path": "res://assets/animations/lab/motions/fa9533335184c074.res",
+			"sha256": "3dff841aee516951b7cf2169f29449a679fc907a8c5644d92ed880baa97e1399"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Sitting Pose (1)",
+			"label": "Male Sitting Pose (1)",
+			"path": "res://assets/animations/lab/motions/1c7844c00518543c.res",
+			"sha256": "02b6377d52a15725b2d6c76f9eb8fe59f468049d6728a17fe998db8b265e75f9"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Sitting Pose (2)",
+			"label": "Male Sitting Pose (2)",
+			"path": "res://assets/animations/lab/motions/c0612e933de44a64.res",
+			"sha256": "44757f1036c18d9585baa9b178e777a14e3b8401227b7230d7b9cb80e6fa92c0"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Sitting Pose",
+			"label": "Male Sitting Pose",
+			"path": "res://assets/animations/lab/motions/10d0cb59f213b2cf.res",
+			"sha256": "836c1cf750af2761d12702105f102b334070171514546fecb1429b2981a086a4"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Standing Pose (1)",
+			"label": "Male Standing Pose (1)",
+			"path": "res://assets/animations/lab/motions/8bb98a3db7fcd1e7.res",
+			"sha256": "3c9439fb0142e3e44d80e8ddfdc6bd82be076eb4ac7217af3d5492d40ecb359b"
+		},
+		{
+			"category": "Posture",
+			"duration": 0.0333333333333333,
+			"id": "school_life/Male Standing Pose",
+			"label": "Male Standing Pose",
+			"path": "res://assets/animations/lab/motions/273b8e7700c3b10d.res",
+			"sha256": "361edfe813a3f503aabfcee69bb086ac16051b0f8c8e5f44b8a4e2e07f15df9c"
+		},
+		{
+			"category": "Action",
+			"duration": 10.5666666666667,
+			"id": "school_life/Offensive Idle",
+			"label": "Offensive Idle",
+			"path": "res://assets/animations/lab/motions/1dd5bef6e0ff7e9e.res",
+			"sha256": "d380abc324595499089cf170c5c861b672fe403a757691258cce9e8b7f2386d0"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 3.33333333333333,
+			"id": "school_life/Patting",
+			"label": "Patting",
+			"path": "res://assets/animations/lab/motions/518da8858f82ae65.res",
+			"sha256": "69708562b87183db3bbbf6ee398344e9c62d5a86f41656c1a43797b25802345b"
+		},
+		{
+			"category": "Farming",
+			"duration": 7.1,
+			"id": "school_life/Pick Fruit (1)",
+			"label": "Pick Fruit (1)",
+			"path": "res://assets/animations/lab/motions/85c54a20780724c1.res",
+			"sha256": "ecd647ce6da5815269b12a351cd8d1d324195073109c0bd3f40442d1430eb5f0"
+		},
+		{
+			"category": "Farming",
+			"duration": 8.0,
+			"id": "school_life/Pick Fruit",
+			"label": "Pick Fruit",
+			"path": "res://assets/animations/lab/motions/163ccb3607aa1a30.res",
+			"sha256": "3827d7b2d9bdc86b421576220a162bf0bc830396e84245a8d650becb4119f6c8"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 3.43333333333333,
+			"id": "school_life/Picking Up Object",
+			"label": "Picking Up Object",
+			"path": "res://assets/animations/lab/motions/f8929945ef9ed1e7.res",
+			"sha256": "0805aefc3b1f3caf7d70e498413d2ae44fede9a4fac6ffba6cc8fb2976cf1375"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 9.56666666666667,
+			"id": "school_life/Picking Up",
+			"label": "Picking Up",
+			"path": "res://assets/animations/lab/motions/97e5b78612cd827f.res",
+			"sha256": "5373c0d9978f77a13f8131e56d62463bf4964e97e7dcd4cd4b7d5148cdb1c1dc"
+		},
+		{
+			"category": "Farming",
+			"duration": 7.56666666666667,
+			"id": "school_life/Plant A Plant",
+			"label": "Plant A Plant",
+			"path": "res://assets/animations/lab/motions/2861dcd3856629b7.res",
+			"sha256": "ebd197eb06db5f5fd528873fb59e1035d67489f2ee77bfb7aa876aa9ded31135"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 2.76666666666667,
+			"id": "school_life/Pointing (1)",
+			"label": "Pointing (1)",
+			"path": "res://assets/animations/lab/motions/d7af1bcd2a76d5a8.res",
+			"sha256": "b702defaa7301ee64968bf445ee205866521fd1f321b4d6ecb0774eee6150f24"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 3.6,
+			"id": "school_life/Pointing",
+			"label": "Pointing",
+			"path": "res://assets/animations/lab/motions/dd0752d6c9e1f9cb.res",
+			"sha256": "aae44258634a3d9bb73d6fb28fbcfa5cc7bebb752be1a9add0bcdb6c4004093d"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 3.23333333333333,
+			"id": "school_life/Praying",
+			"label": "Praying",
+			"path": "res://assets/animations/lab/motions/7954fe65dad21c3f.res",
+			"sha256": "545f3369b69cb2370ed99c60a33157066ed4165d47308ae4a55760dc03e94c25"
+		},
+		{
+			"category": "Farming",
+			"duration": 4.73333333333333,
+			"id": "school_life/Pull Plant",
+			"label": "Pull Plant",
+			"path": "res://assets/animations/lab/motions/1aedb56749fa996d.res",
+			"sha256": "94fb24e75324a1283010f79f02095816d5b56307db54cd10ef56d9f92be724e5"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 6.26666666666667,
+			"id": "school_life/Pulling Lever",
+			"label": "Pulling Lever",
+			"path": "res://assets/animations/lab/motions/64508bee9052dd54.res",
+			"sha256": "3f72cd2ee20f7a73ea9c7ccb1551c6d15bd09b3b51770c75c6dbc354fb190d18"
+		},
+		{
+			"category": "Action",
+			"duration": 2.6,
+			"id": "school_life/Push Stop",
+			"label": "Push Stop",
+			"path": "res://assets/animations/lab/motions/933fe0bc6f65b17c.res",
+			"sha256": "d74d7ea4a379f8af28f68388b7f55ebe2e3346a27c80a4e3621b686aa512ed72"
+		},
+		{
+			"category": "Fitness",
+			"duration": 1.53333333333333,
+			"id": "school_life/Push Up",
+			"label": "Push Up",
+			"path": "res://assets/animations/lab/motions/8f398ab4af2583b3.res",
+			"sha256": "b9ed6ad75fb5f43209dea06b8a52c6b21dae7701ba65b9d6df4aa3c28cea4e38"
+		},
+		{
+			"category": "Action",
+			"duration": 1.7,
+			"id": "school_life/Push",
+			"label": "Push",
+			"path": "res://assets/animations/lab/motions/c7ebad0242411d67.res",
+			"sha256": "8d1f41f4da71dca8ec1709ddf3b3541de003fde1d42b3eda811b4b142ccda82a"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 4.0,
+			"id": "school_life/Reaching Out",
+			"label": "Reaching Out",
+			"path": "res://assets/animations/lab/motions/b63a117a513781e7.res",
+			"sha256": "2f6f22b97ce6dac9ba87de501302c3cb562759e1719de5e16b7220a50a02eae3"
+		},
+		{
+			"category": "Paired assistance",
+			"duration": 8.63333333333333,
+			"id": "school_life/Receiving Cpr",
+			"label": "Receiving Cpr",
+			"path": "res://assets/animations/lab/motions/82848a366545fbca.res",
+			"sha256": "63091dd635fe1a1e0e79886e327885333a4743142d23f16f1edef7b91ac2ea62"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 0.6,
+			"id": "school_life/Running Up Stairs",
+			"label": "Running Up Stairs",
+			"path": "res://assets/animations/lab/motions/d9e1fc9442194076.res",
+			"sha256": "65eaa3b2bc8cd1a7c01a5ddac40a7b8709daec8676a5f133850b3f9bdf2a2e52"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 2.66666666666667,
+			"id": "school_life/Sad Idle",
+			"label": "Sad Idle",
+			"path": "res://assets/animations/lab/motions/c98b3bb134481b45.res",
+			"sha256": "0cdccd556743cfbb504a7b18ea43e12a6a926270bc78d1a48b9a9c1ef0f1d264"
+		},
+		{
+			"category": "Posture",
+			"duration": 4.16666666666667,
+			"id": "school_life/Seated Idle",
+			"label": "Seated Idle",
+			"path": "res://assets/animations/lab/motions/7667d7fa32c3bed7.res",
+			"sha256": "0b901d80b8a13889ffba58ac4c686eb2b78a9a10157c36a7be4f15b1cce4bd5c"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 1.8,
+			"id": "school_life/Shaking Head No",
+			"label": "Shaking Head No",
+			"path": "res://assets/animations/lab/motions/ba09bb58076f8107.res",
+			"sha256": "5ddaf5a941ca0c9cc22ead980b7f210a41639fbd4120efcac8c01daf50150ba0"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 5.83333333333333,
+			"id": "school_life/Shoulder Rubbing",
+			"label": "Shoulder Rubbing",
+			"path": "res://assets/animations/lab/motions/13c1e6ea0932d36b.res",
+			"sha256": "54011c18cc12b671ff2112c07c7f2122d8dfcb7ff294c468c26a41e412e9deed"
+		},
+		{
+			"category": "Posture",
+			"duration": 2.26666666666667,
+			"id": "school_life/Sit To Stand",
+			"label": "Sit To Stand",
+			"path": "res://assets/animations/lab/motions/e67f60f57f24b465.res",
+			"sha256": "633a71c7f43acb7fd5f336c51ff5e8869a25d43d7955c926f8edcb0e745577d1"
+		},
+		{
+			"category": "Posture",
+			"duration": 1.16666666666667,
+			"id": "school_life/Sitting (1)",
+			"label": "Sitting (1)",
+			"path": "res://assets/animations/lab/motions/0ce576ad44cc4264.res",
+			"sha256": "9f12268e1720e596e2f9a9b2bd16f1ddbb70910a0581225599c055bce71d9e13"
+		},
+		{
+			"category": "Posture",
+			"duration": 3.33333333333333,
+			"id": "school_life/Sitting Clap",
+			"label": "Sitting Clap",
+			"path": "res://assets/animations/lab/motions/a37607b119d5d5d1.res",
+			"sha256": "f3b7f24de0ff98053ebf35ac92bbe237b4dd7647a78dadc44a2b16e97823f54b"
+		},
+		{
+			"category": "Posture",
+			"duration": 3.93333333333333,
+			"id": "school_life/Sitting Disapproval",
+			"label": "Sitting Disapproval",
+			"path": "res://assets/animations/lab/motions/295bd27cd0d5f45c.res",
+			"sha256": "580e516b9fc94324ebca7ade55e68bb524e0ddb2440e3d39aac977862986fdfd"
+		},
+		{
+			"category": "Posture",
+			"duration": 10.2666666666667,
+			"id": "school_life/Sitting Idle (1)",
+			"label": "Sitting Idle (1)",
+			"path": "res://assets/animations/lab/motions/5b178aeabe76b06d.res",
+			"sha256": "24d2e8eb9200bf62ef7edaef40fd0a5488717515a97721fb4d711f1f7e1fd412"
+		},
+		{
+			"category": "Posture",
+			"duration": 10.8666666666667,
+			"id": "school_life/Sitting Idle",
+			"label": "Sitting Idle",
+			"path": "res://assets/animations/lab/motions/96ec6773787f1834.res",
+			"sha256": "10bdee4b1d14983e055babd91b47ad8b730f7843031b223b66f460d7372b9262"
+		},
+		{
+			"category": "Posture",
+			"duration": 44.9666666666667,
+			"id": "school_life/Sitting Talking (1)",
+			"label": "Sitting Talking (1)",
+			"path": "res://assets/animations/lab/motions/a8269425cc77b24d.res",
+			"sha256": "b589edb66bbd3a01bc0243de259455d63925eeeb1f5f7eba5bb1a0c327e9c934"
+		},
+		{
+			"category": "Posture",
+			"duration": 5.93333333333333,
+			"id": "school_life/Sitting",
+			"label": "Sitting",
+			"path": "res://assets/animations/lab/motions/a848cf9a6bb0cdb8.res",
+			"sha256": "6b73f93d8090b021bba22e49cbe6eb189c3a7bcca87beabee8a2ad8b0002225f"
+		},
+		{
+			"category": "Fitness",
+			"duration": 4.4,
+			"id": "school_life/Situp To Idle",
+			"label": "Situp To Idle",
+			"path": "res://assets/animations/lab/motions/fd31e6e501b3cff2.res",
+			"sha256": "0f38d2b18cc94fd204f88da300abbad625de8c126eb6f2625b6f53450710bcc7"
+		},
+		{
+			"category": "Posture",
+			"duration": 6.86666666666667,
+			"id": "school_life/Sleeping Idle",
+			"label": "Sleeping Idle",
+			"path": "res://assets/animations/lab/motions/b95b5b2e03757420.res",
+			"sha256": "eaa51d8b842d360df9966744cab47013302f7d20e77d0b8c8409ae5bd70cfec8"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 0.9,
+			"id": "school_life/Sneak Walk",
+			"label": "Sneak Walk",
+			"path": "res://assets/animations/lab/motions/fc22ae193d86f9dc.res",
+			"sha256": "207cf54dc0092da2e0a7c14dc0328f590b5253d04ce9c1199a00a754924461bd"
+		},
+		{
+			"category": "Posture",
+			"duration": 2.23333333333333,
+			"id": "school_life/Stand To Sit",
+			"label": "Stand To Sit",
+			"path": "res://assets/animations/lab/motions/38bcdfd6795a1bdb.res",
+			"sha256": "98516322d1ce8ab7384a856fe2a6d97db3c76adf7a4933ab709476c5abf2a33f"
+		},
+		{
+			"category": "Posture",
+			"duration": 8.26666666666667,
+			"id": "school_life/Stand Up",
+			"label": "Stand Up",
+			"path": "res://assets/animations/lab/motions/96a2af42e8c12f27.res",
+			"sha256": "191fb48213c7bfaa2a37386887343ba87bf71f4e877cff7495de769857ce6e0d"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 4.76666666666667,
+			"id": "school_life/Standing Clap",
+			"label": "Standing Clap",
+			"path": "res://assets/animations/lab/motions/612d30a36245ac9e.res",
+			"sha256": "8ef9fd3d7f14f8e136681803f602f023b5fdca5518d1b5ba8566000b794f9b4f"
+		},
+		{
+			"category": "Action",
+			"duration": 1.2,
+			"id": "school_life/Standing Cover To Cover",
+			"label": "Standing Cover To Cover",
+			"path": "res://assets/animations/lab/motions/c0cf700fb4b5e519.res",
+			"sha256": "f8fd9fbebde46b36ac815a132eecd407cdde222d508d0eb7fb500e4afaae1df2"
+		},
+		{
+			"category": "Posture",
+			"duration": 11.4,
+			"id": "school_life/Standing Up",
+			"label": "Standing Up",
+			"path": "res://assets/animations/lab/motions/fe51fbd472dff771.res",
+			"sha256": "9e635407e515eefdead6d7189a8eb95e7bc46b2c8ce6ec9fb9e3216cb4c7efc4"
+		},
+		{
+			"category": "Briefcase",
+			"duration": 14.3333333333333,
+			"id": "school_life/Standing W_Briefcase Idle",
+			"label": "Standing W_Briefcase Idle",
+			"path": "res://assets/animations/lab/motions/91ae2eebb8c10ad6.res",
+			"sha256": "3f919dcd262d2921adc71356c959d1c0d768797790e9850a0458dfa23360de24"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 3.33333333333333,
+			"id": "school_life/Stumble Backwards",
+			"label": "Stumble Backwards",
+			"path": "res://assets/animations/lab/motions/fe2658bcd3ef60f2.res",
+			"sha256": "adafd56d401a9c82a780f8dfab8394f0b90765e12c8a29ed96749dde3d30232a"
+		},
+		{
+			"category": "Water",
+			"duration": 4.53333333333333,
+			"id": "school_life/Swimming",
+			"label": "Swimming",
+			"path": "res://assets/animations/lab/motions/8cbd9339d2adda95.res",
+			"sha256": "f05ede144b9861ebc9ed5daa80aea842c0ae12b3dec947316ba242eec95837c8"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 5.93333333333333,
+			"id": "school_life/Talking (6)",
+			"label": "Talking (6)",
+			"path": "res://assets/animations/lab/motions/eb68c85121fb2fd1.res",
+			"sha256": "15889a78057172f314ff877b6576bb03dc1a1950619592117139e85d4d309185"
+		},
+		{
+			"category": "School activities",
+			"duration": 18.5333333333333,
+			"id": "school_life/Texting",
+			"label": "Texting",
+			"path": "res://assets/animations/lab/motions/7231c9d9ba449a4a.res",
+			"sha256": "9461c8204b581ece846382d3be1ba389446462ec1c00355741f6e4924621c65e"
+		},
+		{
+			"category": "Water",
+			"duration": 3.0,
+			"id": "school_life/Treading Water",
+			"label": "Treading Water",
+			"path": "res://assets/animations/lab/motions/bbb3e06263ade039.res",
+			"sha256": "26f5282295d94c2368d478c52482133f8ea7c2f401700a1578c76b0c5fb69802"
+		},
+		{
+			"category": "Contact and recovery",
+			"duration": 2.1,
+			"id": "school_life/Tripping (1)",
+			"label": "Tripping (1)",
+			"path": "res://assets/animations/lab/motions/a120362c46008ec7.res",
+			"sha256": "722020779c7d4d0c9ddf1c331398c87e62e817dd8c0ef24f12f95bdee60acb21"
+		},
+		{
+			"category": "School activities",
+			"duration": 16.4666666666667,
+			"id": "school_life/Typing",
+			"label": "Typing",
+			"path": "res://assets/animations/lab/motions/7515f8772775a510.res",
+			"sha256": "a0d2ab7eb8eef12b33cad68cb581e04ca598c30cba79ef7cab26043054a92b1c"
+		},
+		{
+			"category": "Object interaction",
+			"duration": 10.3333333333333,
+			"id": "school_life/Using A Filing Cabinet",
+			"label": "Using A Filing Cabinet",
+			"path": "res://assets/animations/lab/motions/c134d4f02dc6744d.res",
+			"sha256": "25d5b044c661a2d2223c3cc051c4a02bf3076be03ee8b29bfbd4adc2037fd544"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 4.9,
+			"id": "school_life/Walk To Stop",
+			"label": "Walk To Stop",
+			"path": "res://assets/animations/lab/motions/ac2ac433a68f62eb.res",
+			"sha256": "a84cd89ebb0d301c14050f41948f0bfdfbcab19da690f32f996263f89428acd0"
+		},
+		{
+			"category": "Briefcase",
+			"duration": 1.03333333333333,
+			"id": "school_life/Walk With Briefcase (1)",
+			"label": "Walk With Briefcase (1)",
+			"path": "res://assets/animations/lab/motions/a04b20be570b2968.res",
+			"sha256": "41a5245031b00341f021e9af239e056342c2f2183e94f0017ac86abe531d3733"
+		},
+		{
+			"category": "Locomotion",
+			"duration": 2.86666666666667,
+			"id": "school_life/Walking",
+			"label": "Walking",
+			"path": "res://assets/animations/lab/motions/a6242316916f963c.res",
+			"sha256": "335fef650348603af5b7da3f9927b398e526776e525557b58400f40b041c7fd3"
+		},
+		{
+			"category": "Farming",
+			"duration": 5.6,
+			"id": "school_life/Watering",
+			"label": "Watering",
+			"path": "res://assets/animations/lab/motions/32a8bbf83d86e979.res",
+			"sha256": "c9dda4a25d93e7257287534aa6c570cf7b9a92f407390eabbc8c72bcdd0c728d"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 4.73333333333333,
+			"id": "school_life/Waving",
+			"label": "Waving",
+			"path": "res://assets/animations/lab/motions/846ee9c57d82205e.res",
+			"sha256": "d121aea410b8d5d8678d5db52d240f6593c80b396308453d8311d584038e28ce"
+		},
+		{
+			"category": "School activities",
+			"duration": 5.0,
+			"id": "school_life/Writing",
+			"label": "Writing",
+			"path": "res://assets/animations/lab/motions/7226c2f40c848b1e.res",
+			"sha256": "0193a5e85a5cfcecd101ed253696f948a416e24c4d13847aa2f0270683255aa9"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 8.33333333333333,
+			"id": "school_life/Yawn",
+			"label": "Yawn",
+			"path": "res://assets/animations/lab/motions/ab4d4f57e6d8f2bb.res",
+			"sha256": "df61029d44ada143eb6d3990df3be5712a272f7dff0470be04995c4e280db4d7"
+		},
+		{
+			"category": "Dialogue and emotion",
+			"duration": 4.03333333333333,
+			"id": "school_life/Yelling While Standing",
+			"label": "Yelling While Standing",
+			"path": "res://assets/animations/lab/motions/656cd33961814a1b.res",
+			"sha256": "10621db9f1655d629a815ef0d54bd5e1becbcd87dc18c02e06cc07249b8cdf9e"
+		}
+	],
+	"sample_rate": 15.0,
+	"version": 1
+}

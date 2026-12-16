@@ -1,5 +1,33 @@
 # Phase 1 test results
 
+## Character Lab, Nanako and Mengmeng — 2026-12-16
+
+Implemented the actual four-avatar Lab (original male/female, Nanako and Mengmeng): 150 shared FBX takes + 36 native entries per model, search/categories, private non-mutating playback, timeline/frame stepping, reverse/speed/loop, true imported rest pose, expression/hair controls and a head-focused zoom. Nanako's named native wrapper binds the requested Nanako VAR. Mengmeng's named wrapper binds appearance 1797365316 with Mengmeng skin/makeup/pink grooms and its school blouse/bow/choker/skirt/sneakers/stockings. The source filenames remain in copied-input receipts; no donor VRM body/rig is merged. Stable IDs remain unchanged. Debug Courtyard also shows an idle labelled Mengmeng art display; it has no conversation or schedule. Main cast/story/network rules remain intact.
+
+Executed on Windows, Godot **4.8 stable**, native Forward+ D3D12 / RTX 4060:
+
+| Suite | Final executed result |
+| --- | --- |
+| Character Lab UI/lifecycle/playback | **32 rendered / 27 headless checks**, zero failures |
+| Named look/skin/rig/weights/receipts/outfit | **26 rendered / 18 headless checks**, zero failures |
+| Shared archive bounds and all four targets | **7 checks, 600 retargets (4 × 150)**, zero failures; first/middle/last skeletal poses sampled |
+| Main/Debug cast, E dialogue, story, Lab/back | **25 headless checks**, zero failures |
+| Existing Nanako rig/materials/all 31 authored clips | zero failures (`named-rig.log`) |
+| Existing spring-hair numerical suite | zero failures (`named-hair.log`) |
+| Debug ENet actions, late observer, interaction | **host/client/observer PASS** on localhost UDP 24681 (`named-action-final.log`) |
+| Export verification | **100,912,272-byte PCK**, **32,012,415-byte WASM**, single-thread Web, under the unchanged 100 MiB pack guard |
+
+Native front/face/profile/walk captures for both new looks were reviewed. The actual supplied appearance resolved missing short-sleeved forearms; the original blouse hem is extended into its waistband and a small covered waist body region is retained for deformation safety. This adds no chest panel/lining or body enhancement. Hair remains skinned source-guide ribbons with 11 local spring chains per custom model. Face/makeup bind each model's own source maps. An image import failure caused by saving JPEG normal bytes with a PNG extension was fixed at extraction; the final preparation/import has no corresponding error. A shared radial iris normal now has explicit source provenance; configured iris colors remain independent.
+
+Manual WebGL browser smoke: loaded the final local Main/Debug menu, opened the Lab with Mengmeng's actual look, searched Female Walk, observed playback, switched to Nanako while retaining the clip, scrubbed to pause at 0.49 s, returned to the menu, and entered Debug Courtyard with both models visible. This exercises actual browser UI/rendering, not only the export command. All 600 combinations were tested for pose integrity, not manually watched end-to-end. After the final hem/facing rebuild, the browser was reloaded: Mengmeng faces the player in Debug Courtyard and the Lab opens the final outfit again. Browser end-to-end story choices and ten simultaneous rendered characters were not profiled in this pass.
+
+Initial test attempts caught timeline bounds, imported-rest comparison and the image extension bug; final logs above have no script/test failures. Earlier sandboxed exports logged an editor safe-save/cache error. The final export was rerun with normal editor-cache access and has no ERROR/SCRIPT ERROR lines; safe-save settings and security protections were not changed. Output signature/size and real rendering were checked. The first oversized Web artifact was rejected by the existing guard. Extending the Web-only image compiler to the new folder and applying its scoped texture budget fixed it; native/source quality was retained.
+
+Limits: automatic skin/cloth weights still need manual deformation polish; contact/foot IK, partner staging, props and custom finger weights are incomplete. VaM plugins, VMB morph-stack replay, strand rendering/self-collision and cloth simulation are not ported; the supplied OBJ bodies retain their exported shape. Mengmeng has no VN portrait/plot/dialogue yet. Native three-peer networking passed; WAN/reconnect persistence and ten-client art performance were not added or certified. CI checks were updated but not run remotely, because no push/deployment was performed. Source VAR/FBX/OBJ/DCC and rollback snapshots stay local/ignored; named runtime art and compact motion data are versioned.
+
+Rollback: the existing earlier checkpoints remain, and `.rollback/var_character_integration_20261216/` retains pre-integration wrappers/definitions and the full converted Nanako GLB before image compaction. The active original legacy GLB/import settings are preserved at their prior Git version. Current named assets have their own local Git checkpoint; old snapshots predate the named path mapping and must be restored together with matching code/paths.
+
+
 ## Supported heroine fall and friendlier face — 2026-12-16
 
 The heroine now falls too: FallSeated uses the backward-stumble take from 0.45–1.50 s, stopping in a supported seated landing before its backward roll. SeatedGetUp uses the matching seated-to-standing excerpt from 0.45–2.90 s. Offline bounded, iterative leg placement narrows the low seated knees while retaining bone lengths and foot orientation; sampled maximum lateral knee spacing is **12.53 cm** on the original heroine and **12.85 cm** on the custom heroine. Each library now has **31 clips**, preserving the original 25 and the four earlier recovery clips. Root travel stops at each actor's landing cue, and the heroine rises 13.5–15.95 s before reactions/dialogue. Native elevated views of the landing and recovery were inspected.

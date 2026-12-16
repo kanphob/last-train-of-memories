@@ -1,6 +1,9 @@
+param(
+    [string]$TargetDir = 'assets/characters/custom_student'
+)
 $ErrorActionPreference = 'Stop'
 $projectPath = (Resolve-Path "$PSScriptRoot/..").Path
-$assetPath = Join-Path $projectPath 'assets/characters/custom_student'
+$assetPath = Join-Path $projectPath $TargetDir
 $count = 0
 foreach ($file in Get-ChildItem -LiteralPath $assetPath -Recurse -File | Where-Object Name -match '\.(png|jpg)\.import$') {
     # Dialogue sprites retain their independent lossless 2D import settings.
@@ -13,4 +16,4 @@ foreach ($file in Get-ChildItem -LiteralPath $assetPath -Recurse -File | Where-O
     [IO.File]::WriteAllText($file.FullName, $content, [Text.UTF8Encoding]::new($false))
     $count++
 }
-Write-Output "Configured $count student textures: 2K, mipmaps, VRAM compression, linear normal maps. Reimport Godot next."
+Write-Output "Configured $count textures in ${TargetDir}: 2K, mipmaps, VRAM compression, linear normal maps. Reimport Godot next."

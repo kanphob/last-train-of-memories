@@ -1,0 +1,29 @@
+{
+  "packages": [
+    {
+      "name": "Dnaddr.Nanako_v2_P_26_6_30.1.var",
+      "archive": "source/Dnaddr.Nanako_v2_P_26_6_30.1.var",
+      "sha256": "5ecc2c58513c4b47a3c05cdc0c12261a59accd54053c85fb16f726cf9925bd24",
+      "bytes": 195891836,
+      "creator": "Dnaddr",
+      "declared_license": "CC BY-NC-SA",
+      "scope": "skin/makeup and scalp guides converted into named characters; plugins never executed",
+      "scene_presets": [
+        "Saves/scene/Nanako_v2_P_26.6.30.json"
+      ]
+    },
+    {
+      "name": "Dnaddr.Mengmeng_P_25_5_26.1.var",
+      "archive": "source/Dnaddr.Mengmeng_P_25_5_26.1.var",
+      "sha256": "b2e74bdf532edf5caaabab5d1650a798179dd91254f66362fbe6754a3fcb6355",
+      "bytes": 199780561,
+      "creator": "Dnaddr",
+      "declared_license": "CC BY-NC-SA",
+      "scope": "skin/makeup and scalp guides converted into named characters; plugins never executed",
+      "scene_presets": [
+        "Saves/scene/Mengmeng_P_25.5.26.json"
+      ]
+    }
+  ],
+  "executed_plugins": false
+}

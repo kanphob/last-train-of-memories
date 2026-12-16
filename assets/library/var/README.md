@@ -1,6 +1,6 @@
 # VAR asset library — 2026-12-15
 
-Archived **114 user-supplied packages** (5.07 GiB) with SHA256 verification. Original files were copied, not moved. Nothing in this library is enabled in gameplay.
+Archived **114 user-supplied packages** (5.07 GiB) with SHA256 verification. Original files were copied, not moved. The environment batch remains source-only; the separate named character packages below now supply converted native art.
 
 Raw packages are in source/ behind .gdignore and kept locally outside Git. catalog.json records source paths, hashes, creators, declared licenses and package payloads. Unity bundles need conversion; VaM plugins require Godot implementations. Package presence does not establish conversion or runtime support.
 
@@ -120,3 +120,7 @@ Raw packages are in source/ behind .gdignore and kept locally outside Git. catal
 | Ghostwalden.Large_Classroom_Monster_High.1.var | Unity asset bundle | CC BY | 1 | 0 |
 | VamTastic.Diorama_Eco_Scene.1.var | Unity asset bundle | CC BY | 1 | 0 |
 | Norm.Campfire.1.var | Unity asset bundle | CC BY | 1 | 0 |
+
+## Named character packages — 2026-12-16
+
+The local library also contains the selected Dnaddr Nanako and Mengmeng VAR packages. Their sizes, SHA256, CC BY-NC-SA declarations and scene entries are recorded in `character_packages_20261216.json`, separately from the original 114-package environment batch. Only selected skin/makeup, scalp guides and appearance wardrobe are converted. No VaM or Unity plugin is executed. See [Character Lab](../../../CHARACTER_LAB.md).

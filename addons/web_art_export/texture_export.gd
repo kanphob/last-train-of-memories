@@ -2,13 +2,14 @@
 extends EditorExportPlugin
 ## Only compiler output changes. Native imports, original PNGs and VN art stay intact.
 const STUDENT_ROOT: String = "res://assets/characters/custom_student/"
+const MENGMENG_ROOT: String = "res://assets/characters/imported_student_02/"
 const MAX_SIDE: int = 768
 
 func _get_name() -> String:
 	return "StudentWebTextures"
 
 func _export_file(path: String, _type: String, features: PackedStringArray) -> void:
-	if "web" not in features or not path.begins_with(STUDENT_ROOT) or "/portraits/" in path:
+	if "web" not in features or (not path.begins_with(STUDENT_ROOT) and not path.begins_with(MENGMENG_ROOT)) or "/portraits/" in path:
 		return
 	if path.get_extension().to_lower() not in ["png", "jpg", "jpeg", "webp"]:
 		return
@@ -23,6 +24,8 @@ func _export_file(path: String, _type: String, features: PackedStringArray) -> v
 	var largest := maxi(image.get_width(), image.get_height())
 	var filename_lower := path.get_file().to_lower()
 	var limit := 512 if "normal" in filename_lower or "specular" in filename_lower or "gloss" in filename_lower else MAX_SIDE
+	if path.begins_with(MENGMENG_ROOT):
+		limit = 384 if "normal" in filename_lower or "specular" in filename_lower or "gloss" in filename_lower else 512
 	if "face_base" in filename_lower or "face_makeup" in filename_lower:
 		limit = 1024
 	if largest > limit:

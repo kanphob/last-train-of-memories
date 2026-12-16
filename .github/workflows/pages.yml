@@ -56,8 +56,19 @@ jobs:
           grep -q 'SMILE_TESTS_COMPLETE checks=7 failures=0' test-results/smile-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/smile-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
-          grep -q 'MODE_TESTS_COMPLETE checks=24 failures=0' test-results/modes-ci.log
+          grep -q 'MODE_TESTS_COMPLETE checks=25 failures=0' test-results/modes-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log
+      - name: Verify Character Lab and named characters
+        run: |
+          .tools/godot/linux/godot --headless --path . --script tests/character_lab_tests.gd --quit-after 1800 2>&1 | tee test-results/lab-ci.log
+          grep -q 'CHARACTER_LAB_TESTS_COMPLETE checks=27 failures=0' test-results/lab-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/lab-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/named_student_tests.gd --quit-after 1800 2>&1 | tee test-results/named-ci.log
+          grep -q 'NAMED_STUDENT_TESTS_COMPLETE checks=18 failures=0' test-results/named-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/named-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/lab_archive_tests.gd --quit-after 1800 2>&1 | tee test-results/archive-ci.log
+          grep -q 'LAB_ARCHIVE_TESTS_COMPLETE checks=7 failures=0 retargets=600' test-results/archive-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/archive-ci.log
       - name: Export single-thread WebGL game
         # Timeline hitches must not skip the larger Debug actor's story beats.
         # The full one-minute rendered sequence is exercised locally as well.

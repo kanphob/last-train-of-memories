@@ -1,5 +1,9 @@
 # Last Train of Memories
 
+## Current Character Lab
+
+Choose **Debug → Character Lab** to switch the male, original female, **Nanako** and **Mengmeng**, and preview **150 archived motions + 36 game-ready clips** per model. Search/filter, play/pause, scrub/step, reverse, adjust speed/loop, orbit/zoom and test hair physics. Nanako uses the selected Nanako VAR and remains Debug's heroine; Mengmeng has her own pink twin-tail look and supplied short-sleeved school outfit. Open [CHARACTER_LAB.md](CHARACTER_LAB.md) for named asset paths, rebuilding, controls and limits. This local update is not automatically pushed to the public site.
+
 Godot 4.8 / typed GDScript / Forward+ / Windows. A playable networked courtyard for one host and up to nine clients. The supplied **male VRM is the player**, with retargeted Standard Walk motion. The **female VRM is a stationary classmate NPC**: approach her and press **E** to fade into a local visual novel conversation. No external dependencies or paid assets. See [the character guide](assets/characters/ART_PIPELINE.md), [walking animations](assets/animations/README.md), and [dialogue guide](assets/dialogue/README.md).
 
 The world uses a modular pastel school exterior, soft morning clouds and foliage breeze. See [scene structure/lighting](scenes/world/README.md). Ordinary E dialogue keeps the gameplay camera/world live; Scene 03 uses local cinematic shots and a compact portrait to leave the interacting actors visible.

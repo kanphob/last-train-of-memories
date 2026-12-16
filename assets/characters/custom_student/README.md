@@ -1,3 +1,7 @@
+# Nanako / นานาโกะ — current named integration
+
+Active definition/model files are **nanako.tres**, **nanako.glb** and **nanako.scn**; stable identity remains `custom_student_01`. Debug courtyard/Scene 03 and the original F6 review now reference `nanako.tres`. The requested **Dnaddr.Nanako_v2_P_26_6_30.1.var** supplies skin/makeup and scalp grooms; native spring chains replace VaM simulation. Brown eyes and the original separate black-haired VN portraits remain. Old `heroine_*` files and older instructions below are retained for rollback context; active regeneration uses `tools/prepare_named_students.gd` (legacy prepare commands delegate to it). See [Character Lab](../../../CHARACTER_LAB.md) for current controls, rebuilding, source limits and tests.
+
 # Custom Student 01 — independent character
 
 This character uses the user's OBJ/MTL and matching local VaM assets. **Debug mode now casts her as the courtyard classmate and Scene 03 heroine**, with her own VN portrait set. Main mode retains the original VRM cast; the male player is unchanged in both modes. It contains no old VRM body, skeleton or hair. Its detailed VN sprites remain separate assets linked to this identity.

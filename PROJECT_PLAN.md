@@ -1,5 +1,9 @@
 # Project plan
 
+## Current authorized follow-up — Character Lab and named VAR characters
+
+Implemented a four-character local Lab with all 150 archived FBX takes plus each model's 36 game-ready entries, search/categories, timeline/frame steps, reverse/speed/loop, expressions, orbit/zoom and hair review. The new OBJ body is a separate rig. Nanako now uses the explicitly selected Nanako VAR; Mengmeng uses the supplied appearance and Mengmeng VAR with matching visible school clothes. Named definitions/wrappers preserve stable IDs and Debug's existing casting. Main/ENet authority, story logic and production cast remain unchanged. See [Character Lab](CHARACTER_LAB.md) and [executed checks](tests/TEST_RESULTS.md). Manual deformation/strand polish and a dedicated Mengmeng story/portrait remain content work.
+
 ## Current art and conversation polish — 2026-12-16
 
 Latest Scene 03 pass now makes both characters fall: the protagonist trips forward, while the heroine falls backward into a supported seated pose with close knees. She holds the landing, then uses a matching seated-to-standing excerpt. Six appended one-shots bring each library to 31 clips while retaining the original 25. The 30 + 30 second acting phases, timed choices and smaller drop-only pearl remain. The custom heroine now has a configurable friendly resting smile, lifted lip corners/cheeks and brighter greetings, with softer concern expressions.
@@ -148,4 +152,4 @@ Replace blockout art with consistently styled GLB assets and Korean-inspired nat
 
 ## Validation record
 
-Environment: Windows, Godot **4.8.stable.official.6b1d9928d**, Forward+ D3D12 on NVIDIA RTX 4060. See `tests/TEST_RESULTS.md` for executed checks and limitations. No paid assets or external libraries were introduced. Git repository initialized; no automatic commit was made.
+Environment: Windows, Godot **4.8.stable.official.6b1d9928d**, Forward+ D3D12 on NVIDIA RTX 4060. See `tests/TEST_RESULTS.md` for executed checks and limitations. No paid assets or external libraries were introduced. Git version control is used for local checkpoints; publication is a separate step.

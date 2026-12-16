@@ -1,0 +1,621 @@
+{
+  "preset": "Saves/Person/appearance/1797365316.json",
+  "preset_sha256": "52c39b4f9abf02d3f8fbf5a9b339e3f1fa1481b836774ba11d53ccea590660bf",
+  "packages": {
+    "Dnaddr.Mengmeng_P_25_5_26.1": {
+      "creator": "",
+      "license": "CC BY-NC-SA",
+      "promotional_link": ""
+    },
+    "YameteOuji.Sneaker_Egregious.1": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://www.patreon.com/user?u=8403161&fan_landing=true"
+    },
+    "YameteOuji.Neck_ChokerLaceA.2": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://yameteouji.wixsite.com/store"
+    },
+    "YameteOuji.U01_BowA.2": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://yameteouji.wixsite.com/store"
+    },
+    "YameteOuji.Blouse_OL_SE.2": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://yameteouji.wixsite.com/store"
+    },
+    "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1": {
+      "creator": "YameteOuji",
+      "license": "CC BY",
+      "promotional_link": "https://yameteouji.wixsite.com/store"
+    },
+    "paledriver.Eyes_reflection_and_shadow.1": {
+      "creator": "paledriver",
+      "license": "CC BY",
+      "promotional_link": "https://www.patreon.com/paledriver"
+    },
+    "VirtaArtieMitchel.VAMpyr_haloween_2023.2": {
+      "creator": "VirtaArtieMitchel",
+      "license": "CC BY",
+      "promotional_link": ""
+    },
+    "Dnaddr.Nanako_v2_P_26_6_30.1": {
+      "creator": "",
+      "license": "CC BY-NC-SA",
+      "promotional_link": ""
+    }
+  },
+  "files": [
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/萌萌双马尾23.8.22/Face_Makeup_GQ_23.8.22-3.png",
+      "file": "textures\\face_base.png",
+      "sha256": "12ed6e34356705a64be864786c15fef00c60afe7da3717065a4cf48620db5d27",
+      "role": "faceDiffuseUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/Fei_HD_1.14/Face_Makeup_2.png",
+      "file": "textures\\face_makeup.png",
+      "sha256": "5dd78d8e00f337c468c5ae2fd01190be36736006340e47e844d0f1ed64ad3f2d",
+      "role": "faceDecalUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/火影水影23.8.9/Body_Mapping_23.3.22.png",
+      "file": "textures\\torso_base.png",
+      "sha256": "de732ff0ee303ee422f6a232f20cf5b3eac0081553e834e0457c9def732d7cba",
+      "role": "torsoDiffuseUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/火影水影23.8.9/Sizhi_23.5.26-3.png",
+      "file": "textures\\limbs_base.png",
+      "sha256": "57010dd9e677915f0c2818f4ed8fbab0e8845a0ee9be4a2c556124bacbcb85f5",
+      "role": "limbsDiffuseUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/faceN.jpg",
+      "file": "textures\\face_normal.jpg",
+      "sha256": "e017700db4658c4a19d09015f0eb144adc29df0e33c21e87a593bed818a9012e",
+      "role": "faceNormalUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/Fei_HD_1.14/LimbsN.png",
+      "file": "textures\\limbs_normal.png",
+      "sha256": "3cbf3cd7f2c7caae71b72631da9759ed6e5a092ec804522e8012222d283426e4",
+      "role": "limbsNormalUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/faceS - 23.2.20.jpg",
+      "file": "textures\\face_specular.jpg",
+      "sha256": "1b2dd8a938413de46250838cd528fc824d677a38c1256c8c39e40a89ac7f52bb",
+      "role": "faceSpecularUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/Torso_S_10.3.jpg",
+      "file": "textures\\torso_specular.jpg",
+      "sha256": "11953dc864a4319129fac71d0e9894dad10b937e838d3ef5c7fb29160483d66a",
+      "role": "torsoSpecularUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/limbsS_23.2.20.png",
+      "file": "textures\\limbs_specular.png",
+      "sha256": "c0b97b228504fb5b78f1cb56cc944487ab08950608efe835cc9cb03425217d50",
+      "role": "limbsSpecularUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/faceG - 23.2.20.jpg",
+      "file": "textures\\face_gloss.jpg",
+      "sha256": "3074356f11741b4aab7a127fe6b634ed5cd67864783146d7aa4eede5e7824c3d",
+      "role": "faceGlossUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/Torso_G_10.3.jpg",
+      "file": "textures\\torso_gloss.jpg",
+      "sha256": "a49ec358e2d92c775bd35fbcb768677479195cb396c595719f8d04a38c06db65",
+      "role": "torsoGlossUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/双低马尾23.2.20/limbsG_23.2.20.png",
+      "file": "textures\\limbs_gloss.png",
+      "sha256": "4f07caaa94a888f07a4c757b28662eac2b7f180ad23afc51d9d94892d3527139",
+      "role": "limbsGlossUrl"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/Fei_HD_1.14/mouthD3.jpg",
+      "file": "textures\\tongue.jpg",
+      "sha256": "2ccbfb89f60be656f1f95f05ce31f659ee02dcadf54dbd077baa1bd09334e96e",
+      "role": "tongue"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Atom/Person/Textures/Fei_HD_1.14/Tongue map.jpg",
+      "file": "textures\\mouth.jpg",
+      "sha256": "eb134a91ee30a110c68f742b891d6d4c095f9b4cf223c301d5ba42fd48d3b3a7",
+      "role": "mouth"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/Shoes_SneakerEgregious.vab",
+      "file": "vam_source\\OriginalShoes.vab",
+      "sha256": "b1cfdd8cd4224b3c637b016b4b106b999251e95748d313f9e13e4d0e08b9cd46",
+      "role": "OriginalShoes"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/Shoes_SneakerEgregious.vaj",
+      "file": "vam_source\\OriginalShoes.vaj",
+      "sha256": "2c15b574ee4dcfca10f9c890124b98a1389e7df6799ec4a18b817e2451946af7",
+      "role": "OriginalShoes"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_diffuse.png",
+      "file": "textures\\OriginalShoes_Sole_diffuse.png",
+      "sha256": "e9a071bb7101641b75daf288ecda5e538fd4e7b86e1248999b9415529f99f7f0",
+      "role": "OriginalShoes diffuse"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_normal.png",
+      "file": "textures\\OriginalShoes_Sole_normal.png",
+      "sha256": "e2eb9ccbf0f82a88a569e1930f9d441481ad6ea5aaef6cc7dd6bdc5d9680fd5c",
+      "role": "OriginalShoes normal"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_specular.png",
+      "file": "textures\\OriginalShoes_Sole_specular.png",
+      "sha256": "ed42db5d96c2c1891a12fc9184013bb25f2300c23ecb12377310f87fc28a0a8e",
+      "role": "OriginalShoes specular"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_gloss.png",
+      "file": "textures\\OriginalShoes_Sole_gloss.png",
+      "sha256": "871e1b6061c154f50844cebbf41a97c7aede997e98f8ab5d98e3f1cffcdd7d3d",
+      "role": "OriginalShoes gloss"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_diffuse.png",
+      "file": "textures\\OriginalShoes_Laces_diffuse.png",
+      "sha256": "e9a071bb7101641b75daf288ecda5e538fd4e7b86e1248999b9415529f99f7f0",
+      "role": "OriginalShoes diffuse"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_normal.png",
+      "file": "textures\\OriginalShoes_Laces_normal.png",
+      "sha256": "e2eb9ccbf0f82a88a569e1930f9d441481ad6ea5aaef6cc7dd6bdc5d9680fd5c",
+      "role": "OriginalShoes normal"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_specular.png",
+      "file": "textures\\OriginalShoes_Laces_specular.png",
+      "sha256": "ed42db5d96c2c1891a12fc9184013bb25f2300c23ecb12377310f87fc28a0a8e",
+      "role": "OriginalShoes specular"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_gloss.png",
+      "file": "textures\\OriginalShoes_Laces_gloss.png",
+      "sha256": "871e1b6061c154f50844cebbf41a97c7aede997e98f8ab5d98e3f1cffcdd7d3d",
+      "role": "OriginalShoes gloss"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_transparency.png",
+      "file": "textures\\OriginalShoes_Laces_alpha.png",
+      "sha256": "da99a0cdbe9c47a57bd9b6d1b69a0ce944b55923d2c9c86a90976d2741727c53",
+      "role": "OriginalShoes alpha"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_diffuse.png",
+      "file": "textures\\OriginalShoes_Stripes_diffuse.png",
+      "sha256": "e9a071bb7101641b75daf288ecda5e538fd4e7b86e1248999b9415529f99f7f0",
+      "role": "OriginalShoes diffuse"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_normal.png",
+      "file": "textures\\OriginalShoes_Stripes_normal.png",
+      "sha256": "e2eb9ccbf0f82a88a569e1930f9d441481ad6ea5aaef6cc7dd6bdc5d9680fd5c",
+      "role": "OriginalShoes normal"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_specular.png",
+      "file": "textures\\OriginalShoes_Stripes_specular.png",
+      "sha256": "ed42db5d96c2c1891a12fc9184013bb25f2300c23ecb12377310f87fc28a0a8e",
+      "role": "OriginalShoes specular"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_gloss.png",
+      "file": "textures\\OriginalShoes_Stripes_gloss.png",
+      "sha256": "871e1b6061c154f50844cebbf41a97c7aede997e98f8ab5d98e3f1cffcdd7d3d",
+      "role": "OriginalShoes gloss"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_transparency.png",
+      "file": "textures\\OriginalShoes_Stripes_alpha.png",
+      "sha256": "da99a0cdbe9c47a57bd9b6d1b69a0ce944b55923d2c9c86a90976d2741727c53",
+      "role": "OriginalShoes alpha"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_diffuse.png",
+      "file": "textures\\OriginalShoes_Base_diffuse.png",
+      "sha256": "e9a071bb7101641b75daf288ecda5e538fd4e7b86e1248999b9415529f99f7f0",
+      "role": "OriginalShoes diffuse"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_normal.png",
+      "file": "textures\\OriginalShoes_Base_normal.png",
+      "sha256": "e2eb9ccbf0f82a88a569e1930f9d441481ad6ea5aaef6cc7dd6bdc5d9680fd5c",
+      "role": "OriginalShoes normal"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_specular.png",
+      "file": "textures\\OriginalShoes_Base_specular.png",
+      "sha256": "ed42db5d96c2c1891a12fc9184013bb25f2300c23ecb12377310f87fc28a0a8e",
+      "role": "OriginalShoes specular"
+    },
+    {
+      "package": "YameteOuji.Sneaker_Egregious.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Shoes_SneakerEgregious/YameteOuji_Shoes_SneakerEgregious_tex_gloss.png",
+      "file": "textures\\OriginalShoes_Base_gloss.png",
+      "sha256": "871e1b6061c154f50844cebbf41a97c7aede997e98f8ab5d98e3f1cffcdd7d3d",
+      "role": "OriginalShoes gloss"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/Neck_ChokerLaceA2.vab",
+      "file": "vam_source\\OriginalChoker.vab",
+      "sha256": "fc7852aee4a5bbc8c97b9664ddb7feb20ceaa553452254e13373f1183af0b9e2",
+      "role": "OriginalChoker"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/Neck_ChokerLaceA2.vaj",
+      "file": "vam_source\\OriginalChoker.vaj",
+      "sha256": "7b0309a6a97b3d722f1170cfe69c5dd7d9054802ddff8b7f2899aa41845da619",
+      "role": "OriginalChoker"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/YameteOuji_Neck_ChokerLaceA_tex_diffuse.png",
+      "file": "textures\\OriginalChoker_chokerA.001_diffuse.png",
+      "sha256": "aedf7d09fb1a6787f54df17ff774b584650e60c34c5866520fd632c2cdec7689",
+      "role": "OriginalChoker diffuse"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/YameteOuji_Neck_ChokerLaceA_tex_normal.png",
+      "file": "textures\\OriginalChoker_chokerA.001_normal.png",
+      "sha256": "c5c68ae46d7bffff70b740d3189a9827a9b2fdbf54b651981d77fd7ad0d56575",
+      "role": "OriginalChoker normal"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/YameteOuji_Neck_ChokerLaceA_tex_specular.png",
+      "file": "textures\\OriginalChoker_chokerA.001_specular.png",
+      "sha256": "abe3b9bfd467c260020758fdcb5c6b2c1a4442f2fac09c616911db5f425d593e",
+      "role": "OriginalChoker specular"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/YameteOuji_Neck_ChokerLaceA_tex_gloss.png",
+      "file": "textures\\OriginalChoker_chokerA.001_gloss.png",
+      "sha256": "65c7e88b5f8e0582e6a8484cfcb4ca73589d44ac2eb177139ad5964edb566f6f",
+      "role": "OriginalChoker gloss"
+    },
+    {
+      "package": "YameteOuji.Neck_ChokerLaceA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_Neck_ChokerLaceA/YameteOuji_Neck_ChokerLaceA_tex_alpha.png",
+      "file": "textures\\OriginalChoker_chokerA.001_alpha.png",
+      "sha256": "2bc04f605d39d45636c4627537bd31f145c10278ea3114f071ba14ed65d1a7dc",
+      "role": "OriginalChoker alpha"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/U01_BowA.vab",
+      "file": "vam_source\\OriginalRibbon.vab",
+      "sha256": "a31a926d36ae43505243e17e305259df4c939c7ffcfa810414570530e12ba4a4",
+      "role": "OriginalRibbon"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/U01_BowA.vaj",
+      "file": "vam_source\\OriginalRibbon.vaj",
+      "sha256": "ce189642f7bf931e535df528decb5d6f2bddd2cd9147f2ccea5b3e610c77e6ec",
+      "role": "OriginalRibbon"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/YmO_U01_BowA_diffuse.png",
+      "file": "textures\\OriginalRibbon_Base_diffuse.png",
+      "sha256": "7c5172fb2cabc7849a89e8c57e1b6af52b896f5f9bd9e076105704d446607b67",
+      "role": "OriginalRibbon diffuse"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/YmO_U01_BowA_normal.png",
+      "file": "textures\\OriginalRibbon_Base_normal.png",
+      "sha256": "1163d613b9764cd71d2073d2d0c63f84fac2865cebd0bda65d8fd4348d0698ba",
+      "role": "OriginalRibbon normal"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/YmO_U01_BowA_specular.png",
+      "file": "textures\\OriginalRibbon_Base_specular.png",
+      "sha256": "92f8e9c0076e56c9b0c6f352898fca69b2a668d277230a6f127366935e5478bf",
+      "role": "OriginalRibbon specular"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/YmO_U01_BowA_gloss.png",
+      "file": "textures\\OriginalRibbon_Base_gloss.png",
+      "sha256": "7944482aec2f510426cbdfe8bbd1e29eaa68a9a1dfa1142aa6a98067b895d521",
+      "role": "OriginalRibbon gloss"
+    },
+    {
+      "package": "YameteOuji.U01_BowA.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YameteOuji_U01_BowA/YmO_Cube_tex_sim.png",
+      "file": "textures\\OriginalRibbon_Cube_diffuse.png",
+      "sha256": "f41c97c1f91f435a37733e8ba0de1b0557d826a15f48758674b46c1c2e85a390",
+      "role": "OriginalRibbon diffuse"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE.vab",
+      "file": "vam_source\\OriginalBlouse.vab",
+      "sha256": "b63130a46d74483f124d284bb817e54ac2d45fc18bebf8f5f4b6c99398c8b807",
+      "role": "OriginalBlouse"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE.vaj",
+      "file": "vam_source\\OriginalBlouse.vaj",
+      "sha256": "72ffdf805fecbcf1543703811c561971c31f6792bd6314ce5df59f24665246b1",
+      "role": "OriginalBlouse"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE_tex_diffuse_whi.png",
+      "file": "textures\\OriginalBlouse_OL_blouse_diffuse.png",
+      "sha256": "980c305620643aaca217a4b73398ea624535dead37be965222df8325646c3cc3",
+      "role": "OriginalBlouse diffuse"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE_tex_normal.png",
+      "file": "textures\\OriginalBlouse_OL_blouse_normal.png",
+      "sha256": "a052fdc5d781b1bd084153c2d42d2e2bef915acbd4d134cdce90535bf54965c7",
+      "role": "OriginalBlouse normal"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE_tex_specular.png",
+      "file": "textures\\OriginalBlouse_OL_blouse_specular.png",
+      "sha256": "f5bb854b2fbd92bc5082d06f33a93af43ea3ce1aa4c601e41fa57960be1edfa5",
+      "role": "OriginalBlouse specular"
+    },
+    {
+      "package": "YameteOuji.Blouse_OL_SE.2",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Blouse_OL01SS_SE/Blouse_OL01SS_SE_tex_gloss.png",
+      "file": "textures\\OriginalBlouse_OL_blouse_gloss.png",
+      "sha256": "cbe8b665f297701768dd730025878290e30e7d4179e8a70b3f5a039f248d66bb",
+      "role": "OriginalBlouse gloss"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/Skirt_Lo01Pl.vab",
+      "file": "vam_source\\OriginalSkirt.vab",
+      "sha256": "4d305db26f73873f9103017dacc33c985ab6ac63648203a40b3698c9955352de",
+      "role": "OriginalSkirt"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/Skirt_Lo01Pl.vaj",
+      "file": "vam_source\\OriginalSkirt.vaj",
+      "sha256": "6783f601ac4770d17da3d76f624e68066c48c093a5b5469ff31eaa1a4da54552",
+      "role": "OriginalSkirt"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/YmO_Skirt_Lo01Pl_tex_diffuse_bows.png",
+      "file": "textures\\OriginalSkirt_Default.006_diffuse.png",
+      "sha256": "06aebf1c4bcd85ed4dde546894811ee83eed85033712bd03566448429aabf8d7",
+      "role": "OriginalSkirt diffuse"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/YmO_Skirt_Lo01Pl_tex_normal.png",
+      "file": "textures\\OriginalSkirt_Default.006_normal.png",
+      "sha256": "1003065abcde804214fe3ad44fd1eab2f7f8b0d4b111d75c3ba87924218de830",
+      "role": "OriginalSkirt normal"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/YmO_Skirt_Lo01Pl_tex_gloss.png",
+      "file": "textures\\OriginalSkirt_Default.006_specular.png",
+      "sha256": "c0b3457278f3c02dd8cabde2099833032cc8ff692acdfbbb4f38024b997e851b",
+      "role": "OriginalSkirt specular"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/YmO_Skirt_Lo01Pl_tex_gloss.png",
+      "file": "textures\\OriginalSkirt_Default.006_gloss.png",
+      "sha256": "c0b3457278f3c02dd8cabde2099833032cc8ff692acdfbbb4f38024b997e851b",
+      "role": "OriginalSkirt gloss"
+    },
+    {
+      "package": "YameteOuji.Skirt_Lo01Pl-Lo02Pl.1",
+      "entry": "Custom/Clothing/Female/YameteOuji/YmO_Skirt_Lo01Pl/YmO_Skirt_Lo01Pl_tex_alpha.png",
+      "file": "textures\\OriginalSkirt_Default.006_alpha.png",
+      "sha256": "473944112a086e4d69826164fffeca90ea80f8004f5711831ee88f89b0943e6a",
+      "role": "OriginalSkirt alpha"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes upper shadow.vab",
+      "file": "vam_source\\OriginalEyeUpper.vab",
+      "sha256": "4f5209955a18aa8a87d615000ccb1ab4ea7b91f9770e8beedd50aedab4c9861c",
+      "role": "OriginalEyeUpper"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes upper shadow.vaj",
+      "file": "vam_source\\OriginalEyeUpper.vaj",
+      "sha256": "0e2b87bdb33b12285394363d39f48341d684465aa6482cfc7e779a3fc7ea8684",
+      "role": "OriginalEyeUpper"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Male/paledriver/Eyes reflection and shadow/Shadow upper.png",
+      "file": "textures\\OriginalEyeUpper_EyeReflection_alpha.png",
+      "sha256": "ebc6b7a4e47302ef5496769b87da89a11c07c89e58e15c80ce0824c369702c66",
+      "role": "OriginalEyeUpper alpha"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes reflection.vab",
+      "file": "vam_source\\OriginalEyeReflection.vab",
+      "sha256": "4f5209955a18aa8a87d615000ccb1ab4ea7b91f9770e8beedd50aedab4c9861c",
+      "role": "OriginalEyeReflection"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Female/paledriver/Eyes reflection and shadow/Eyes reflection.vaj",
+      "file": "vam_source\\OriginalEyeReflection.vaj",
+      "sha256": "852b7ecafff60490f18198ac3af7162296e8333833667e889b408b46f55fce22",
+      "role": "OriginalEyeReflection"
+    },
+    {
+      "package": "paledriver.Eyes_reflection_and_shadow.1",
+      "entry": "Custom/Clothing/Male/paledriver/Eyes reflection and shadow/Normal.png",
+      "file": "textures\\OriginalEyeReflection_EyeReflection_normal.png",
+      "sha256": "9618f9f96731eede2181723fb0609c346f5012f0b686a49b82127d020f5fa5f0",
+      "role": "OriginalEyeReflection normal"
+    },
+    {
+      "package": "VirtaArtieMitchel.VAMpyr_haloween_2023.2",
+      "entry": "Custom/Clothing/Female/VirtaArtieMitchel/Vampyr_stockings/Vampyr_stockings.vab",
+      "file": "vam_source\\OriginalStockings.vab",
+      "sha256": "7741dac74e6f7f7bd5886697f06fe9e2d62634a476940574c5378ff18532b6d5",
+      "role": "OriginalStockings"
+    },
+    {
+      "package": "VirtaArtieMitchel.VAMpyr_haloween_2023.2",
+      "entry": "Custom/Clothing/Female/VirtaArtieMitchel/Vampyr_stockings/Vampyr_stockings.vaj",
+      "file": "vam_source\\OriginalStockings.vaj",
+      "sha256": "2985408d66f4552c28ea4266332ab26d89e33b1482ad13ff4fa42b57ae4486e0",
+      "role": "OriginalStockings"
+    },
+    {
+      "package": "VirtaArtieMitchel.VAMpyr_haloween_2023.2",
+      "entry": "Custom/Clothing/Female/VirtaArtieMitchel/Vampyr_stockings/Stockings/vampyr_Stockings_BaseColor.png",
+      "file": "textures\\OriginalStockings_Stockings_diffuse.png",
+      "sha256": "a62cc828b2852c1064adc1f0c53e87c29293edd4213d6e8f4a9b949343e6cd6a",
+      "role": "OriginalStockings diffuse"
+    },
+    {
+      "package": "VirtaArtieMitchel.VAMpyr_haloween_2023.2",
+      "entry": "Custom/Clothing/Female/VirtaArtieMitchel/Vampyr_stockings/Stockings/vampyr_Stockings_Normal.png",
+      "file": "textures\\OriginalStockings_Stockings_normal.png",
+      "sha256": "61c16cb8829e5861d26e5955a86acbe91d874113581fcf1789d692025ad70b6f",
+      "role": "OriginalStockings normal"
+    },
+    {
+      "package": "VirtaArtieMitchel.VAMpyr_haloween_2023.2",
+      "entry": "Custom/Clothing/Female/VirtaArtieMitchel/Vampyr_stockings/Stockings/vampyr_opacity.png",
+      "file": "textures\\OriginalStockings_Stockings_alpha.png",
+      "sha256": "307d2ecd254825119f0a2f6beb3f27bc87fc69161892463712c727a6bedf54bb",
+      "role": "OriginalStockings alpha"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/bangs_02.vab",
+      "file": "vam_source\\HairGuide_0.vab",
+      "sha256": "494bc7dfca0bbbef18903b2065405ebb91735c91cca790b922eeee8cf83359ac",
+      "role": "HairGuide_0"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/bangs_02.vaj",
+      "file": "vam_source\\HairGuide_0.vaj",
+      "sha256": "ba8a0622b93e4261a2a4118138b0d9d335b6c6a31479ffe1673c979b83d3afc9",
+      "role": "HairGuide_0"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/bangs_03.vab",
+      "file": "vam_source\\HairGuide_1.vab",
+      "sha256": "c91fbe5f7ee2634287548ec5a5f583bb593ce1b847b449473196519354ecbac1",
+      "role": "HairGuide_1"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/bangs_03.vaj",
+      "file": "vam_source\\HairGuide_1.vaj",
+      "sha256": "d6cea92cc36503b40451252bb56d7668c22e8c97403d8008b9988993b065e65a",
+      "role": "HairGuide_1"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/Bangs_0141.vab",
+      "file": "vam_source\\HairGuide_2.vab",
+      "sha256": "4fb96ec439cc336e0bd2beb2575b9301c18edd13f74cc58c1b7c45d02ccb7263",
+      "role": "HairGuide_2"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/Bangs_0141.vaj",
+      "file": "vam_source\\HairGuide_2.vaj",
+      "sha256": "fb297afe6632ff839ae5e58f22c534ce1bce71f65b2218f460dd375bb5e0dbc7",
+      "role": "HairGuide_2"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/Bangs_0165.vab",
+      "file": "vam_source\\HairGuide_3.vab",
+      "sha256": "a1b55d9c6a7061240df2953b80ad02612d634ef8ad59dc2f45758e0742f3f087",
+      "role": "HairGuide_3"
+    },
+    {
+      "package": "Dnaddr.Mengmeng_P_25_5_26.1",
+      "entry": "Custom/Hair/Female/Dnaddr/dnaddr/Bangs_0165.vaj",
+      "file": "vam_source\\HairGuide_3.vaj",
+      "sha256": "61c431f85f213df06f9e03901fe6b72d3116decc0593864d3fc7df0c1e962435",
+      "role": "HairGuide_3"
+    },
+    {
+      "package": "Dnaddr.Nanako_v2_P_26_6_30.1",
+      "entry": "Custom/Atom/Person/Textures/！！！！！！！！美瞳+睫毛+化妆+阴毛+舌头/！！美瞳makeup/Normals/d_eyes-Dummy-01_N.jpg",
+      "file": "textures/iris_normal.jpg",
+      "sha256": "ca39c4211ceda1b44dcfd67d72feb85a9586b48688017d7a591946b83c536532",
+      "role": "shared radial iris normal; configured iris color is independent"
+    }
+  ],
+  "scope": "visible outer clothes, stockings, four eye overlays, skin/makeup/PBR maps and groom data from VAR/preset; no plugin code or physics executed"
+}

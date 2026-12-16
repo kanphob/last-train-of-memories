@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=4 format=3]
+[ext_resource type="Script" path="res://src/character/character_definition.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/characters/imported_student_02/mengmeng.scn" id="2"]
+[ext_resource type="AnimationLibrary" path="res://assets/characters/custom_student/heroine_animations.res" id="3"]
+[resource]
+script = ExtResource("1")
+identity_id = &"custom_student_02"
+display_name = "Mengmeng / เหมิงเหมิง"
+gameplay_model = ExtResource("2")
+model_yaw_degrees = 180.0
+animation_player_path = NodePath("GameplayAnimation")
+authored_animations = ExtResource("3")
+event_animations = Dictionary[String, String]({"bump_back": "authored/BumpBack", "pickup": "authored/Pickup", "carry_books": "authored/CarryBooks", "look_around": "authored/LookAround", "rub_shoulder": "authored/RubShoulder", "acknowledge": "authored/Acknowledge", "dismiss": "authored/Dismiss", "kneel_down": "authored/KneelDown", "reach_out": "authored/ReachOut", "fall_forward": "authored/FallForward", "get_up": "authored/GetUp", "look_behind": "authored/LookBehind", "shake_head": "authored/ShakeHead", "fall_seated": "authored/FallSeated", "seated_get_up": "authored/SeatedGetUp"})
+animation_names = Dictionary[String, String]({"idle": "authored/FemaleIdle", "walk": "authored/FemaleWalk", "run": "authored/Running", "jump": "authored/JumpIdle", "jump_run": "authored/JumpRun", "crouch_idle": "authored/CrouchIdle", "crouch_walk": "authored/Sneak", "talk": "authored/TalkFemale", "interaction": "Interact"})
+arm_clearance_enabled = true
+arm_clearance_margin = 0.01
+torso_width_ratio = 0.80
+rest_smile = 0.5
+skin_token = ""
+hair_token = ""
+clothing_token = ""
