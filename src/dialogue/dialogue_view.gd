@@ -153,10 +153,10 @@ func begin(data: DialogueConversation) -> void:
 	conversation = data
 	background.texture = null if data.live_background else data.background
 	background.visible = not data.live_background and data.background != null
-	portrait.texture = data.portrait
-	portrait_target = data.portrait
+	portrait.texture = null
+	portrait_target = null
 	portrait.self_modulate.a = 1.0
-	portrait.visible = data.portrait != null
+	portrait.hide()
 	portrait.anchor_left = 0.73 if data.compact_portrait else 0.42
 	portrait.anchor_right = 1.0 if data.compact_portrait else 0.94
 	portrait.anchor_top = 0.08 if data.compact_portrait else 0.02
@@ -209,8 +209,9 @@ func _show_line(index: int) -> void:
 		choices.add_child(button)
 	choices.hide()
 	next_button.show()
-	_set_portrait(conversation.portrait_for(entry))
-	facial_cue.emit(entry.speaker_role, entry.portrait_expression)
+	_set_portrait(conversation.portrait_for(entry) if entry.speaker_role == DialogueEntry.Speaker.NPC else null)
+	var facial_expression := entry.facial_expression if not entry.facial_expression.is_empty() else entry.portrait_expression
+	facial_cue.emit(entry.speaker_role, facial_expression)
 	_update_presentation(entry.speaker_role, false)
 	if not transitioning:
 		_set_performer(entry.speaker_role)
@@ -329,12 +330,12 @@ func _update_presentation(role: int, choosing: bool) -> void:
 	speaker.add_theme_color_override("font_color", Color("8a495a") if use_vn else Color("ded4c7"))
 	body.add_theme_color_override("default_color", Color("473b3d") if use_vn else Color("fff8ed"))
 	hint.add_theme_color_override("font_color", Color("89756b") if use_vn else Color("c8cbd0"))
-	portrait.visible = true
+	portrait.visible = use_vn
 	presentation_transition = create_tween().set_parallel(true)
-	presentation_transition.tween_property(portrait, "modulate:a", 1.0 if use_vn else 0.0, 0.18).set_trans(Tween.TRANS_SINE)
 	presentation_transition.tween_property(tint, "modulate:a", 1.0 if use_vn else 0.0, 0.18).set_trans(Tween.TRANS_SINE)
-	if not use_vn:
-		presentation_transition.chain().tween_callback(func() -> void: portrait.hide())
+	portrait.modulate.a = 0.0
+	if use_vn:
+		presentation_transition.tween_property(portrait, "modulate:a", 1.0, 0.18).set_trans(Tween.TRANS_SINE)
 
 func _set_performer(role: int) -> void:
 	if speaking_role == role:

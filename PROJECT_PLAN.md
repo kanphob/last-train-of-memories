@@ -1,5 +1,19 @@
 # Project plan
 
+## Debug entry points, NPC sandbox and doorway polish — 2026-12-17
+
+Debug opens **Scene Start**, **Sandbox (Freewalk)**, **VN Scene Test**, **Character Lab** and **Map Lab**. Scene Start runs the full opening. VN Scene Test opens Scene 03 at its conversation and returns to the menu after review. Sandbox starts as an offline game with three preview actors. Use its tools to place actors, start room waypoint routes and play or hold the existing pose presets.
+
+School doors now align the player before opening and use the existing physics motor to walk across the threshold. The player walks out of the destination after a short local fade. The authored grip and hand IK play only when opening a closed single leaf. Double leaves open during the approach and use the normal walk. See [door traversal and Sandbox controls](scenes/world/README.md).
+
+## Playable school interiors — 2026-12-17
+
+The six local DragonPhantom interiors now connect to both Windows gameplay modes. The exterior door leads to the lobby, and the lobby connects to the school hallway and four signed room doors. Walk up to a threshold to play the supplied inwards opening beat, then continue into the room. Every destination has an exit, a solid floor, and authored wall collision. The ENet host controls crossing and sends each player's current room to late joiners. See [school traversal and setup](scenes/world/README.md#playable-school-interiors).
+
+## AddonPackages review and environment art — 2026-12-17
+
+Windows Debug now has an Asset Library with the complete 374-package local catalog, on-demand source image previews and six converted DragonPhantom school interiors. ZRSX supplies 264 local image maps and nine material sources applied to the playable Debug courtyard. Character Lab has local swaps for thirteen hair designs, three AT5 lash sets and a blouse/skirt/socks set on both named characters. Python conversion tools and all converted source packs remain local. Further work includes interactive furniture, clothing deformation polish and conversion of additional source types.
+
 ## Current blouse and groom polish — 2026-12-16
 
 Mengmeng's original short-sleeved blouse has a small bounded lift on its lower front surface and a slightly rounder chest fit. The source mesh/UVs and covered garment layers remain; no new front panel is introduced. Nanako's fringe is preserved while side, ponytail and nape source-guide layers are fuller, closing the visible rear split. Both named models and Godot wrappers were rebuilt. Character Lab, rig, hair-motion, Main/Debug mode and Web art tests passed locally. The browser pack remains below its existing size gate. Extreme poses and hair/cloth collisions still need manual art review; no push/deployment was performed.

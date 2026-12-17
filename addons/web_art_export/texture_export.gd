@@ -27,7 +27,23 @@ func _get_name() -> String:
 	return "StudentWebTextures"
 
 func _export_file(path: String, _type: String, features: PackedStringArray) -> void:
-	if "web" not in features or (not path.begins_with(STUDENT_ROOT) and not path.begins_with(MENGMENG_ROOT)) or "/portraits/" in path:
+	if "web" not in features:
+		return
+	if path == STUDENT_ROOT + "portraits/expression_sheet_v1.png":
+		skip()
+		return
+	if path.begins_with(DebugContent.EXPRESSION_FOLDER) and path.get_extension() == "png":
+		# Package only the full-resolution sprites used in Scene 03.
+		if path == DebugContent.EXPRESSION_PATH % "neutral":
+			_export_scene_portrait(path)
+			return
+		for cue: Array in DebugContent.STORY_CUES.values():
+			if path == DebugContent.EXPRESSION_PATH % cue[0]:
+				_export_scene_portrait(path)
+				return
+		skip()
+		return
+	if (not path.begins_with(STUDENT_ROOT) and not path.begins_with(MENGMENG_ROOT)) or "/portraits/" in path:
 		return
 	if path.get_extension().to_lower() not in ["png", "jpg", "jpeg", "webp"]:
 		return
@@ -73,3 +89,18 @@ func _export_file(path: String, _type: String, features: PackedStringArray) -> v
 		push_error("Web texture conversion failed: " + path)
 		return
 	add_file("res://web_student_textures/" + filename, FileAccess.get_file_as_bytes(temporary), true)
+
+func _export_scene_portrait(path: String) -> void:
+	var source := load(path) as Texture2D
+	var image := source.get_image()
+	var portrait := PortableCompressedTexture2D.new()
+	portrait.set_keep_compressed_buffer(true)
+	portrait.create_from_image(image, PortableCompressedTexture2D.COMPRESSION_MODE_LOSSY, false, 0.94)
+	var cache := "res://.godot/web_student_portraits/"
+	DirAccess.make_dir_recursive_absolute(cache)
+	var filename := path.sha256_text() + ".res"
+	var temporary := cache + filename
+	if ResourceSaver.save(portrait, temporary, ResourceSaver.FLAG_COMPRESS) != OK:
+		push_error("Web portrait conversion failed: " + path)
+		return
+	add_file("res://web_student_portraits/" + filename, FileAccess.get_file_as_bytes(temporary), true)

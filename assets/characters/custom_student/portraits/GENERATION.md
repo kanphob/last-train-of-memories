@@ -1,5 +1,9 @@
 # Custom Student 01 portrait generation
 
+## Nanako expression and pose set — 2026-12-17
+
+The 24 waist-up PNG variants are in `expressions_v1/`. Its `README.md` lists the expressions and `expression_sheet_v1.png` previews the set. These sprites share a neutral master, restrained facial acting (about 30%) and standing poses that match each emotion. Debug Scene 03 uses eight expressions and the neutral fallback through `DebugContent.story()`.
+
 ## Pose variants — 2026-12-16
 
 Built-in `image_gen.imagegen`, via the imagegen skill, one call per asset with `transparent_background=true`. Exact prompts and reference roles are preserved in `poses_v1_prompts.json`. References are the user's two pose collages (`../reference/portrait_poses_reference.png`, `portrait_poses_reference_extra.png`) and the existing neutral sprite for painted style/identity. No CLI/API fallback or external dependencies.

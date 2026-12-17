@@ -1,5 +1,23 @@
 # Architecture
 
+## Playable school rooms
+
+`SchoolCampus` builds linked pairs of `SchoolDoor` Area3D thresholds under the session world. Each `SchoolRoom` has separate collision and art, aligned in GLB-local meters. Physics shells exist from world creation, and each player can be in a different room. Windows hosts enable the layout when all six local GLBs are available. Native clients adopt the host layout even when their local art is unavailable, in which case they see a blockout. The local camera loads the current room's GLB on entry, releases the old room's art and restores the exterior viewing distance on exit.
+
+An overlapping host-owned player starts a passage by walking toward a door. `TownPlayer` progresses through alignment, opening, physics-driven crossing and arrival. The host commits a room change only after the capsule center passes the visible plane. Reliable cues choose the animation and notify clients of crossed doors and destination. A closed single leaf uses the small separate AnimationLibrary and `DoorGripIK` to plant the palm on a marker carried by the knob. Double doors and already-open single doors use the normal walk. The local `SchoolThresholdFade` covers the change between the offset room coordinates, and the player keeps walking on the destination side. Normal movement snapshots carry the room and discard old-room rows. Late join gets the existing room via the roster. Imported scene scripts do not run.
+
+## Debug entry points and NPC sandbox
+
+The Debug tab has five entries. `OpeningCutscene.preview_dialogue()` instantiates the same Scene 03 stage and dialogue data as the opening, positions the actors at their recovery marks and runs the local conversation without requesting story progression or a reward. Map Lab loads the existing environment review scene. Character Lab loads the existing character review.
+
+`SchoolSandbox` is a local offline composition using the real school world. It builds three `SandboxStudent` preview actors with existing character definitions. A player can place them at named room points or raycast the walkable ground. Sandbox actors walk between authored waypoints using `CharacterBody3D`, pause for poses baked by `VamPoseBank.preview()` and resume their routes. Each room has its own route. The player can switch the observed room or use the normal gameplay doors in Freewalk. Sandbox placements and playback belong to that local session.
+
+## Local AddonPackages art review
+
+`AddonAssetLibrary` is a local Windows review scene launched from Debug. It reads the metadata catalog, loads selected GLBs through GLTFDocument and previews texture bytes from the original ZIP package without running package code. `AddonTexturePalette` changes only the Debug courtyard's surface materials. The source colliders, interaction IDs and ENet services continue to own gameplay. Offline `convert_unity_environment.py` preserves static prefab transforms, material colors and image references in GLB. Runtime never imports Python.
+
+`LabWardrobePreview` attaches hair and eyelashes to the head and rebinds imported garments to the actor's existing skin joints. Appearance choices belong to the local Lab instance. `LabLookPreview` handles independent skin, eye, makeup and mouth choices. Both use ignored local catalogs and preserve the original material/mesh references for restoration.
+
 ## Character Lab and named look pipeline
 
 `scenes/characters/character_lab.tscn` composes the original review studio, `CharacterLab`, `CharacterRoster`, `LabPlayback`, `LabMotion` and `LabRetargeter`. The roster references immutable CharacterDefinitions. Playback owns a manual local clock/private library and bounded per-avatar cache; compact rest-relative motion is compiled only for the selected rig. GUI, orbit camera, expressions and hair remain local. Main opens/closes the Lab without starting a Session. Game libraries and network state are not mutated.
@@ -20,7 +38,7 @@ The independent student's `appearance_profile.json` defines brown irises and mat
 
 `GameMenu` owns the two tabs and emits launch/join/preview signals. Main retains stable courtyard controls; Debug exposes experimental story/art/inventory and connection diagnostics. `main.gd` adapts these signals to session/story/lab components and updates HUD visibility from the active session, not from the currently selected tab. Lab cleanup restores the menu without creating a network session.
 
-`TownSession.debug_mode` is a host-selected, session-scoped boolean. Its authority-only reliable `_initial_world(host_debug_mode)` applies the cast before adding the world to the tree. Joiners' local menu preferences never override the host. No RPC permits changing the mode of an active world. Existing opaque classmate entity IDs, transactions, animation cues and the 10-player limit remain compatible within this build; peers should use the same build because the handshake signature changed.
+`TownSession.debug_mode` is a host-selected, session-scoped boolean. Its authority-only reliable `_initial_world(host_debug_mode, with_school)` applies the cast before adding the world to the tree and uses the host's school availability. Joiners' local menu preferences never override the host. Classmate entity IDs and the 10-player limit remain stable. Peers must use the same build because the handshake, player roster and movement rows now carry school room data.
 
 `DebugContent` lazily loads the custom CharacterDefinition and creates a deep copy of the existing Scene 03 conversation, swapping only portrait data/pose keys. The story ID, all choices/commands and reward rules remain unchanged. The world and local cinematic stage assign the new female definition before `_ready`; Main source scenes/resources are not rewritten. Ordinary Debug E conversations use the custom preview resource through the existing validated interaction and speaker-turn paths. Both modes retain the original male protagonist.
 

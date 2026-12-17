@@ -34,6 +34,7 @@ var cancel: Button
 var title: Label
 var pickup_started: bool = false
 var active_conversation: DialogueConversation
+var preview_only := false
 
 func setup(source: TownSession, view: DialogueView) -> void:
 	session = source
@@ -44,8 +45,7 @@ func setup(source: TownSession, view: DialogueView) -> void:
 	view.performance_changed.connect(_perform)
 	view.facial_cue.connect(func(role: int, expression: String) -> void:
 		if active and mode == Mode.DIALOGUE:
-			stage.male.face.expression = expression if role == DialogueEntry.Speaker.PLAYER else "neutral"
-			stage.female.face.expression = expression if role == DialogueEntry.Speaker.NPC else "neutral"
+			stage.set_dialogue_expression(role, expression)
 	)
 	view.shot_requested.connect(func(role: int) -> void:
 		if active and mode == Mode.DIALOGUE:
@@ -62,6 +62,9 @@ func setup(source: TownSession, view: DialogueView) -> void:
 	)
 	view.closed.connect(func() -> void:
 		if active and mode == Mode.DIALOGUE:
+			if preview_only:
+				_cleanup()
+				return
 			mode = Mode.WAIT
 			session.opening.command(OpeningAuthority.Command.DIALOGUE_DONE if dialogue_complete else OpeningAuthority.Command.CANCEL)
 	)
@@ -174,6 +177,13 @@ func _on_phase(_run_id: int, phase: int) -> void:
 		_:
 			_cleanup()
 
+func preview_dialogue() -> void:
+	if active or not session.ready_for_input:
+		return
+	preview_only = true
+	_begin()
+	_on_phase(0, OpeningAuthority.Phase.DIALOGUE)
+
 func _begin() -> void:
 	if active:
 		return
@@ -182,8 +192,10 @@ func _begin() -> void:
 	dialogue_complete = false
 	previous_camera = get_viewport().get_camera_3d()
 	stage = STAGE.instantiate() as Scene03Sequence
-	active_conversation = DebugContent.story(CONVERSATION) if session.debug_mode else CONVERSATION
-	if session.debug_mode:
+	active_conversation = DebugContent.story(CONVERSATION) if session.debug_mode or preview_only else CONVERSATION
+	if preview_only:
+		active_conversation.allow_cancel = true
+	if session.debug_mode or preview_only:
 		(stage.get_node("Female") as CharacterPresentation).definition = DebugContent.student()
 	session.world.add_child(stage)
 	male = stage.male
@@ -213,7 +225,12 @@ func _begin() -> void:
 	reward.hide()
 	flash.color.a = 0.0
 	cancel.text = "ออกจากฉาก  [Esc]"
-	stage.play_intro()
+	if preview_only:
+		stage.male.position = stage.mark("MaleRecover")
+		stage.female.position = stage.mark("FemaleRecover")
+		stage.held_books.hide()
+	else:
+		stage.play_intro()
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	started.emit()
 
@@ -237,11 +254,11 @@ func _perform(role: int) -> void:
 		stage.speak(role)
 
 func _choose(id: StringName) -> void:
-	if active and mode == Mode.DIALOGUE:
+	if active and mode == Mode.DIALOGUE and not preview_only:
 		session.opening.command(OpeningAuthority.Command.CHOOSE, id)
 
 func _cancel() -> void:
-	if mode == Mode.REWARD:
+	if mode == Mode.REWARD or preview_only:
 		_cleanup()
 	elif active:
 		session.opening.command(OpeningAuthority.Command.CANCEL)
@@ -255,8 +272,9 @@ func _cleanup() -> void:
 	if not active:
 		return
 	active = false
+	preview_only = false
 	mode = Mode.OFF
-	if dialogue.active and dialogue.conversation == CONVERSATION:
+	if dialogue.active and dialogue.conversation == active_conversation:
 		dialogue.dismiss_immediately()
 	for tween: Tween in tweens:
 		if tween.is_valid():

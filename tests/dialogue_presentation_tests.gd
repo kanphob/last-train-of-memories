@@ -39,7 +39,8 @@ func _run() -> void:
 	await create_timer(0.22).timeout
 	_check(view.active and not view.vn_presentation and not view.portrait.visible and not actor.conversation_speaking, "player_reply_is_text_with_idle_npc")
 	_check(view.tint.modulate.a < 0.01 and not view.location.visible, "plain_text_leaves_world_undimmed")
-	_check(view.next_button.get_global_rect().end.y <= root.size.y and view.panel.get_global_rect().end.y <= root.size.y, "plain_text_controls_fit_viewport")
+	var viewport_bottom := root.get_visible_rect().end.y
+	_check(view.next_button.get_global_rect().end.y <= viewport_bottom and view.panel.get_global_rect().end.y <= viewport_bottom, "plain_text_controls_fit_viewport")
 	await _capture("player")
 	view.advance()
 	view.advance()

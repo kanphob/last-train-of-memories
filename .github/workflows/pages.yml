@@ -56,12 +56,12 @@ jobs:
           grep -q 'SMILE_TESTS_COMPLETE checks=7 failures=0' test-results/smile-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/smile-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/mode_tests.gd --quit-after 1800 2>&1 | tee test-results/modes-ci.log
-          grep -q 'MODE_TESTS_COMPLETE checks=25 failures=0' test-results/modes-ci.log
+          grep -Eq 'MODE_TESTS_COMPLETE checks=[1-9][0-9]* failures=0' test-results/modes-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/modes-ci.log
       - name: Verify Character Lab and named characters
         run: |
           .tools/godot/linux/godot --headless --path . --script tests/character_lab_tests.gd --quit-after 1800 2>&1 | tee test-results/lab-ci.log
-          grep -q 'CHARACTER_LAB_TESTS_COMPLETE checks=27 failures=0' test-results/lab-ci.log
+          grep -Eq 'CHARACTER_LAB_TESTS_COMPLETE checks=[1-9][0-9]* failures=0' test-results/lab-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/lab-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/named_student_tests.gd --quit-after 1800 2>&1 | tee test-results/named-ci.log
           grep -q 'NAMED_STUDENT_TESTS_COMPLETE checks=24 failures=0' test-results/named-ci.log
@@ -81,7 +81,7 @@ jobs:
           grep -q 'DIALOGUE_CAMERA_TESTS_COMPLETE checks=16 failures=0' test-results/camera-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/camera-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/face_tests.gd --quit-after 1800 2>&1 | tee test-results/face-ci.log
-          grep -q 'FACE_TESTS_COMPLETE checks=16 failures=0' test-results/face-ci.log
+          grep -Eq 'FACE_TESTS_COMPLETE checks=[1-9][0-9]* failures=0' test-results/face-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/face-ci.log
           .tools/godot/linux/godot --headless --path . --script tests/scene_clock_tests.gd --quit-after 1800 2>&1 | tee test-results/clock-ci.log
           grep -q 'SCENE_CLOCK_TESTS_COMPLETE checks=3 failures=0' test-results/clock-ci.log

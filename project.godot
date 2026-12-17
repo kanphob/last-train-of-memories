@@ -22,14 +22,14 @@ window/size/viewport_height=720
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
-[gui]
-
-theme/custom_font.web="res://assets/fonts/NotoSansThai.ttf"
-common/auto_focus_strategy=1
-
 [editor_plugins]
 
 enabled=PackedStringArray("res://addons/town_vrm/plugin.cfg", "res://addons/web_art_export/plugin.cfg")
+
+[gui]
+
+common/auto_focus_strategy=1
+theme/custom_font.web="res://assets/fonts/NotoSansThai.ttf"
 
 [input_devices]
 
@@ -42,7 +42,7 @@ joypads/ignore_joypad_on_unfocused_application=true
 
 [rendering]
 
+rendering_device/driver.windows="d3d12"
 renderer/rendering_method.web="gl_compatibility"
 textures/vram_compression/import_etc2_astc=true
-rendering_device/driver.windows="d3d12"
 lights_and_shadows/multi_bounce_occlusion/enabled=true

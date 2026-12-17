@@ -5,6 +5,9 @@
 test-results/
 .rollback/
 assets/library/var/source/
+assets/library/var/addonpackages_catalog.json
+assets/characters/lab_looks/local/
+assets/world/addon_library/local/
 assets/characters/custom_student/dcc/*.blend1
 tools/__pycache__/
 assets/characters/imported_student_02/source/

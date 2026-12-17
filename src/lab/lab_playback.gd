@@ -34,11 +34,14 @@ func select(info: Dictionary, resume_at: float = 0.0, should_play: bool = true) 
 	var key := str(info["id"])
 	var selected: Animation = cache.get(key)
 	if selected == null:
-		if info.get("kind", "archive") == "native":
+		var kind: String = info.get("kind", "archive")
+		if kind == "native":
 			if not actor.animator.has_animation(info["native_path"]):
 				error = "Clip is not available on this character"
 				return false
 			selected = actor.animator.get_animation(info["native_path"]).duplicate(true) as Animation
+		elif kind == "vam_pose":
+			selected = VamPoseBank.preview(info["pose_id"], actor.model)
 		else:
 			var motion := load(str(info["path"])) as LabMotion
 			if motion != null: selected = LabRetargeter.retarget(motion, actor.model)

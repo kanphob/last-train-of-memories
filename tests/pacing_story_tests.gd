@@ -105,17 +105,27 @@ func _run() -> void:
 		return
 	await create_timer(0.48).timeout
 	_check(view.active and view.speaker.text == "???" and scene.female.state == "talk" and scene.male.state == "idle", "vn_keeps_unknown_name_and_speaker_specific_animation")
+	_check(view.portrait.visible and view.portrait.texture == scene.active_conversation.portrait_expressions["annoyed"], "impact_shows_nanako_annoyed_portrait")
 	if DisplayServer.get_name() != "headless":
 		var safe := Rect2(Vector2(root.size) * Vector2(0.03, 0.04), Vector2(root.size) * Vector2(0.66, 0.40))
 		_check(safe.has_point(scene.camera.unproject_position(_head(scene.female))), "speaking_heroine_head_clear_of_ui")
 		_check(scene.camera.shot == &"dialogue_npc_close" and scene.camera.fov < 38, "speaking_heroine_is_zoomed_in")
+	# Reveal the whole line for the rendered screenshot.
+	if view.body.visible_characters < view.body.get_total_character_count():
+		view.advance()
 	await _capture("dialogue_pair")
+	_advance_until(view, 1)
+	_check(not view.portrait.visible and not view.vn_presentation, "apology_immediately_hides_nanako")
+	_advance_until(view, 3)
+	_check(not view.portrait.visible and not view.vn_presentation, "narration_immediately_hides_nanako")
 	_advance_until(view, 4)
 	_check(not view.choices.visible and scene.female.conversation_speaking, "question_gets_a_spoken_beat_before_choices")
+	_check(view.portrait.visible and view.portrait.texture == scene.active_conversation.portrait_expressions["suspicious"], "spoken_question_shows_nanako_suspicious_portrait")
 	view.choose(5)
 	_check(view.line_index == 4, "early_choice_is_rejected_during_question")
 	view.advance()
 	_check(not view.choices.visible and not scene.female.conversation_speaking, "skipping_question_starts_camera_pause_without_showing_buttons")
+	_check(not view.portrait.visible and not view.vn_presentation, "portrait_hides_before_choice_buttons")
 	var choice_pause_start := Time.get_ticks_msec()
 	while not view.choices.visible and Time.get_ticks_msec()-choice_pause_start < 5000:
 		await process_frame
@@ -125,6 +135,13 @@ func _run() -> void:
 	await _capture("choices_pair")
 	(view.choices.get_child(3) as Button).pressed.emit()
 	_check(scene.male.state == "talk" and scene.female.state == "idle", "player_reply_still_switches_speaker")
+	_check(not view.portrait.visible and not view.vn_presentation, "choice_player_reply_has_no_portrait")
+	_advance_until(view, 12)
+	await create_timer(0.45).timeout
+	_check(view.portrait.visible and view.portrait.texture == scene.active_conversation.portrait_expressions["surprised"], "red_glow_reply_shows_nanako_surprised_portrait")
+	if view.body.visible_characters < view.body.get_total_character_count():
+		view.advance()
+	await _capture("nanako_red_glow")
 	_advance_until(view, 14)
 	_check(scene.stage.gathering_requested, "book_gather_event_queued_for_choreography")
 	view.advance()

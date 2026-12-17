@@ -3,8 +3,10 @@ extends PanelContainer
 ## Launch selection only. A connected client's mode is always chosen by its host.
 signal play_requested(debug_mode: bool, opening: bool)
 signal join_requested(debug_mode: bool)
-signal portraits_requested
+signal vn_test_requested
 signal review_requested
+signal assets_requested
+signal sandbox_requested
 signal cancel_requested
 signal quit_requested
 var modes: TabContainer
@@ -34,12 +36,14 @@ func _ready() -> void:
 	_note(main, "ลานโรงเรียน • เดินสำรวจและพูดคุย\nWASD · Shift · Space · C · E")
 	_button(main, "Play — Courtyard" if OS.has_feature("web") else "Play Solo / Host Game", func() -> void: play_requested.emit(false, false))
 	var debug := _page("Debug")
-	_note(debug, "ระหว่างพัฒนา — ตัวละครใหม่และเนื้อเรื่องทดลอง\nข้อมูลตรวจสอบจะแสดงเฉพาะโหมดนี้")
-	_button(debug, "Scene 03 — เนื้อเรื่อง + นางเอกใหม่", func() -> void: play_requested.emit(true, true))
-	_button(debug, "Debug Courtyard — ทดสอบคุยกับตัวละครใหม่", func() -> void: play_requested.emit(true, false))
-	_button(debug, "Portrait Preview — 3 ท่าทาง", func() -> void: portraits_requested.emit())
-	_button(debug, "Character Lab — สลับตัว / ทุกแอนิเมชัน", func() -> void: review_requested.emit())
-	_note(debug, "ยังไม่มีระบบเล่น: Farming · School simulation · House building")
+	_button(debug, "1. Scene Start", func() -> void: play_requested.emit(true, true))
+	_button(debug, "2. Sandbox (Freewalk)", func() -> void: sandbox_requested.emit())
+	_button(debug, "3. VN Scene Test", func() -> void: vn_test_requested.emit())
+	_button(debug, "4. Character Lab", func() -> void: review_requested.emit())
+	var map_lab := _button(debug, "5. Map Lab", func() -> void: assets_requested.emit())
+	if OS.has_feature("web"):
+		map_lab.disabled = true
+		map_lab.tooltip_text = "Map Lab ใช้ไฟล์ฉากในโปรเจกต์ Windows"
 	address = LineEdit.new()
 	address.text = "127.0.0.1"
 	address.placeholder_text = "Host IP address"
@@ -50,14 +54,22 @@ func _ready() -> void:
 	column.add_child(port)
 	var join := _button(column, "Join Game — ใช้โหมดของ Host", func() -> void: join_requested.emit(modes.current_tab == 1))
 	var cancel := _button(column, "Cancel Connection", func() -> void: cancel_requested.emit())
-	for control: Control in [address, port, join, cancel]:
-		control.visible = not OS.has_feature("web")
+	var main_only: Array[Control] = [address, port, join, cancel]
 	if not OS.has_feature("web"):
-		_button(column, "Quit", func() -> void: quit_requested.emit())
+		main_only.append(_button(column, "Quit", func() -> void: quit_requested.emit()))
 	status_label = Label.new()
 	status_label.text = "Offline • Browser solo" if OS.has_feature("web") else "Offline • ENet 1–10 players"
 	status_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	column.add_child(status_label)
+	var display_main_controls := func(tab: int) -> void:
+		for control: Control in main_only:
+			control.visible = tab == 0 and not OS.has_feature("web")
+		status_label.visible = tab == 0
+		var half_height := 335.0 if tab == 0 else 178.0
+		offset_top = -half_height
+		offset_bottom = half_height
+	modes.tab_changed.connect(display_main_controls)
+	display_main_controls.call(modes.current_tab)
 
 func _page(label: String) -> VBoxContainer:
 	var page := VBoxContainer.new()

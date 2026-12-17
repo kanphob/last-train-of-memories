@@ -35,6 +35,10 @@ func _accept_start(peer: int) -> void:
 	if not session.players.has(peer) or session.conversations.has(peer):
 		_deny(peer, "จบบทสนทนาปัจจุบันก่อนเริ่มฉากเปิด")
 		return
+	var player := session.players[peer]
+	if player.room_id != SchoolCampus.COURTYARD or player.passage != TownPlayer.Passage.NONE:
+		_deny(peer, "กลับไปที่ลานโรงเรียนก่อนเริ่มฉากเปิด")
+		return
 	if runs.has(peer):
 		_deny(peer, "ฉากเปิดนี้เริ่มไปแล้ว หรือได้รับไอเทมแล้วในเซสชันนี้")
 		return

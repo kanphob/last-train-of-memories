@@ -6,6 +6,8 @@ enum Speaker { NONE = -1, NPC = 0, PLAYER = 1 }
 @export var speaker_name: String = ""
 ## Optional visual pose/expression key; unknown keys use the conversation portrait.
 @export var portrait_expression: String = "neutral"
+## Optional 3D acting cue when its vocabulary differs from the portrait keys.
+@export var facial_expression: String = ""
 @export_multiline var text: String = ""
 @export var next_line: int = -1
 @export var choices: Dictionary[String, int] = {}

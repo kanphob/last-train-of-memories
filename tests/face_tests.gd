@@ -44,10 +44,11 @@ func _run() -> void:
 	await create_timer(.3).timeout
 	var female := stage.female.face
 	var male := stage.male.face
-	_check(female.bindings.size() == 4, "custom_rig_exports_four_working_facial_targets")
+	_check(female.imported_keys.size() == 12 and female.bindings.size() == 16, "custom_rig_exports_twelve_imported_and_four_base_facial_targets")
 	_check(_value(male, "mouth") >= 0.0, "male_vrm_mouth_target_found")
 	_check(_value(female, "mouth") > .01 and _value(male, "mouth") < .001, "only_female_speaker_moves_mouth")
-	_check(_value(female, "curious") > .4, "story_expression_key_drives_female_brows")
+	_check(_value(female, "aa_annoyed") > .26 and _value(female, "aa_annoyed") <= .31, "story_drives_imported_annoyance_at_thirty_percent")
+	_check(stage.heroine_pose.pose_id == "19b" and not stage.heroine_pose.targets.is_empty(), "collision_reply_layers_cute_pose_over_talking")
 	var low := 1.0
 	var high := 0.0
 	for sample in range(12):
@@ -79,18 +80,18 @@ func _run() -> void:
 	await create_timer(.5).timeout
 	# Below .005 is under 0.030 mm of the custom lip target: visually closed,
 	# while allowing the last subpixel tail of the exponential blend.
-	_check(_value(female, "mouth") < .005 and _value(female, "curious") > .4, "reading_stops_mouth_but_preserves_expression")
+	_check(_value(female, "mouth") < .005 and _value(female, "aa_annoyed") > .26, "reading_stops_mouth_but_preserves_expression")
 	view._show_line(1)
 	await create_timer(.65).timeout
 	_check(_value(male, "mouth") > .01 and _value(female, "mouth") < .002, "male_reply_moves_only_male_mouth")
-	_check(_value(female, "curious") < .002, "old_expression_fades_out_on_speaker_change")
+	_check(_value(female, "aa_annoyed") < .002 and stage.heroine_pose.pose_id.is_empty(), "old_expression_and_pose_fade_out_on_speaker_change")
 	await _capture("male_close")
 	view._show_line(6)
 	await create_timer(.5).timeout
-	_check(_value(female, "smile") > .4, "greeting_maps_to_soft_smile")
+	_check(_value(female, "aa_gentle_smile") > .26 and stage.heroine_pose.pose_id == "01", "help_reply_has_imported_smile_and_pose")
 	view._show_line(10)
 	await create_timer(.5).timeout
-	_check(_value(female, "concern") > .4 and _value(female, "smile") < .075, "mysterious_line_softens_smile_and_crossfades_to_concern")
+	_check(_value(female, "aa_curious") > .26 and _value(female, "aa_gentle_smile") < .005, "memory_reply_crossfades_to_imported_curious_expression")
 	view._show_line(3)
 	await create_timer(.5).timeout
 	_check(_value(female, "mouth") < .002 and _value(male, "mouth") < .002, "narration_keeps_both_mouths_still")

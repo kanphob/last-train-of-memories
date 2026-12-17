@@ -70,36 +70,40 @@ func stop_motion_review() -> void:
 	for spring: Node in character.model.find_children("SpringHair", "SkeletonModifier3D", true, false):
 		spring.reset_simulation()
 
+func advance_motion_review(delta: float) -> void:
+	if not motion_review:
+		return
+	review_age += delta
+	var age := review_age
+	var offset := Vector3.ZERO
+	var turn := 0.0
+	var pose := "idle"
+	if age >= 1.0 and age < 3.0:
+		offset.z = -(age-1.0); pose = "walk"
+	elif age >= 3.0 and age < 5.0:
+		offset.z = -2.0-3.0*(age-3.0); pose = "run"
+	elif age >= 5.0 and age < 6.0:
+		var t := age-5.0
+		offset = Vector3(0, 3.2*t*(1.0-t), -8.0-3.0*t); pose = "jump"
+	elif age >= 6.0 and age < 7.0:
+		offset.z = -11.0; turn = PI*smoothstep(0.0, 1.0, age-6.0)
+	elif age >= 7.0 and age < 9.0:
+		offset.z = -11.0+2.5*(age-7.0); turn = PI; pose = "run"
+	elif age >= 9.0:
+		offset.z = -6.0; turn = PI
+	if age >= 12.0:
+		review_age = 0.0
+		character.position = review_origin; character.rotation.y = review_yaw
+		character.set_state("idle")
+		for spring: Node in character.model.find_children("SpringHair", "SkeletonModifier3D", true, false):
+			spring.reset_simulation()
+	else:
+		character.position = review_origin + offset
+		character.rotation.y = review_yaw + turn
+		character.set_state(pose)
+
 func _process(delta: float) -> void:
-	if motion_review:
-		review_age += delta
-		var age := review_age
-		var offset := Vector3.ZERO
-		var turn := 0.0
-		var pose := "idle"
-		if age >= 1.0 and age < 3.0:
-			offset.z = -(age-1.0); pose = "walk"
-		elif age >= 3.0 and age < 5.0:
-			offset.z = -2.0-3.0*(age-3.0); pose = "run"
-		elif age >= 5.0 and age < 6.0:
-			var t := age-5.0
-			offset = Vector3(0, 3.2*t*(1.0-t), -8.0-3.0*t); pose = "jump"
-		elif age >= 6.0 and age < 7.0:
-			offset.z = -11.0; turn = PI*smoothstep(0.0, 1.0, age-6.0)
-		elif age >= 7.0 and age < 9.0:
-			offset.z = -11.0+2.5*(age-7.0); turn = PI; pose = "run"
-		elif age >= 9.0:
-			offset.z = -6.0; turn = PI
-		if age >= 12.0:
-			review_age = 0.0
-			character.position = review_origin; character.rotation.y = review_yaw
-			character.set_state("idle")
-			for spring: Node in character.model.find_children("SpringHair", "SkeletonModifier3D", true, false):
-				spring.reset_simulation()
-		else:
-			character.position = review_origin + offset
-			character.rotation.y = review_yaw + turn
-			character.set_state(pose)
+	advance_motion_review(delta)
 	var target := character.position + Vector3(0, lerpf(1.62, 1.0, clampf((distance - 0.8) / 2.0, 0.0, 1.0)), 0)
 	camera.position = target + Vector3(sin(yaw), 0.06, -cos(yaw)) * distance
 	camera.look_at(target)

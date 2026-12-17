@@ -21,6 +21,14 @@ func _run() -> void:
 	var session: TownSession = main.session
 	_check(main.menu.modes.get_tab_count() == 2 and main.menu.modes.current_tab == 0, "main_is_default_and_two_modes_exist")
 	_check(main.menu.modes.get_tab_title(0) == "Main" and main.menu.modes.get_tab_title(1) == "Debug", "explicit_mode_names")
+	var buttons: Array[Button] = []
+	for child: Node in main.menu.modes.get_node("Debug").get_children():
+		if child is Button:
+			buttons.append(child)
+	var labels: Array[String] = []
+	for button: Button in buttons:
+		labels.append(button.text)
+	_check(labels == ["1. Scene Start", "2. Sandbox (Freewalk)", "3. VN Scene Test", "4. Character Lab", "5. Map Lab"], "debug_has_exactly_five_entry_points_in_order")
 	await _capture("main_menu")
 	main.menu.play_requested.emit(false, false)
 	await create_timer(0.3).timeout
@@ -35,6 +43,7 @@ func _run() -> void:
 	session.leave_game()
 	await process_frame
 	main.menu.modes.current_tab = 1
+	_check(not main.menu.address.visible and not main.menu.port.visible and not main.menu.status_label.visible, "debug_menu_hides_main_connection_controls")
 	await _capture("debug_menu")
 	main.menu.play_requested.emit(true, false)
 	await create_timer(0.3).timeout
@@ -58,12 +67,24 @@ func _run() -> void:
 	_check(main.opening_cutscene.active and main.opening_cutscene.female.definition == definition, "debug_plot_casts_new_heroine")
 	_check(main.opening_cutscene.male.definition.identity_id == &"main_m_01", "debug_plot_keeps_original_protagonist")
 	var story: DialogueConversation = main.opening_cutscene.active_conversation
-	_check(story.portrait_expressions["curious"] == definition.portrait_expressions["curious"], "debug_plot_uses_new_portrait_set")
+	_check(story.portrait.resource_path.ends_with("/expressions_v1/neutral.png"), "debug_plot_uses_new_portrait_set")
+	var intended: Dictionary[int, String] = {0: "annoyed", 2: "disappointed", 4: "suspicious", 13: "scared"}
+	var answers: Dictionary[StringName, String] = {&"help": "gentle_smile", &"confront": "angry", &"late": "thinking", &"concern": "surprised"}
+	for label: String in story.entries[4].choices:
+		var player_line := story.entries[story.entries[4].choices[label]]
+		intended[player_line.next_line] = answers[story.entries[4].choice_ids[label]]
+	for index: int in intended:
+		var entry := story.entries[index]
+		var texture := story.portrait_for(entry)
+		_check(entry.speaker_role == DialogueEntry.Speaker.NPC and texture != null and texture.resource_path.ends_with("/expressions_v1/%s.png" % intended[index]), "scene03_portrait_matches_line_%d" % index)
 	_check(story.conversation_id == OpeningCutscene.CONVERSATION.conversation_id and story.entries[4].choices == OpeningCutscene.CONVERSATION.entries[4].choices, "story_choices_and_reward_id_stay_compatible")
-	_check(OpeningCutscene.CONVERSATION.portrait != definition.portrait_expressions["neutral"] and OpeningCutscene.CONVERSATION.entries[0].portrait_expression == "neutral", "production_story_resource_not_mutated")
+	_check(OpeningCutscene.CONVERSATION.portrait != story.portrait and OpeningCutscene.CONVERSATION.entries[0].portrait_expression == "neutral", "production_story_resource_not_mutated")
+	# Jump the local preview into dialogue to exercise cancellation with a portrait on screen.
+	main.opening_cutscene._on_phase(session.opening.local_run_id, OpeningAuthority.Phase.DIALOGUE)
+	_check(main.dialogue.active and main.dialogue.conversation == story and main.dialogue.portrait.visible, "debug_story_portrait_open_before_cancel")
 	main.opening_cutscene._cancel()
 	await process_frame
-	_check(not main.opening_cutscene.active and not session.local_player().story_locked, "debug_story_cancel_cleans_up")
+	_check(not main.opening_cutscene.active and not main.dialogue.active and not main.dialogue.is_visible_in_tree() and not session.local_player().story_locked, "debug_story_cancel_cleans_up")
 	main._toggle_inventory()
 	_check(main.inventory_view.visible, "debug_inventory_is_available")
 	main.inventory_view.close()
@@ -77,6 +98,28 @@ func _run() -> void:
 	main._close_lab()
 	await process_frame
 	_check(not is_instance_valid(main.character_lab) and main.menu.visible and main.menu_backdrop.visible, "lab_back_restores_menu")
+	buttons[2].pressed.emit()
+	await create_timer(0.45).timeout
+	_check(main.opening_cutscene.preview_only and main.dialogue.active and main.dialogue.conversation.conversation_id == &"scene03_accident", "vn_test_opens_scene03_at_dialogue")
+	_check(session.opening.runs.is_empty() and session.inventory.local_items.is_empty() and main.opening_cutscene.female.definition == definition, "vn_test_uses_debug_cast_without_story_or_rewards")
+	main.dialogue.advance()
+	await _capture("standalone_vn_test")
+	main.dialogue._show_line(4)
+	_check(main.dialogue.choices.get_child_count() == 4, "vn_test_builds_real_branch_choices")
+	main.dialogue.advance()
+	await create_timer(main.dialogue.conversation.choice_pause_seconds + 0.16).timeout
+	var choice := main.dialogue.choices.get_child(0) as Button
+	_check(choice.is_visible_in_tree(), "vn_test_choices_respect_dialogue_timing")
+	choice.pressed.emit()
+	_check(main.dialogue.line_index != 4 and session.opening.runs.is_empty(), "vn_test_choice_advances_locally")
+	main.opening_cutscene._cancel()
+	await process_frame
+	_check(not session.active and main.menu.visible and not main.dialogue.active, "closing_vn_test_returns_to_debug_menu")
+	buttons[4].pressed.emit()
+	var expected_scenes := 7 if SchoolRoom.local_pack_available() else 1
+	_check(main.asset_library != null and main.asset_library.scene_picker.item_count == expected_scenes, "map_lab_opens_courtyard_and_available_rooms")
+	main.asset_library.back_requested.emit()
+	await process_frame
 	main.menu.play_requested.emit(false, false)
 	_check(not session.debug_mode and session.world.get_node("Classmate/Visual").definition.identity_id == &"main_f_01", "debug_to_main_has_no_cast_leak")
 	session.leave_game()
@@ -84,6 +127,12 @@ func _run() -> void:
 	session.debug_mode = false
 	session._initial_world(true)
 	_check(session.debug_mode and session.world.get_node("Classmate/Visual").definition.identity_id == &"custom_student_01", "initial_world_applies_host_mode_before_npc_ready")
+	session.leave_game()
+	await process_frame
+	buttons[0].pressed.emit()
+	await create_timer(0.25).timeout
+	_check(main.opening_cutscene.active and main.opening_cutscene.mode == OpeningCutscene.Mode.INTRO and session.opening.local_run_id > 0, "scene_start_plays_full_intro_in_solo")
+	main.opening_cutscene._cancel()
 	session.leave_game()
 	main.free()
 	print("MODE_TESTS_COMPLETE checks=%d failures=%d" % [checks, failures])

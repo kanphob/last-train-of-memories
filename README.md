@@ -4,7 +4,7 @@
 
 Choose **Debug → Character Lab** to switch the male, original female, **Nanako** and **Mengmeng**, and preview **150 archived motions + 36 game-ready clips** per model. Search/filter, play/pause, scrub/step, reverse, adjust speed/loop, orbit/zoom and test hair physics. Nanako uses the selected Nanako VAR and remains Debug's heroine; Mengmeng has her own pink twin-tail look and supplied short-sleeved school outfit. Open [CHARACTER_LAB.md](CHARACTER_LAB.md) for named asset paths, rebuilding, controls and limits. This local update is not automatically pushed to the public site.
 
-Latest local art fit adds denser pink hair, a slimmer Mengmeng body/hip under her uniform, and the preset's covered undergarment layers to both named characters. Her blouse front now sits slightly higher. Nanako keeps her fringe with fuller side, ponytail and rear nape hair. Hanging arms sit closer to the torso across all four active avatars. Windows loads each named character's original 4K face and makeup; the smaller Web build gives those two maps priority at 2K. The local Web build is in `build/web`; the public Pages build has not been pushed.
+The current art fit adds denser pink hair, a slimmer Mengmeng body/hip under her uniform, and the preset's covered undergarment layers to both named characters. Her blouse front now sits slightly higher. Nanako keeps her fringe with fuller side, ponytail and rear nape hair. Hanging arms sit closer to the torso across all four active avatars. Windows loads each named character's original 4K face and makeup. The Web build gives those two maps priority at 2K.
 
 Godot 4.8 / typed GDScript / Forward+ / Windows. A playable networked courtyard for one host and up to nine clients. The supplied **male VRM is the player**, with retargeted Standard Walk motion. The **female VRM is a stationary classmate NPC**: approach her and press **E** to fade into a local visual novel conversation. No external dependencies or paid assets. See [the character guide](assets/characters/ART_PIPELINE.md), [walking animations](assets/animations/README.md), and [dialogue guide](assets/dialogue/README.md).
 
@@ -87,7 +87,7 @@ For a manual two-window test, host and join, move both students, toggle C and sn
 See [PROJECT_PLAN.md](PROJECT_PLAN.md) for phased scope and [ARCHITECTURE.md](ARCHITECTURE.md) for extension boundaries.
 # Play in a browser
 
-GitHub Pages target: **https://kanphob.github.io/last-train-of-memories/**. The workflow on `main` exports the real Godot game using Compatibility/WebGL 2. The browser build supports **solo play**; 1–10-player ENet host/join remains a Windows feature. See [WEB_DEPLOYMENT.md](WEB_DEPLOYMENT.md) for build/run instructions, publishing setup and limits, and [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md) for asset credits. Git LFS is required for the independent custom character model.
+Play the [browser game on GitHub Pages](https://kanphob.github.io/last-train-of-memories/). The workflow on `main` exports the Godot game using Compatibility/WebGL 2. The browser supports solo play. Windows supports 1–10-player ENet host/join and the locally installed school room pack. See [WEB_DEPLOYMENT.md](WEB_DEPLOYMENT.md) for build instructions and [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md) for asset credits. Git LFS is required for the independent custom character model.
 
 # Main and Debug
 

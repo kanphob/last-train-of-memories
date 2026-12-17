@@ -24,7 +24,7 @@ Use E/Enter/Space/click to reveal/advance VN text and click one of four choices.
 | Departure 15.5–24.7 s | Approach, pause and a natural-duration 4.7 s pickup; pearl attaches to the hand |
 | Departure 24.7–30 s | Held-item inspection and acknowledgement before the host grants one owner-only item |
 
-Branch IDs are `help`, `confront`, `late`, `concern`. Their replies hint at recognition, being followed, uncertain memories, or the red glow. They do not reveal her name or create relationship/quest modifiers. All branches reach the same one-time item. `scene03_accident.tres` holds fifteen typed entries; only the first three requested lines are fixed verbatim. The current portrait is a single static neutral expression, separate from gameplay models.
+Branch IDs are `help`, `confront`, `late`, `concern`. Their replies hint at recognition, being followed, uncertain memories, or the red glow. They do not reveal her name or create relationship/quest modifiers. All branches reach the same one-time item. `scene03_accident.tres` holds fifteen typed entries; only the first three requested lines are fixed verbatim.
 
 Speaker roles still drive talking/listening with 0.24 s crossfades. A compact detailed portrait occupies the right side only in this event; the live camera frames both actors' heads/chests in the left two-thirds, above the choice panel. The original ordinary dialogue layout is unchanged. The `gather_books` event queues cosmetic choreography for the departure; it never grants a reward. Four stacked buttons fit 1280×720.
 
@@ -55,10 +55,25 @@ The scene test checks branch graphs, actual menu entry, private staging/camera, 
 
 Contact uses the same upright source excerpt over 1.2 s. Pickup now plays its 0.5–5.2 s source window at the natural 4.7 s duration. Added LookAround, RubShoulder, Acknowledge, Dismiss, KneelDown and ReachOut; KneelDown plays backward to stand. Carrying provides the held-item idle. Nine scripted cases are mapped; all source files remain intact. Runtime bone data and scripted actions remain local.
 
-Remaining limits: books still use a hand attachment during ordinary walk/run, and gathering uses an approximate crouch plus prop tweens. There is no carrying locomotion blend or exact hand/ground contact IK, cloth physics, lipsync, voice/SFX or portrait expression set. The pickup hand/prop alignment is still approximate. Replace props/timing in this feature without modifying authority, networking or the normal dialogue preview.
+Books use a hand attachment during ordinary walk/run. Gathering uses a kneeling clip and prop tweens, and pickup hand alignment is approximate. The portraits are static drawings and the 3D mouth movement uses timed facial cues.
 # Debug casting and browser playback
 
 Launch the prototype from **Debug → Scene 03**. Debug assigns `custom_student_01` before the cinematic heroine enters the scene tree and selects her black-haired portrait expressions; the male protagonist, plot choices, props, routes and pearl entitlement remain the same. The default Main menu exposes the ordinary courtyard and keeps the original cast. Debug also offers story replay and the experimental inventory in its HUD.
+
+Nanako's `expressions_v1` portraits are assigned per spoken entry in `src/app/debug_content.gd`. The sprite stays visible while her line is available to read and hides as soon as a player reply, narration or the choice pause starts. The four choices share her spoken question sprite. Each branch has its own portrait when Nanako responds.
+
+Her 3D actor uses AshAuryn facial shapes at 30% and the relevant Luminestrial posture blended onto the dialogue animation. The pose layer moves the upper chest, shoulders, neck and head with a smooth transition. The collision uses the Hurt expression, and the hurried farewell uses Worried. Pose cues stay local to the stage and preserve the authored falls, book handling and actor routes.
+
+| Nanako's line | Portrait |
+| --- | --- |
+| Immediately after the collision | Annoyed |
+| Notices the scattered papers | Disappointed |
+| Asks why the player is still staring | Suspicious |
+| Responds to the offer to help | Gentle smile |
+| Denies being followed | Angry |
+| Responds to the player's sense of recognition | Thinking |
+| Realizes the player saw the red glow | Surprised |
+| Hurries to leave | Scared |
 
 Presentation time now advances by bounded monotonic frame intervals. Heavy model/shader loading or a background browser tab cannot skip the approach/collision/recovery beats and leave the actors at their starting positions. The existing host phase guards still enforce at least 30 real seconds per acting half. Stalls may extend playback rather than shortening it.
 

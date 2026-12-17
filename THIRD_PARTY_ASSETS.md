@@ -23,7 +23,7 @@ These license labels are retained as declared by the supplied packages; specific
 
 ## Animation and environment sources
 
-FBX source archives supplied by the owner remain local; baked motion libraries are included for gameplay. No extra right to resell standalone motion data is asserted. The modular courtyard, sky and placeholder props are project-authored. Archived third-party environment VARs are not committed or used by the game.
+FBX source archives supplied by the owner remain local. Baked motion libraries are included for gameplay. The modular courtyard, sky and placeholder props are project-authored. Windows can load the local DragonPhantom school conversions under `assets/world/addon_library/local/`. The source VARs, texture library, local archive index and GLBs are excluded from Git and GitHub Pages. See the [environment library receipts](assets/world/addon_library/README.md).
 
 ## Fonts
 

@@ -1,5 +1,7 @@
 # School courtyard — modular exterior
 
+Windows debug story scenes apply nine ZRSX texture sources through an instance-local pastel palette. Open **Debug → 5. Map Lab** to inspect the source archive catalog, preview image maps and view six converted school interiors. See [AddonPackages environment library](../../assets/world/addon_library/README.md) for conversion setup and limits.
+
 For the WebGL/Compatibility export, the `CompatibilityLighting` child reduces ambient energy to 0.35 and sun energy to 0.65, uses Reinhardt exposure 0.8 and disables glow on an instance-local copy of the Environment. This prevents the Forward+ morning setup from washing out in the browser. Forward+ retains the authored settings below. The camera and scene layout are shared across platforms.
 
 Open `school_courtyard.tscn` in the Godot editor to inspect the world. Run the game with **F5** to explore as the male player; the world deliberately has no camera of its own. The female NPC and bulletin board retain their original IDs and positions, so talking, board reading, spawning and late joining use the same authoritative gameplay paths.
@@ -39,7 +41,38 @@ SchoolCourtyard
 
 Layout uses meters and Y-up: school center `(0,0,-15)`, gate `(0,0,17.8)`, tree rows at X ±11.5 and Z -7/2/11. NPC remains `(-1.3,0,-1.5)`, and the board root remains `(2,1,-2)`. Ground is 40 × 40 m. The school, gate, planters, benches and tree trunks use simple primitive colliders; paving and window details have no collision.
 
-Modules are ordinary PackedScenes, not runtime-generated geometry. Replace their visual children with consistently scaled GLB art while retaining module pivots, ground height and the explicit interaction/collision roots. `HANEUL ACADEMY` is replaceable scene text. The exterior doors are decorative; no school interior or seating/tree interaction system is implemented. Low boundary walls are prototype limits, not a production town traversal system; the existing player fall recovery remains in place.
+Exterior modules are editable PackedScenes. Visual children can be replaced with consistently scaled GLB art while retaining module pivots, ground height and explicit interaction/collision roots. `HANEUL ACADEMY` is replaceable scene text. Low boundary walls define the edge of the courtyard.
+
+## Playable school interiors
+
+Open the Windows project with Godot 4.8, press **F5** and select **Main → Play Solo / Host Game** or **Debug → 2. Sandbox (Freewalk)**. Walk with **WASD** to the signed front door. In a closed single doorway, the character aligns a hand to the knob and opens the door. Double doors open while the character prepares to walk. The character physically crosses the threshold, the camera briefly fades and the character steps out on the other side.
+
+```text
+Courtyard ↔ Entrance lobby ↔ Hallway
+                               ├─ Classroom
+                               ├─ Gym
+                               ├─ Cafeteria
+                               └─ Lecture hall
+```
+
+Follow the green doorframes and Thai room signs. Inside a teaching room, turn around and use its hallway door. From the hallway use the lobby door, then the signed courtyard exit. Bring a second client through **Host Game / Join Game** on Windows and use `127.0.0.1` on the same PC.
+
+`SchoolCampus` owns the route pairs, threshold transforms, entry ramp, and sign/hinge modules. `SchoolRoom` owns the walkable floor, perimeter walls, major blockers and warm local light. Align new room art to its imported origin before editing these bounds. The ground-floor hallway is the playable route. The other hallway level, gym stage, and furniture beyond selected large blockers are scenery. The lecture hall uses a simplified ramp for its tiered floor. Door hand IK targets the knob and retains the fingers from the supplied clip. A short recessed frame conceals the boundary between separately loaded interiors.
+
+The six converted GLBs remain local under `assets/world/addon_library/local/`. Standard Windows gameplay enables the route when the host has all six files. A client with missing art can still use the host's shared floor/wall layout and sees a color blockout in the affected room. Web keeps the courtyard layout. The first entry into a room can briefly pause while Godot reads the GLB.
+
+Run the end-to-end checks from the project directory:
+
+```powershell
+& '.\.tools\godot\Godot_v4.8-stable_win64_console.exe' --path . --script tests/school_traversal_tests.gd --log-file test-results/school-render.log
+& '.\.tools\godot\Godot_v4.8-stable_win64_console.exe' --headless --path . --script tests/school_network_tests.gd --log-file test-results/school-network.log
+```
+
+## NPC Sandbox
+
+**Debug → 2. Sandbox (Freewalk)** starts in the courtyard. Press **Tab** to open the editor. Choose Nanako, Mengmeng or the male student, then choose an area and a named spot. Use **วางที่จุดนี้** to place the actor, **ไปดูพื้นที่** to view its room, **ดู NPC** to focus the selected actor, or right-click visible walkable ground to place the selected actor directly. **เดินตามเส้นทาง** starts a local waypoint loop. **โพสค้าง** holds the selected pose and **โพสเมื่อเดินถึงแต่ละจุด** pauses at waypoints for a pose before walking again. Press **Tab** to resume the original WASD camera and movement.
+
+The six interiors and courtyard have authored waypoint loops. Actors in other rooms continue their assigned loops. Use the area picker when moving an NPC between rooms. Changes last for the current offline Sandbox session.
 
 ## Morning lighting
 

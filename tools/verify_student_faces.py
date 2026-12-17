@@ -10,10 +10,10 @@ def verify():
     data = (root/'assets/characters/custom_student/nanako.glb').read_bytes()
     length = struct.unpack_from('<I', data, 12)[0]
     document = json.loads(data[20:20+length])
-    mesh = next(m for m in document['meshes'] if m.get('extras', {}).get('targetNames') == ['Talk', 'Smile', 'Curious', 'Concern'])
+    mesh = next(m for m in document['meshes'] if m.get('extras', {}).get('targetNames', [])[:4] == ['Talk', 'Smile', 'Curious', 'Concern'])
     limits = {'Talk': .0061, 'Smile': .0042, 'Curious': .0021, 'Concern': .0019}
     measured = {}
-    for index, name in enumerate(mesh['extras']['targetNames']):
+    for index, name in enumerate(limits):
         extent = 0.0
         for primitive in mesh['primitives']:
             accessor = document['accessors'][primitive['targets'][index]['POSITION']]

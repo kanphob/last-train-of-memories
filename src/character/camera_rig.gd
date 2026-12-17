@@ -10,6 +10,7 @@ var arm: SpringArm3D
 var camera: Camera3D
 var input_enabled: bool = true
 var target_height: float = 1.5
+var outdoor_zoom := 5.5
 
 func _ready() -> void:
 	position.y = 1.5
@@ -52,6 +53,17 @@ func movement_direction() -> Vector2:
 	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := Vector3(input.x, 0, input.y).rotated(Vector3.UP, yaw)
 	return Vector2(direction.x, direction.z)
+
+func frame_room(new_yaw: float, indoors: bool) -> void:
+	if indoors and camera.far > SchoolCampus.INDOOR_VIEW_DISTANCE:
+		outdoor_zoom = distance
+	yaw = new_yaw
+	pitch = -0.16 if indoors else -0.30
+	distance = 3.3 if indoors else outdoor_zoom
+	pivot.rotation = Vector3(pitch, yaw, 0.0)
+	arm.spring_length = distance
+	camera.far = SchoolCampus.INDOOR_VIEW_DISTANCE if indoors else 4000.0
+	reset_physics_interpolation()
 
 func set_nameplates_visible(visible: bool) -> void:
 	if visible:

@@ -21,6 +21,11 @@ uniform vec4 hair_root : source_color = vec4(0.008, 0.008, 0.01, 1.0);
 uniform vec4 hair_tip : source_color = vec4(0.03, 0.03, 0.035, 1.0);
 uniform float hair_rolloff = 1.0;
 uniform float hair_fiber_detail : hint_range(0.0, 1.0) = 0.0;
+uniform vec3 lab_hair_sway = vec3(0.0);
+
+void vertex() {
+	VERTEX += lab_hair_sway * UV2.y;
+}
 
 void fragment() {
 	vec4 base = base_color;

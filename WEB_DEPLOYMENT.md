@@ -1,6 +1,10 @@
 # Browser build and GitHub Pages
 
-## Current local Character Lab and face-priority build — 2026-12-16
+Play on [GitHub Pages](https://kanphob.github.io/last-train-of-memories/). GitHub Actions builds from `main` and deploys the verified WebGL artifact using `.github/workflows/pages.yml`. The 2026-12-17 local release check produced a **101,204,416-byte PCK** and **32,012,415-byte WASM** before HTTP compression. The PCK passed the 100 MiB size check.
+
+Debug provides Scene Start, Sandbox (Freewalk), VN Scene Test and Character Lab in the browser. Sandbox uses the courtyard on Web. Map Lab and the six interiors use local Windows content. The browser supports solo, and ENet sessions run in Windows. The local AddonPackages index, converted interiors and source archives are excluded from publication.
+
+## Previous Character Lab and face-priority build — 2026-12-16
 
 Main/Debug includes the four-character Lab, all 150 compact archived takes, Nanako's selected VAR look and Mengmeng's separate supplied appearance. Debug Courtyard contains Nanako plus a labelled, idle Mengmeng art showcase. Character definitions and compressed native scenes have named filenames; raw GLB/legacy wrapper duplicates and VAR/DCC inputs are excluded. The old wrappers are retained locally for rollback context.
 
@@ -11,15 +15,11 @@ Windows/native, localhost three-process ENet and browser smoke checks are record
 `tests/web_character_art_tests.gd` checks the actual compiled ImageTexture resources after export; the Pages workflow runs it after the unchanged pack-size gate. The workflow update has not yet run on GitHub because this checkpoint is local.
 
 
-Current Main/Debug, custom-student and facial update is verified locally but **not yet published**. The pending upload was cancelled at the user's request to accumulate larger progress before pushing. The public site still runs commit `989f9bb`; test the current local export at <http://127.0.0.1:8765/> while the local server is running.
-
-Target: <https://kanphob.github.io/last-train-of-memories/>. Publishing source: `main`, GitHub Actions workflow `.github/workflows/pages.yml`. GitHub repository Settings → Pages must use **GitHub Actions** as its source. The workflow builds and uploads the actual Godot export; a successful `deploy` job supplies the live URL.
-
 ## Scope
 
 Conversation cameras use a smooth 1.70 m / 30° close shot for the speaker, with a wide shot for choices/narration. Debug's Nanako keeps brown irises and uses source garments without an added chest panel. Four subtle facial targets and the original VRM mouth targets animate only the active 3D speaker; static VN portraits remain separate. The local measured combined PCK is **98,950,772 bytes (94.37 MiB)**, plus **32,012,415 bytes WASM** before HTTP compression.
 
-The browser offers **Main** and **Debug** tabs. Main runs the normal courtyard and original VRM cast. Debug exposes the Scene 03 prototype, new-character courtyard/E conversation, 3-pose portrait preview, animation/hair Character Lab and experimental inventory/diagnostics. Debug uses the actual `custom_student_01` 3D rig as classmate and story heroine, with matching black-haired portraits; the protagonist stays male. Planned farming/school/housing are explicitly marked unimplemented. Leave a session to choose another mode.
+The browser offers **Main** and **Debug** tabs. Main runs the courtyard with the original VRM cast. Debug uses the `custom_student_01` 3D rig as the story heroine, with matching black-haired portraits. Leave a session to choose another mode.
 
 `TownSession.start_solo()` uses OfflineMultiplayerPeer, creates peer 1 and opens no UDP socket. Story and pearl inventory follow the same host rules as Windows. For native co-op, the host's mode is synchronized before each joiner's world/cast is created, including late joiners. Use matching builds for all peers.
 

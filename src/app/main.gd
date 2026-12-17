@@ -19,7 +19,9 @@ var debug_story_button: Button
 var debug_inventory_button: Button
 var menu_backdrop: ColorRect
 var character_lab: Node3D
+var asset_library: AddonAssetLibrary
 var dialogue_camera: DialogueCamera
+var sandbox: SchoolSandbox
 
 func _ready() -> void:
 	_setup_input()
@@ -34,6 +36,8 @@ func _ready() -> void:
 	session.dialogue_requested.connect(_open_dialogue)
 	session.left_world.connect(func() -> void: dialogue.dismiss_immediately())
 	session.entered_world.connect(func() -> void:
+		if session.school != null:
+			message_label.text = "เดินเข้าประตูโรงเรียนเพื่อไปยังห้องต่าง ๆ"
 		if play_opening_on_enter:
 			play_opening_on_enter = false
 			session.opening.call_deferred("request_start")
@@ -43,6 +47,8 @@ func _ready() -> void:
 		inventory_view.close()
 	)
 	session.opening.rejected.connect(func(text: String) -> void: message_label.text = text)
+	if "--sandbox" in OS.get_cmdline_user_args() and not OS.has_feature("web"):
+		_launch_sandbox.call_deferred()
 	if "--test-role" in OS.get_cmdline_user_args():
 		var probe := Node.new()
 		probe.set_script(load("res://tests/network_probe.gd"))
@@ -92,8 +98,10 @@ func _build_ui() -> void:
 		play_opening_on_enter = false
 		session.join_game(address.text, int(port.value))
 	)
-	menu.portraits_requested.connect(_launch_portraits)
+	menu.vn_test_requested.connect(_launch_vn_test)
 	menu.review_requested.connect(_launch_lab)
+	menu.assets_requested.connect(_launch_assets)
+	menu.sandbox_requested.connect(_launch_sandbox)
 	menu.cancel_requested.connect(func() -> void: session.leave_game("Offline"))
 	menu.quit_requested.connect(func() -> void: get_tree().quit())
 	hud_panel = PanelContainer.new()
@@ -211,20 +219,45 @@ func _launch_game(debug_mode: bool, opening: bool) -> void:
 		return
 	session.debug_mode = debug_mode
 	play_opening_on_enter = opening
-	if session.host_game(int(port.value)) != OK:
+	var result := session.start_solo() if debug_mode and opening else session.host_game(int(port.value))
+	if result != OK:
 		play_opening_on_enter = false
 
-func _launch_portraits() -> void:
+func _launch_sandbox() -> void:
 	if session.active:
 		return
-	_launch_game(true, false)
-	if not session.ready_for_input:
+	session.debug_mode = false
+	play_opening_on_enter = false
+	if session.start_solo() != OK:
 		return
-	var npc := session.world.get_node("Classmate") as Node3D
-	session.local_player().position = npc.position + Vector3(0, 0.1, 2.2)
-	await get_tree().create_timer(0.25).timeout
-	if session.ready_for_input and session.debug_mode:
-		session.request_interaction("npc:main_f_01")
+	var classmate := session.world.get_node("Classmate")
+	session.world.remove_child(classmate)
+	classmate.queue_free()
+	sandbox = SchoolSandbox.new()
+	sandbox.name = "SchoolSandbox"
+	session.world.add_child(sandbox)
+	sandbox.configure(session)
+	sandbox.exit_requested.connect(func() -> void:
+		session.leave_game("Offline")
+		sandbox = null
+	)
+	hud_panel.hide()
+	crosshair.hide()
+	menu.modes.current_tab = 1
+
+func _launch_vn_test() -> void:
+	if session.active:
+		return
+	session.debug_mode = true
+	play_opening_on_enter = false
+	if session.start_solo() != OK:
+		return
+	opening_cutscene.finished.connect(_leave_vn_test, CONNECT_ONE_SHOT)
+	opening_cutscene.preview_dialogue()
+
+func _leave_vn_test() -> void:
+	if session.active:
+		session.leave_game("Offline")
 
 func _launch_lab() -> void:
 	if session.active or is_instance_valid(character_lab):
@@ -236,6 +269,22 @@ func _launch_lab() -> void:
 	var back := _button(character_lab.get_node("CanvasLayer"), "กลับเมนู / Back to menu", _close_lab)
 	back.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
 	back.offset_left = -210; back.offset_top = 18; back.offset_right = -18; back.offset_bottom = 56
+
+func _launch_assets() -> void:
+	if session.active or is_instance_valid(asset_library):
+		return
+	asset_library = load("res://scenes/world/addon_asset_library.tscn").instantiate() as AddonAssetLibrary
+	add_child(asset_library)
+	menu.hide()
+	menu_backdrop.hide()
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	asset_library.back_requested.connect(func() -> void:
+		remove_child(asset_library)
+		asset_library.queue_free()
+		asset_library = null
+		menu.show()
+		menu_backdrop.show()
+	)
 
 func _close_lab() -> void:
 	if not is_instance_valid(character_lab):

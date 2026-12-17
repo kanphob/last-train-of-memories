@@ -1,5 +1,42 @@
 # Phase 1 test results
 
+## Five Debug entries, NPC sandbox and doorway polish — 2026-12-17
+
+- Windows Godot 4.8 Forward+ passed **49 menu and mode checks**. The Debug tab has five entries in the requested order. Scene Start enters the timed intro and VN Scene Test opens the real branching dialogue directly. Its choice changes the conversation locally and closing it returns to Debug. Map Lab opens the seven reviewed environments.
+- The rendered Sandbox suite passed **18 checks**. It tested freewalk and edit mode, click placement on collision, named placement in a second room, a waypoint visit, pose playback, resuming the route and actor-focused camera. Captures are `test-results/sandbox_courtyard.png` and `test-results/sandbox_hallway_pose.png`.
+- School traversal passed **91 rendered checks**. The character physically reached the far side of twelve thresholds before changing rooms. Single-leaf contact samples had a palm-anchor error below one millimeter at full blend. Double leaves skipped the character action. The actor walked out of the receiving side and both the floor and wall checks passed for all six rooms.
+- The school ENet suite passed **14 checks** with host and two localhost clients. Solo regression passed **10 checks**. The renderer still logged the existing sandbox shader-cache write error during one door run. Room art was visually verified on Windows Forward+.
+
+## Playable school rooms and door animation — 2026-12-17
+
+Godot 4.8 Windows Forward+ passed **68 checks** while driving the player motor through twelve thresholds, visiting all six textured interiors and returning to the courtyard. The suite checked landing on a solid floor, wall contact, the supplied push pose, hinge motion, restored controls and camera clearance. The rendered proof is in `test-results/school_*.png`.
+
+The school ENet suite passed **13 checks** with a host and two clients on separate loopback peers, including a late join while another player was in the hallway. A separate two-process ENet regression passed **26 checks** for movement, jump, reconnect, interactions and local dialogue after both programs were launched from the same terminal. Solo, courtyard and Main/Debug checks also passed. The rendered suite emitted the existing shader-cache write message and exited successfully. Door contact is an approximate animation alignment without hand IK. These checks cover the local Windows school pack.
+
+## AddonPackages scenes and Character Lab wardrobe — 2026-12-17
+
+The complete local source catalog contains 374 packages and 1,787 image texture entries. Six DragonPhantom school scenes converted to GLB with 208 decoded texture resources. ZRSX supplied 264 standalone maps, with nine material sources applied to the Debug courtyard.
+
+The rendered Asset Library suite passed **20 checks**, including the launch menu, all six textured scenes, the courtyard palette, source package search/image decoding and return to menu. Main/Debug regression passed **34 checks**. Character Lab passed **38 headless checks**. A separate rendered wardrobe run passed **18 checks** across Nanako and Mengmeng, with every one of the thirteen hair designs, three AT5 lash sets and three garment layers loaded and restored (`lab_wardrobe_render.log`).
+
+The Forward+ runs produced screenshots under `test-results/addon_*.png` and `lab_wardrobe_*.png`. The sandboxed renderer reported shader-cache write errors while drawing some new shaders. Scene loading and the final assertions completed. Asset Library retains its flying review camera. Local hair sway and automatic garment skinning need artist review in extreme poses.
+
+## Character Lab local skin and eye presets — 2026-12-17
+
+Godot 4.8 Forward+ passed **13 rendered checks** for the local appearance controls and captured the original Nanako, Riddler on Nanako and Alter3go on Mengmeng (`lab_look_render.log`). The session verified a 4096px face texture, both eye material surfaces, independent makeup and mouth maps, exact restoration of the original material objects, and independent selections for both characters. The existing Lab suite passed **35 headless checks** (`lab_look_regression.log`). The Web pack passed the size check at **101,098,556 bytes** and contains no local appearance catalog or source textures.
+
+## VaM expressions and poses — 2026-12-17
+
+- The Character Lab passed **41** checks in Godot 4.8 Forward+, including conversion of all 82 CutePosePack presets for all four rigs, UI selection, and the real 30% facial blend on Mengmeng. See `lab_vam_pose_and_expression.png` and `vam_performance_lab.log`.
+- Face and posture cues passed **17** checks, including Nanako's 30% imported expression, pose selection, speaker-only mouth movement and cleanup. The full rendered Debug Scene 03 run passed **66** checks through the pearl reward. Main and Debug behavior passed **34** checks.
+- The native Web export check accepted a **101,091,084-byte** PCK. A Godot pack-load check resolved all nine Web VN textures at 1024 × 1536 with blended alpha. Only Web uses the exported RGB compression at 94% quality. Browser play and multi-client pacing were outside this run.
+
+## Nanako portraits in Scene 03 — 2026-12-17
+
+- Godot 4.8 Forward+ rendered the full Debug opening at 1280×720. **66 checks passed**, including the portrait on Nanako's collision line, spoken question and red glow reply, its immediate removal for player lines and narration, and the choice pause. The concern branch ran through departure and the pearl reward (`scene03_nanako_render.log`). Captures are `paced_dialogue_pair.png`, `paced_choices_pair.png` and `paced_nanako_red_glow.png`.
+- Main/Debug mode checks passed **34** assertions, including all eight portrait assignments, all four reply routes and cancellation with the VN open. Portrait transitions passed **21** checks. The dialogue presentation suite passed **17** rendered and **14** headless checks. Its layout assertion now uses the logical viewport rectangle in both modes.
+- The local Web export includes the eight selected portraits and the neutral fallback. The PCK is **104,414,568 bytes**, below the 100 MiB build guard. The browser runtime was outside this test run.
+
 ## Nanako rear hairline — 2026-12-16
 
 The user-provided close-up exposed a gap beside Nanako's ponytail root. The source-derived rear scalp surface now overlaps that attachment, and three short source-anchored locks cover the lower join. The forehead, ear exclusion, Mengmeng model and VN portraits were left unchanged. A pre-change local rollback is in ignored `.rollback/nanako_hair_root_20261216/`.

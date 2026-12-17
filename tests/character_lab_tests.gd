@@ -26,6 +26,46 @@ func _run() -> void:
 	_check(lab.character.model.get_meta("source_body_sha256") == "0417c75e02b6809e4aa217d9abc15d4b9838801282a72f615c1a2b1b0d3cdbf6", "new_character_uses_the_new_body_source")
 	_check(lab.character.model.find_children("*", "Skeleton3D", true, false).size() == 1 and not lab.character.is_fallback, "new_obj_has_one_real_rig")
 	_check(lab.entries.size() > 180, "archive_and_all_game_ready_clips_available")
+	var studio := lab.get_node("Studio")
+	var camera := studio.get_node("Camera") as Camera3D
+	var drag := InputEventMouseMotion.new()
+	drag.button_mask = MOUSE_BUTTON_MASK_RIGHT
+	drag.relative.y = -72.0
+	lab._unhandled_input(drag)
+	await create_timer(0.05).timeout
+	_check(camera.global_basis.z.y < -0.1 and camera.global_position.y >= studio.global_position.y + CharacterLab.CAMERA_FLOOR_CLEARANCE - 0.001, "right_drag_allows_a_ground_safe_low_angle")
+	lab.distance = 1.0
+	await create_timer(0.05).timeout
+	_check(camera.global_basis.z.y < -0.25 and not camera.is_position_behind(CinematicCamera.actor_head(lab.character)), "zoom_retains_low_angle_and_face_framing")
+	await _capture("low_angle")
+	lab.start_motion_review()
+	studio.review_age = 1.25
+	await create_timer(0.05).timeout
+	_check(lab.character.position.z < -0.2 and camera.global_basis.z.y < -0.25, "motion_review_uses_the_same_orbit_while_the_actor_moves")
+	lab.stop_motion_review()
+	lab.pitch = 0.12
+	lab.distance = 3.6
+	_check(lab.pose_picker.item_count == 83 and lab.character.face.imported_keys.size() == 12, "cute_pose_bank_and_ashauryn_morphs_are_available")
+	lab.pose_picker.select(1)
+	lab.pose_picker.item_selected.emit(1)
+	await process_frame
+	_check(lab.playback.entry.get("pose_id") == "01" and not lab.playback.playing and lab.playback.animation != null, "cute_pose_selection_holds_retargeted_rig")
+	var pose_skeleton := lab.character.model.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
+	var shoulder := pose_skeleton.find_bone(lab.character.model.get_meta("humanoid_bones")["rightUpperArm"])
+	_check(pose_skeleton.get_bone_pose_rotation(shoulder).angle_to(pose_skeleton.get_bone_rest(shoulder).basis.get_rotation_quaternion()) > 0.2, "imported_pose_rotates_the_upper_arm")
+	for item in range(lab.expression.item_count):
+		if lab.expression.get_item_metadata(item) == "aa_gentle_smile":
+			lab.expression.select(item)
+			lab.expression.item_selected.emit(item)
+			break
+	await create_timer(0.4).timeout
+	var matched_weight := false
+	for binding: Dictionary in lab.character.face.bindings:
+		if binding["channel"] == "aa_gentle_smile":
+			var mesh := binding["mesh"] as MeshInstance3D
+			matched_weight = absf(mesh.get_blend_shape_value(binding["index"]) - 0.3) < 0.02
+	_check(matched_weight, "lab_expression_sets_real_blend_shape_at_default_weight")
+	await _capture("vam_pose_and_expression")
 	await _capture("new_student")
 	lab.search.text = "Female Walk"
 	lab.search.text_changed.emit(lab.search.text)
@@ -65,6 +105,11 @@ func _run() -> void:
 		_check(lab.character.definition == lab.roster.characters[index] and lab.character.model.find_children("*", "Skeleton3D", true, false).size() == 1, "switch_character_"+str(index)+"_cleans_previous_model")
 		_check(lab.playback.entry["id"] == "Female Walk" and absf(lab.playback.time-.4) < .01 and not lab.playback.playing, "switch_keeps_selected_clip_and_paused_time_"+str(index))
 		await _capture("avatar_"+str(index))
+		var poses_ok := true
+		for pose_id: String in VamPoseBank.entries():
+			var preview := VamPoseBank.preview(pose_id, lab.character.model)
+			poses_ok = poses_ok and preview != null and preview.get_track_count() >= 22
+		_check(poses_ok, "all_82_cute_poses_compile_for_avatar_%d" % index)
 	lab.search.text = ""
 	lab.search.text_changed.emit(lab.search.text)
 	lab.category.select(0); lab.category.item_selected.emit(0)

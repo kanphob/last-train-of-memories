@@ -1,6 +1,10 @@
 # Supplied character animations
 
-The **150 FBX files** in `source/` are preserved user-supplied copies. The latest **124-file school-life batch**, including both briefcase additions, is in `source/school_life/` (257.2 MiB), with hashes/takes/bones/root ranges/status in `school_life_clips.json`. [CASE_INDEX.md](CASE_INDEX.md) lists all cases. Fourteen sources now drive Scene 03; 110 are native-imported reserves. Native import/finite samples do not imply complete visual review or runtime integration of every clip. No external dependency was installed.
+The original **150 FBX files** in `source/` and five later door FBX files are preserved user-supplied copies. The **124-file school-life batch**, including both briefcase additions, is in `source/school_life/` (257.2 MiB), with hashes/takes/bones/root ranges/status in `school_life_clips.json`. [CASE_INDEX.md](CASE_INDEX.md) lists that batch's cases. Fourteen sources drive Scene 03. Native import and finite samples do not imply complete visual review of every clip.
+
+## School door animation
+
+`source/doors/` holds **Opening Door Inwards**, **Open Door Outwards**, **Opening**, **Opening (1)** and **Opening (2)**. Godot imported the `mixamo_com` take for each. The inwards source supplies the 2.35–3.42 second reach/push excerpt used at the playable school thresholds. The other four clips are archived for future cases. To regenerate `school_door_action.res`, run `tools/bake_school_door_action.gd` after importing the FBX originals. The separate library contains a 1.07-second clip retargeted to the male player. The school door controls leaf timing, and the host owns the player's destination.
 
 Each source includes a static `Take 001` and the actual `mixamo_com` motion. The offline baker explicitly selects `mixamo_com`, maps 52 Mixamo humanoid joints onto the VRM humanoid map (including hands/fingers), and samples at 30 Hz. Global rest-relative rotations are solved back into each target's local bone frames. Target bone lengths and rest offsets remain intact. Hips Y is scaled by rest-height ratio; X/Z travel is removed so animations cannot move the physics root. Other bones and hair retain their hierarchy.
 

@@ -8,6 +8,10 @@ enum Mode { WAIT, INTRO, DIALOGUE, DEPARTURE }
 const PACING: Scene03Pacing = preload("res://assets/story/scene03_pacing.tres")
 const BOOKS: PackedScene = preload("res://scenes/story/book_stack.tscn")
 const PEARL: PackedScene = preload("res://scenes/story/phoenix_pearl.tscn")
+const DIALOGUE_POSES: Dictionary[String, String] = {
+	"aa_annoyed": "19b", "aa_sad": "18", "aa_suspicious": "01b", "aa_gentle_smile": "01",
+	"aa_angry": "19", "aa_curious": "06", "aa_surprised": "06b", "aa_worried": "18b",
+}
 var mode: Mode = Mode.WAIT
 var age: float = 0.0
 var beat: StringName
@@ -25,6 +29,7 @@ var scattered: Array[Node3D] = []
 var scattered_origins: Array[Vector3] = []
 var player_name: String = "คุณ"
 var dialogue_speaker: int = DialogueEntry.Speaker.NONE
+var heroine_pose: VamPoseLayer
 ## Authored courtyard tile top: 0.018 m center + 0.0175 m half-height.
 @export var drop_surface_height: float = 0.0355
 var last_tick: int = 0
@@ -37,6 +42,11 @@ func _ready() -> void:
 	# shader stall cannot finish a fall/get-up clip while choreography is paused.
 	for actor: CharacterPresentation in [male, female]:
 		actor.animator.callback_mode_process = AnimationMixer.ANIMATION_CALLBACK_MODE_PROCESS_MANUAL
+	if not female.face.imported_keys.is_empty():
+		var skeleton := female.model.find_children("*", "Skeleton3D", true, false)[0] as Skeleton3D
+		heroine_pose = VamPoseLayer.new()
+		heroine_pose.mapping = female.model.get_meta("humanoid_bones")
+		skeleton.add_child(heroine_pose)
 	held_books = BOOKS.instantiate() as Node3D
 	_attach(female, held_books, "leftHand", Vector3(0, 0.02, 0))
 	pearl = PEARL.instantiate() as Node3D
@@ -63,6 +73,7 @@ func play_dialogue() -> void:
 	mode = Mode.DIALOGUE
 	age = 0.0
 	last_tick = Time.get_ticks_msec()
+	female.face.staged_expression = ""
 	_state(male, "idle")
 	_state(female, "idle")
 	speak(DialogueEntry.Speaker.NONE)
@@ -74,6 +85,9 @@ func play_departure() -> void:
 	age = 0.0
 	last_tick = Time.get_ticks_msec()
 	cues.clear()
+	if heroine_pose != null:
+		heroine_pose.select_pose("")
+		female.face.staged_expression = "aa_worried"
 	male.set_conversation_pose(null, false)
 	female.set_conversation_pose(null, false)
 	_state(male, "idle")
@@ -89,6 +103,12 @@ func speak(role: int) -> void:
 	female.animator.speed_scale = 1.0
 	male.set_conversation_pose(female, role == DialogueEntry.Speaker.PLAYER)
 	female.set_conversation_pose(male, role == DialogueEntry.Speaker.NPC)
+
+func set_dialogue_expression(role: int, expression: String) -> void:
+	male.face.expression = expression if role == DialogueEntry.Speaker.PLAYER else "neutral"
+	female.face.expression = expression if role == DialogueEntry.Speaker.NPC else "neutral"
+	if heroine_pose != null:
+		heroine_pose.select_pose(DIALOGUE_POSES.get(female.face.expression, ""))
 
 func _process(_delta: float) -> void:
 	# Shader/model upload and background browser tabs must not skip route beats.
@@ -126,6 +146,8 @@ func _intro(delta: float) -> void:
 	elif age < PACING.recovery_time:
 		_once(&"impact", PACING.impact_time, func() -> void:
 			impacted = true
+			if heroine_pose != null:
+				female.face.staged_expression = "aa_hurt"
 			_action(male, &"fall_forward")
 			_action(female, &"fall_seated")
 			_scatter()
@@ -146,6 +168,8 @@ func _intro(delta: float) -> void:
 		_pair_shot(&"recovery", 44, 5.7, lerpf(.6, 1.0, _part(age, PACING.recovery_time, PACING.reactions_time)))
 	elif age < PACING.apology_time:
 		_once(&"reactions", PACING.reactions_time, func() -> void:
+			if heroine_pose != null:
+				female.face.staged_expression = "aa_suspicious"
 			_action(male, &"rub_shoulder")
 			_action(female, &"look_behind")
 		)

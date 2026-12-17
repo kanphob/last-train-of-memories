@@ -1,0 +1,2 @@
+# Offline conversion only. Installed into .tools/unitypy with user approval.
+UnityPy==1.25.4
