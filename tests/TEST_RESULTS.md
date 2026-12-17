@@ -1,5 +1,9 @@
 # Phase 1 test results
 
+## Browser touch controls
+
+The rendered Godot touch suite passed **20 checks** at simulated landscape and portrait phone sizes. It injected independent touches for movement, camera drag, pinch zoom and action buttons, exercised the player motor and interaction probe, and used Godot's touch-to-mouse emulation on actual dialogue and Sandbox controls. The desktop Main/Debug suite passed **44 headless checks**. Captures are `test-results/touch_landscape.png`, `test-results/touch_portrait.png` and `test-results/touch_sandbox_editor.png`.
+
 ## Five Debug entries, NPC sandbox and doorway polish — 2026-12-17
 
 - Windows Godot 4.8 Forward+ passed **49 menu and mode checks**. The Debug tab has five entries in the requested order. Scene Start enters the timed intro and VN Scene Test opens the real branching dialogue directly. Its choice changes the conversation locally and closing it returns to Debug. Map Lab opens the seven reviewed environments.

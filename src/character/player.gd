@@ -45,7 +45,7 @@ var interaction_remaining: float = 0.0
 @onready var presentation: CharacterPresentation = $Visual
 @onready var stance: CharacterStance = $Stance
 
-func configure(id: int, spawn: Vector3) -> void:
+func configure(id: int, spawn: Vector3, uses_touch: bool = false) -> void:
 	peer_id = id
 	entity_id = "player:%d" % id
 	position = spawn
@@ -60,6 +60,7 @@ func configure(id: int, spawn: Vector3) -> void:
 	add_child(label)
 	if id == multiplayer.get_unique_id():
 		camera_rig = ThirdPersonRig.new()
+		camera_rig.touch_look = uses_touch
 		add_child(camera_rig)
 		interaction = InteractionProbe.new()
 		add_child(interaction)

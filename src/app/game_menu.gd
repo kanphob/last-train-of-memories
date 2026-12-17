@@ -13,6 +13,8 @@ var modes: TabContainer
 var address: LineEdit
 var port: SpinBox
 var status_label: Label
+var main_help: Label
+var buttons: Array[Button] = []
 
 func _ready() -> void:
 	set_anchors_and_offsets_preset(Control.PRESET_CENTER)
@@ -33,7 +35,7 @@ func _ready() -> void:
 	modes.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	column.add_child(modes)
 	var main := _page("Main")
-	_note(main, "ลานโรงเรียน • เดินสำรวจและพูดคุย\nWASD · Shift · Space · C · E")
+	main_help = _note(main, "ลานโรงเรียน • เดินสำรวจและพูดคุย\nWASD · Shift · Space · C · E")
 	_button(main, "Play — Courtyard" if OS.has_feature("web") else "Play Solo / Host Game", func() -> void: play_requested.emit(false, false))
 	var debug := _page("Debug")
 	_button(debug, "1. Scene Start", func() -> void: play_requested.emit(true, true))
@@ -71,6 +73,27 @@ func _ready() -> void:
 	modes.tab_changed.connect(display_main_controls)
 	display_main_controls.call(modes.current_tab)
 
+func set_touch_layout() -> void:
+	theme = theme.duplicate() as Theme
+	theme.default_font_size = 20
+	main_help.text = "จอยซ้ายเดิน • ลากด้านขวาหมุนกล้อง • จีบสองนิ้วเพื่อซูม"
+	main_help.add_theme_font_size_override("font_size", 18)
+	get_viewport().size_changed.connect(_fit_touch_layout)
+	modes.tab_changed.connect(func(_tab: int) -> void: _fit_touch_layout())
+	_fit_touch_layout()
+
+func _fit_touch_layout() -> void:
+	var viewport := get_viewport_rect().size
+	var compact := viewport.y < 540.0
+	var width := minf(550.0, viewport.x - 24.0)
+	var height := minf(viewport.y - 22.0, 470.0 if modes.current_tab == 1 else 360.0)
+	offset_left = -width * 0.5
+	offset_right = width * 0.5
+	offset_top = -height * 0.5
+	offset_bottom = height * 0.5
+	for button: Button in buttons:
+		button.custom_minimum_size.y = 49.0 if compact else 62.0
+
 func _page(label: String) -> VBoxContainer:
 	var page := VBoxContainer.new()
 	page.name = label
@@ -78,16 +101,18 @@ func _page(label: String) -> VBoxContainer:
 	modes.add_child(page)
 	return page
 
-func _note(parent: Node, text: String) -> void:
+func _note(parent: Node, text: String) -> Label:
 	var label := Label.new()
 	label.text = text
 	label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	label.add_theme_font_size_override("font_size", 15)
 	parent.add_child(label)
+	return label
 
 func _button(parent: Node, text: String, callback: Callable) -> Button:
 	var button := Button.new()
 	button.text = text; button.custom_minimum_size.y = 38
 	button.pressed.connect(callback)
 	parent.add_child(button)
+	buttons.append(button)
 	return button

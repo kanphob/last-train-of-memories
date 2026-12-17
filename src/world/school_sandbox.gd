@@ -62,6 +62,10 @@ var panel: PanelContainer
 var explore_hint: Label
 var inspection_camera: Camera3D
 var inspected: SandboxStudent
+var panel_column: VBoxContainer
+var touch_hint: Label
+var freewalk_button: Button
+var touch_layout := false
 
 func configure(town: TownSession) -> void:
 	session = town
@@ -72,6 +76,8 @@ func configure(town: TownSession) -> void:
 		student.configure(CAST_NAMES[index], CAST[index])
 		students.append(student)
 	_build_panel()
+	if session.uses_touch():
+		enable_touch_layout()
 	inspection_camera = Camera3D.new()
 	inspection_camera.fov = 51.0
 	inspection_camera.far = 64.0
@@ -171,6 +177,7 @@ func _build_panel() -> void:
 	panel.theme.default_font = SchoolRoom.THAI_FONT
 	panel.theme.default_font_size = 15
 	var column := VBoxContainer.new()
+	panel_column = column
 	column.custom_minimum_size.x = 310
 	column.add_theme_constant_override("separation", 8)
 	panel.add_child(column)
@@ -214,7 +221,9 @@ func _build_panel() -> void:
 	_button(commands, "โพสค้าง", func() -> void: set_pose(actor_picker.selected, _pose_id()))
 	status = _label(column, "")
 	status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_label(column, "คลิกขวาที่พื้น • วาง NPC\nTab • สลับจัดฉาก / เดินสำรวจ")
+	touch_hint = _label(column, "คลิกขวาที่พื้น • วาง NPC\nTab • สลับจัดฉาก / เดินสำรวจ")
+	freewalk_button = _button(column, "เดินสำรวจ", toggle_editing)
+	freewalk_button.hide()
 	_button(column, "กลับเมนู", func() -> void: exit_requested.emit())
 	explore_hint = Label.new()
 	explore_hint.position = Vector2(16, 16)
@@ -246,13 +255,35 @@ func _label(parent: Node, title: String) -> Label:
 	parent.add_child(label)
 	return label
 
-func _button(parent: Node, title: String, callback: Callable) -> void:
+func _button(parent: Node, title: String, callback: Callable) -> Button:
 	var button := Button.new()
 	button.text = title
 	button.custom_minimum_size.y = 35
 	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	parent.add_child(button)
 	button.pressed.connect(callback)
+	return button
+
+func enable_touch_layout() -> void:
+	if touch_layout:
+		return
+	touch_layout = true
+	_fit_touch_editor()
+	get_viewport().size_changed.connect(_fit_touch_editor)
+	var scroll := ScrollContainer.new()
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	panel.add_child(scroll)
+	panel_column.reparent(scroll, false)
+	panel_column.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	panel.theme.default_font_size = 17
+	for widget: Node in panel_column.find_children("*", "BaseButton", true, false):
+		(widget as Control).custom_minimum_size.y = 48.0
+	touch_hint.text = "แตะพื้นเพื่อวาง NPC"
+	freewalk_button.show()
+	explore_hint.text = "ลากด้านขวาหมุนกล้อง • จีบสองนิ้วเพื่อซูม"
+
+func _fit_touch_editor() -> void:
+	panel.offset_bottom = minf(get_viewport().get_visible_rect().size.y - 12.0, 655.0)
 
 func _set_editing(value: bool) -> void:
 	editing = value
@@ -261,17 +292,25 @@ func _set_editing(value: bool) -> void:
 	if not editing:
 		_stop_inspection()
 	session.block_local_controls(editing)
-	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if editing else Input.MOUSE_MODE_CAPTURED
+	if editing:
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
+	else:
+		session.local_player().camera_rig.restore_pointer()
+
+func toggle_editing() -> void:
+	_set_editing(not editing)
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventKey and event.pressed and not event.echo and event.physical_keycode == KEY_TAB:
-		_set_editing(not editing)
+		toggle_editing()
 		get_viewport().set_input_as_handled()
 
 func _unhandled_input(event: InputEvent) -> void:
-	if editing and event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_RIGHT:
-		if place_on_floor(event.position):
-			get_viewport().set_input_as_handled()
+	if not editing or not event is InputEventMouseButton or not event.pressed:
+		return
+	var touch_pick: bool = touch_layout and event.button_index == MOUSE_BUTTON_LEFT and event.device == InputEvent.DEVICE_ID_EMULATION
+	if (event.button_index == MOUSE_BUTTON_RIGHT or touch_pick) and place_on_floor(event.position):
+		get_viewport().set_input_as_handled()
 
 func place_on_floor(screen: Vector2) -> bool:
 	var player := session.local_player()

@@ -34,6 +34,8 @@ The locally extracted engine at `.tools/godot/` is ignored by Git and is optiona
 
 ## Controls
 
+On a touchscreen browser, use the left stick to move, drag the right side to look and pinch there to zoom. The on-screen buttons cover talking, jumping, running and crouching. Sandbox also has a tap-to-open editor. Keyboard and mouse controls remain available on desktop.
+
 | Input | Action |
 | --- | --- |
 | WASD | Camera-relative movement |

@@ -24,6 +24,8 @@ var location: Label
 var body: RichTextLabel
 var choices: VBoxContainer
 var next_button: Button
+var close_button: Button
+var touch_layout := false
 var panel: PanelContainer
 var column: VBoxContainer
 var hint: Label
@@ -104,7 +106,21 @@ func _ready() -> void:
 	_decorate_button(next_button, true)
 	next_button.pressed.connect(advance)
 	footer.add_child(next_button)
+	close_button = Button.new()
+	close_button.text = "ปิด"
+	_decorate_button(close_button)
+	close_button.pressed.connect(close)
+	footer.add_child(close_button)
+	close_button.hide()
 	hide()
+
+func enable_touch_layout() -> void:
+	touch_layout = true
+	hint.hide()
+	next_button.custom_minimum_size = Vector2(126, 58)
+	close_button.custom_minimum_size = Vector2(70, 58)
+	if active:
+		close_button.visible = conversation.allow_cancel
 
 func _style(fill: Color, border: Color) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
@@ -158,12 +174,15 @@ func begin(data: DialogueConversation) -> void:
 	portrait.self_modulate.a = 1.0
 	portrait.hide()
 	portrait.anchor_left = 0.73 if data.compact_portrait else 0.42
+	if touch_layout and get_viewport_rect().size.x < get_viewport_rect().size.y:
+		portrait.anchor_left = 0.44
 	portrait.anchor_right = 1.0 if data.compact_portrait else 0.94
 	portrait.anchor_top = 0.08 if data.compact_portrait else 0.02
 	portrait.anchor_bottom = 0.70 if data.compact_portrait else 1.0
 	speaker.text = data.speaker_name
 	location.text = data.location_name
 	hint.text = "E / Enter / คลิก เพื่ออ่านต่อ   ·   Esc กลับเข้าเกม" if data.allow_cancel else "E / Enter / คลิก อ่านต่อ   ·   ออกจากฉากด้านบน (ยังไม่ได้รับไอเทม)"
+	close_button.visible = touch_layout and data.allow_cancel
 	active = true
 	presentation_initialized = false
 	framing_role = -2
@@ -203,7 +222,7 @@ func _show_line(index: int) -> void:
 		var button := Button.new()
 		button.text = text
 		_decorate_button(button)
-		button.custom_minimum_size.y = 34
+		button.custom_minimum_size.y = 56 if touch_layout else 34
 		var target: int = entry.choices[text]
 		button.pressed.connect(func() -> void: choose(target))
 		choices.add_child(button)

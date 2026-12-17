@@ -15,6 +15,7 @@ var hud_panel: PanelContainer
 var crosshair: Label
 var play_opening_on_enter: bool = false
 var controls: Label
+var leave_button: Button
 var debug_story_button: Button
 var debug_inventory_button: Button
 var menu_backdrop: ColorRect
@@ -22,6 +23,7 @@ var character_lab: Node3D
 var asset_library: AddonAssetLibrary
 var dialogue_camera: DialogueCamera
 var sandbox: SchoolSandbox
+var touch_controls: TouchPlayControls
 
 func _ready() -> void:
 	_setup_input()
@@ -45,6 +47,7 @@ func _ready() -> void:
 	session.left_world.connect(func() -> void:
 		play_opening_on_enter = false
 		inventory_view.close()
+		sandbox = null
 	)
 	session.opening.rejected.connect(func(text: String) -> void: message_label.text = text)
 	if "--sandbox" in OS.get_cmdline_user_args() and not OS.has_feature("web"):
@@ -131,7 +134,7 @@ func _build_ui() -> void:
 	hud.add_child(message_label)
 	debug_story_button = _button(hud, "DEBUG • Scene 03 — เล่นฉากเปิด", func() -> void: session.opening.request_start())
 	debug_inventory_button = _button(hud, "กระเป๋าทดลอง / Inventory [I]", _toggle_inventory)
-	_button(hud, "Leave Session", func() -> void: session.leave_game())
+	leave_button = _button(hud, "Leave Session", func() -> void: session.leave_game())
 	crosshair = Label.new()
 	crosshair.text = "+"
 	crosshair.add_theme_color_override("font_shadow_color", Color.BLACK)
@@ -182,7 +185,7 @@ func _build_ui() -> void:
 				player.camera_rig.set_nameplates_visible(true)
 			hud_panel.show()
 			crosshair.show()
-			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			_restore_game_pointer()
 	)
 	inventory_view = InventoryView.new()
 	inventory_view.theme = dialogue.theme
@@ -191,7 +194,7 @@ func _build_ui() -> void:
 	inventory_view.closed.connect(func() -> void:
 		if session.ready_for_input and not dialogue.active and not opening_cutscene.active:
 			session.block_local_controls(false)
-			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			_restore_game_pointer()
 	)
 	opening_cutscene = OpeningCutscene.new()
 	add_child(opening_cutscene)
@@ -211,8 +214,56 @@ func _build_ui() -> void:
 				player.camera_rig.set_nameplates_visible(true)
 			hud_panel.show()
 			crosshair.show()
-			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			_restore_game_pointer()
 	)
+	if OS.has_feature("web") or "--touch-controls" in OS.get_cmdline_user_args():
+		_install_touch_controls(root)
+
+func _install_touch_controls(root: Control) -> void:
+	touch_controls = TouchPlayControls.new()
+	touch_controls.z_index = 15
+	session.touch_controls = touch_controls
+	root.add_child(touch_controls)
+	touch_controls.touch_enabled.connect(_enable_touch_layout)
+	touch_controls.look_dragged.connect(func(relative: Vector2) -> void:
+		var player := session.local_player()
+		if player != null:
+			player.camera_rig.rotate_view(relative, 0.005)
+	)
+	touch_controls.zoom_dragged.connect(func(amount: float) -> void:
+		var player := session.local_player()
+		if player != null:
+			player.camera_rig.zoom_view(amount)
+	)
+	touch_controls.menu_requested.connect(func() -> void: session.leave_game("Offline"))
+	touch_controls.edit_requested.connect(func() -> void:
+		if is_instance_valid(sandbox):
+			sandbox.toggle_editing()
+	)
+	if DisplayServer.is_touchscreen_available() or "--touch-controls" in OS.get_cmdline_user_args():
+		touch_controls.enable_touch()
+
+func _enable_touch_layout() -> void:
+	get_window().content_scale_size = Vector2i(560, 420)
+	menu.set_touch_layout()
+	dialogue.enable_touch_layout()
+	message_label.custom_minimum_size.x = 220
+	leave_button.hide()
+	controls.hide()
+	debug_label.hide()
+	for button: Button in [debug_story_button, debug_inventory_button]:
+		button.custom_minimum_size.y = 52
+	if is_instance_valid(sandbox):
+		sandbox.enable_touch_layout()
+	var player := session.local_player()
+	if player != null:
+		player.camera_rig.touch_look = true
+		_restore_game_pointer()
+
+func _restore_game_pointer() -> void:
+	var player := session.local_player()
+	if player != null:
+		player.camera_rig.restore_pointer()
 
 func _launch_game(debug_mode: bool, opening: bool) -> void:
 	if session.active:
@@ -237,10 +288,7 @@ func _launch_sandbox() -> void:
 	sandbox.name = "SchoolSandbox"
 	session.world.add_child(sandbox)
 	sandbox.configure(session)
-	sandbox.exit_requested.connect(func() -> void:
-		session.leave_game("Offline")
-		sandbox = null
-	)
+	sandbox.exit_requested.connect(func() -> void: session.leave_game("Offline"))
 	hud_panel.hide()
 	crosshair.hide()
 	menu.modes.current_tab = 1
@@ -297,7 +345,7 @@ func _close_lab() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _sync_mode_ui() -> void:
-	debug_label.visible = session.debug_mode
+	debug_label.visible = session.debug_mode and not session.uses_touch()
 	debug_story_button.visible = session.debug_mode
 	debug_inventory_button.visible = session.debug_mode
 	controls.text = "WASD Move · Shift Run · Space Jump · C Crouch · Mouse Look\nWheel Zoom · E Interact · Esc Release mouse" + (" · I Inventory" if session.debug_mode else "")
@@ -334,6 +382,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 
 func _process(_delta: float) -> void:
+	if session.uses_touch():
+		_update_touch_visibility()
 	if not session.ready_for_input:
 		return
 	var player := session.local_player()
@@ -341,4 +391,18 @@ func _process(_delta: float) -> void:
 	debug_label.text = "%s · %s · Peer %d · Players %d/%d · %d FPS\nSnapshots %d · %s" % [role, session.status, multiplayer.get_unique_id(), session.players.size(), TownSession.MAX_PLAYERS, Engine.get_frames_per_second(), session.last_snapshot if not multiplayer.is_server() else session.snapshot_sequence, player.motion_state if player != null else "loading"]
 	prompt_label.text = ""
 	if player != null and player.interaction != null and player.interaction.candidate != null:
-		prompt_label.text = "[E] " + player.interaction.candidate.prompt
+		var prefix := "" if session.uses_touch() else "[E] "
+		prompt_label.text = prefix + player.interaction.candidate.prompt
+
+func _update_touch_visibility() -> void:
+	var player := session.local_player()
+	var has_sandbox := is_instance_valid(sandbox)
+	var playing := session.ready_for_input and not session.local_controls_blocked and player != null
+	touch_controls.set_active(playing, has_sandbox)
+	if not playing:
+		return
+	var interact := player.interaction != null and player.interaction.candidate != null
+	touch_controls.set_feedback(interact, session.local_crouch_requested)
+	# Let the visible HUD keep its normal button input above the touch zones.
+	hud_panel.visible = not has_sandbox and (interact or not message_label.text.is_empty() or session.debug_mode)
+	touch_controls.hud_region = hud_panel.get_global_rect() if hud_panel.visible else Rect2()

@@ -13,6 +13,7 @@ const WORLD_SCENE: PackedScene = preload("res://scenes/world/school_courtyard.ts
 var players: Dictionary[int, TownPlayer] = {}
 var world: Node3D
 var school: SchoolCampus
+var touch_controls: TouchPlayControls
 var active: bool = false
 ## Host-selected world presentation, sent before late-join world creation.
 var debug_mode: bool = false
@@ -96,6 +97,8 @@ func join_game(address: String, port: int = DEFAULT_PORT) -> Error:
 func leave_game(reason: String = "Disconnected") -> void:
 	local_controls_blocked = false
 	local_crouch_requested = false
+	if uses_touch():
+		touch_controls.set_active(false, false)
 	active = false
 	ready_for_input = false
 	multiplayer.multiplayer_peer.close()
@@ -143,7 +146,7 @@ func _spawn_player(id: int, at: Vector3, room: StringName = SchoolCampus.COURTYA
 	var player := PLAYER_SCENE.instantiate() as TownPlayer
 	player.name = "Player_%d" % id
 	world.add_child(player)
-	player.configure(id, at)
+	player.configure(id, at, uses_touch())
 	player.room_id = room
 	if school != null and player.camera_rig != null:
 		player.camera_rig.arm.collision_mask |= SchoolDoor.CAMERA_LAYER
@@ -224,14 +227,7 @@ func _physics_process(delta: float) -> void:
 		return
 	var local := local_player()
 	if local != null and local.camera_rig != null:
-		if local_controls_blocked:
-			submit_input(Vector2.ZERO, false, false)
-		else:
-			if Input.is_action_just_pressed("crouch") and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-				local_crouch_requested = not local_crouch_requested
-			submit_input(local.camera_rig.movement_direction(), Input.is_action_pressed("run"), Input.is_action_just_pressed("jump") and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED, local_crouch_requested)
-		if not local_controls_blocked and Input.is_action_just_pressed("interact") and local.interaction.candidate != null:
-			request_interaction(local.interaction.candidate.entity_id)
+		_submit_local_controls(local)
 	if multiplayer.is_server():
 		snapshot_clock += delta
 		if snapshot_clock >= 0.05:
@@ -242,6 +238,27 @@ func _physics_process(delta: float) -> void:
 				var player: TownPlayer = players[id]
 				rows.append([id, player.position, player.get_node("Visual").rotation.y, player.motion_state, player.stance.crouched, player.room_id])
 			_receive_snapshot.rpc(snapshot_sequence, rows)
+
+func _submit_local_controls(player: TownPlayer) -> void:
+	if local_controls_blocked:
+		submit_input(Vector2.ZERO, false, false)
+		return
+	var touch := uses_touch() and touch_controls.playing
+	var keyboard_movement := Input.mouse_mode == Input.MOUSE_MODE_CAPTURED or touch
+	var crouch_tap := touch and touch_controls.consume_tap(&"crouch")
+	var jump_tap := touch and touch_controls.consume_tap(&"jump")
+	var interact_tap := touch and touch_controls.consume_tap(&"interact")
+	if crouch_tap or (keyboard_movement and Input.is_action_just_pressed("crouch")):
+		local_crouch_requested = not local_crouch_requested
+	var direction := player.camera_rig.movement_direction(touch_controls.stick if touch else Vector2.ZERO)
+	var run := Input.is_action_pressed("run") or (touch and touch_controls.is_held(&"run"))
+	var jump := jump_tap or (keyboard_movement and Input.is_action_just_pressed("jump"))
+	submit_input(direction, run, jump, local_crouch_requested)
+	if (interact_tap or Input.is_action_just_pressed("interact")) and player.interaction.candidate != null:
+		request_interaction(player.interaction.candidate.entity_id)
+
+func uses_touch() -> bool:
+	return is_instance_valid(touch_controls) and touch_controls.enabled
 
 func local_player() -> TownPlayer:
 	return players.get(multiplayer.get_unique_id()) as TownPlayer
@@ -413,6 +430,8 @@ func block_local_controls(blocked: bool) -> void:
 	local_controls_blocked = blocked
 	if blocked:
 		local_crouch_requested = false
+		if uses_touch():
+			touch_controls.set_active(false, touch_controls.showing_editor_button)
 	elif was_blocked and ready_for_input:
 		if multiplayer.is_server():
 			_finish_conversation(1)

@@ -11,6 +11,7 @@ var camera: Camera3D
 var input_enabled: bool = true
 var target_height: float = 1.5
 var outdoor_zoom := 5.5
+var touch_look := false
 
 func _ready() -> void:
 	position.y = 1.5
@@ -25,21 +26,34 @@ func _ready() -> void:
 	camera.fov = 65.0
 	arm.add_child(camera)
 	camera.current = true
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	restore_pointer()
+
+func restore_pointer() -> void:
+	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if touch_look else Input.MOUSE_MODE_CAPTURED
+
+func rotate_view(relative: Vector2, sensitivity: float = 0.003) -> void:
+	if input_enabled:
+		yaw -= relative.x * sensitivity
+		pitch = clampf(pitch - relative.y * sensitivity, -1.15, 0.35)
+
+func zoom_view(amount: float) -> void:
+	if input_enabled:
+		distance = clampf(distance + amount, 2.0, 10.0)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not input_enabled:
 		return
-	if event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-		yaw -= event.relative.x * 0.003
-		pitch = clampf(pitch - event.relative.y * 0.003, -1.15, 0.35)
+	var mouse_look := Input.mouse_mode == Input.MOUSE_MODE_CAPTURED
+	mouse_look = mouse_look or (touch_look and Input.is_mouse_button_pressed(MOUSE_BUTTON_RIGHT))
+	if event is InputEventMouseMotion and mouse_look:
+		rotate_view(event.relative)
 	if event is InputEventMouseButton and event.pressed:
 		if event.button_index == MOUSE_BUTTON_WHEEL_UP:
-			distance = maxf(2.0, distance - 0.5)
+			zoom_view(-0.5)
 		elif event.button_index == MOUSE_BUTTON_WHEEL_DOWN:
-			distance = minf(10.0, distance + 0.5)
+			zoom_view(0.5)
 		elif event.button_index == MOUSE_BUTTON_LEFT:
-			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+			restore_pointer()
 
 func _process(delta: float) -> void:
 	position.y = lerpf(position.y, target_height, 1.0 - exp(-10.0 * delta))
@@ -47,10 +61,10 @@ func _process(delta: float) -> void:
 	pivot.rotation.x = lerpf(pivot.rotation.x, pitch, 1.0 - exp(-15.0 * delta))
 	arm.spring_length = lerpf(arm.spring_length, distance, 1.0 - exp(-12.0 * delta))
 
-func movement_direction() -> Vector2:
-	if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
+func movement_direction(touch_stick: Vector2 = Vector2.ZERO) -> Vector2:
+	if not touch_look and Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
 		return Vector2.ZERO
-	var input := Input.get_vector("move_left", "move_right", "move_forward", "move_back")
+	var input := touch_stick if not touch_stick.is_zero_approx() else Input.get_vector("move_left", "move_right", "move_forward", "move_back")
 	var direction := Vector3(input.x, 0, input.y).rotated(Vector3.UP, yaw)
 	return Vector2(direction.x, direction.z)
 

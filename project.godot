@@ -34,6 +34,7 @@ theme/custom_font.web="res://assets/fonts/NotoSansThai.ttf"
 [input_devices]
 
 joypads/ignore_joypad_on_unfocused_application=true
+pointing/emulate_mouse_from_touch=true
 
 [physics]
 

@@ -43,6 +43,9 @@ jobs:
           .tools/godot/linux/godot --headless --path . --script tests/solo_tests.gd --quit-after 1800 2>&1 | tee test-results/solo-ci.log
           grep -q 'SOLO_TESTS_COMPLETE checks=10 failures=0' test-results/solo-ci.log
           ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/solo-ci.log
+          .tools/godot/linux/godot --headless --path . --script tests/touch_play_tests.gd --quit-after 1200 2>&1 | tee test-results/touch-ci.log
+          grep -Eq 'TOUCH_PLAY_TESTS_COMPLETE checks=[1-9][0-9]* failures=0' test-results/touch-ci.log
+          ! grep -E 'SCRIPT ERROR|TEST_FAIL' test-results/touch-ci.log
       - name: Verify Main and Debug casting
         run: |
           python tools/verify_student_faces.py
